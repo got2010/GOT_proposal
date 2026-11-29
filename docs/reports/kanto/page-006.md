@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-11-28T12:42+09:00（収集時点）
+最終更新：2026-11-29T11:48+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**591件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**595件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 6 / 6
 
@@ -16,6 +16,10 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 千葉県 | [松契一般第187号 松戸市立小金原保育所トイレ改修工事（PDF：233KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0731kouji.files/187.pdf>) | 千葉県松戸市 | 2026-07-31 | 2026-07-31 | 理人以外の検査とする)【工事完了後速やかに】報告1■工事写真(建築工事写真撮影基準に準拠)■1工事記録写真■2完成写真【工事完了後速やかに】写真帳写真帳11建1.2.4電1.2.4機1.2.4代表者■完成図PDF,CADデータCDもしくはDVD2建1.7.2電1.7.2機1.7.2□電子納品電子媒体電子媒体納品書CDも… | [松契一般第187号 設計図書（PDF：11,485KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0731kouji.files/187s.pdf>) |
+| 千葉県 | [我孫子行政サービスセンター窓口業務委託（公契約）](<https://www.city.abiko.chiba.jp/jigyousha/nyusatsukeiyaku/r8_nyusatsujoho/proposal_r8.files/R8.7.31_madoguchi_yoko.pdf>) | 千葉県我孫子市 | 2026-07-31 | 2026-08-24 | (イ) 写真は撮影時期を聴取するとともに、外務省が定める基準に則っているか確認し、受付ができない写真の場合は、再撮影を求めること | [仕様書（PDF：315KB）](<https://www.city.abiko.chiba.jp/jigyousha/nyusatsukeiyaku/r8_nyusatsujoho/proposal_r8.files/R8.7.31_madoguchi_shiyo.pdf>) / [別紙1（個別業務仕様書）（PDF：491KB）](<https://www.city.abiko.chiba.jp/jigyousha/nyusatsukeiyaku/r8_nyusatsujoho/proposal_r8.files/R8.7.31_madoguchi_shiyo_bessi1.pdf>) |
+| 千葉県 | [防災研修事業業務委託に係る企画提案の募集について](<https://www.pref.chiba.lg.jp/bousaik/nyuu-kei/buppin-itaku/nyuusatsukoukoku/bousaikensyu-kikakuteian_r8.html>) | 千葉県 | 2026-07-31 | 2026-09-25 | よる研修(消防学校における研修又は出前講座)イ オンライン会議ツールや動画配信等を活用した研修(以下「オンライン研修」という | [防災研修事業業務企画提案仕様書（PDF：523.8KB）](<https://www.pref.chiba.lg.jp/bousaik/nyuu-kei/buppin-itaku/nyuusatsukoukoku/documents/siyousyor8.pdf>) |
+| 茨城県 | [令和8年度 草刈業務委託【清水入池／角来上池／菱木川】](<https://www.city.kasumigaura.lg.jp/data/doc/1785284951_doc_14_0.pdf>) | 茨城県かすみがうら市 | 2026-07-30 | 2026-08-21 | (9)完了写真撮影後、除草範囲を示す杭・リボンテープは速やかに返還・撤去すること | [平面図](<https://www.city.kasumigaura.lg.jp/data/doc/1785284959_doc_14_0.pdf>) / [仕様書](<https://www.city.kasumigaura.lg.jp/data/doc/1785284963_doc_14_0.pdf>) |
 | 茨城県 | [下稲吉中学校給食室調理機器購入](<https://www.city.kasumigaura.lg.jp/data/doc/1785284922_doc_14_0.pdf>) | 茨城県かすみがうら市 | 2026-07-30 | 2026-08-21 | の取扱等について、前記の総合取扱説明書並びに緊急連絡先下記により、竣工写真を撮影し提出する | [仕様書](<https://www.city.kasumigaura.lg.jp/data/doc/1785284926_doc_14_0.pdf>) / [図面](<https://www.city.kasumigaura.lg.jp/data/doc/1785284930_doc_14_0.pdf>) / [同等品確認書](<https://www.city.kasumigaura.lg.jp/data/doc/1785368701_doc_14_0.xls>) |
 | 神奈川県 | [電気設備における民間技術の導入検討業務 （令和8年7月30日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43767_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-07-30 | 2026-09-15 | 料収集、要約といった簡易な業務・ トレース業務、模型製作、パース作成、写真撮影・ 計算(日影、省エネルギー関係、防災関係)・ データ入力(CAD、電算)※ 記載のない内容を再委託する場合は、その作業の質と表の範囲を勘案して判断するものとする | [仕様書\[325KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43767_4.pdf>) |
 | 神奈川県 | [機械設備における民間技術の導入検討業務 （令和8年7月30日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43768_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-07-30 | 2026-09-15 | 製本、資料収集、要約等簡易な業務・トレース業務、模型製作、パース作成、写真撮影・計算(日影、省エネルギー関係、防災関係)・データ入力(CAD、電算)等7※記載のない内容を再委託する場合は、その作業の質と表の範囲を勘案して判断するものとする | [仕様書\[434KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43768_4.pdf>) |

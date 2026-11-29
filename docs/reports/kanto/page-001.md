@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-11-28T12:42+09:00（収集時点）
+最終更新：2026-11-29T11:48+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**591件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**595件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 6
 
@@ -56,7 +56,11 @@
 | 東京都 | [2027（令和９）年国民生活基礎調査マニュアル動画・広報用動画改修業務一式](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 厚生労働省 | 2026-08-05 | 2026-09-09 | 2027(令和9)年国民生活基礎調査マニュアル動画・広報用動画改修業務一式 | — |
 | 東京都 | [緊急地震速報20周年映像資料の制作](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-07-29 | 2026-08-19 | 緊急地震速報20周年映像資料の制作 | — |
 | 東京都 | [令和７年度新宿御苑日本館御殿工事（Ⅰ）展示映像撮影業務（総合評価落札方式）](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 環境省 | 2026-07-23 | 2026-08-05 | 令和7年度新宿御苑日本館御殿工事(I)展示映像撮影業務(総合評価落札方式) | — |
+| 東京都 | [【公募型プロポーザル】「広報いたばし」編集業務委託事業者の募集](<https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/049/770/bosyu2026.pdf>) | 東京都板橋区 | 2026-11-28 | 2027-01-25 | (3)取材・撮影・原稿作成➀特集版・リニューアル版(特集記事掲載号)において、カメラマン・ライターを手配し、取材・撮影・原稿作成を行う(年6回程度) | [【別紙】仕様書（案） （PDF 185.9KB）](<https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/049/770/siyosyo2026.pdf>) |
 | 東京都 | [国立三瓶青少年交流の家 宿泊棟非常用照明器具LED化工事](<https://www.niye.go.jp/wp-content/uploads/2026/11/20261127%E4%B8%89%E7%93%B6%E5%85%A5%E6%9C%AD%E5%85%AC%E5%91%8A01.pdf>) | 独立行政法人国立青少年教育振興機構 | 2026-11-27 | 2027-01-07 | なお、本項に規定していない事項は「工事写真撮影要領(文部科学省大臣官房文教施設企画・防災部参事官)」に準ずる | [入札説明書（PDF/2MB）](<https://www.niye.go.jp/wp-content/uploads/2026/11/20261127%E4%B8%89%E7%93%B6%E6%9B%B8%E9%A1%9E%E4%B8%80%E5%BC%8F02.pdf>) / [設計図書（PDF/1MB）](<https://www.niye.go.jp/wp-content/uploads/2026/11/20261127%E4%B8%89%E7%93%B6%E4%BB%95%E6%A7%98%E6%9B%B803.pdf>) |
+| 茨城県 | [【電子入札】【電子契約】調整池等の清掃及び汚泥処理作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C04912.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-11-27 | 2027-01-25 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
+| 茨城県 | [【電子入札】【電子契約】各種ポンプ等の点検整備作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C04553.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-11-27 | 2027-01-19 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
+| 茨城県 | [【電子入札】【電子契約】古環境復元試料採取のためのボーリング調査](<https://keiyaku.jaea.go.jp/compe/02/pdf/0809C00127.pdf>) | 国立研究開発法人日本原子力研究開発機構東濃 | 2026-11-27 | 2027-01-19 | 3)コアの写真撮影半裁後のコアは、乾燥による劣化が起こらないように、速やかに写真撮影を行うこと | — |
 | 茨城県 | [(RE-1646)ITER水平ランチャー内部遮蔽体等の製作【掲載期間:2026-11-25～2026-01-19】](<https://www.qst.go.jp/uploaded/attachment/54010.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-11-25 | 原文を確認 | 2.7. 微視的組織観察(1) 写真撮影による顕微鏡検査は、主な伸長方向と平行に実施するものとする | [仕様書 \[PDFファイル／2.76MB\]](<https://www.qst.go.jp/uploaded/attachment/53978.pdf>) |
 | 茨城県 | [【電子入札】【電子契約】金属燃料試験用分電盤の改造](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01808.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-11-25 | 2027-01-20 | ただし、コピーや写真撮影等の行為は禁止する | — |
 | 東京都 | [2026.11.24\_東京科学大学病院歯系診療部門（D棟）滅菌等業務 一式](<https://www.tmd.ac.jp/archive-tmdu/medkanri/%E2%96%B62026.11.24_%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6%E7%97%85%E9%99%A2%E6%AD%AF%E7%B3%BB%E8%A8%BA%E7%99%82%E9%83%A8%E9%96%80%EF%BC%88D%E6%A3%9F%EF%BC%89%E6%BB%85%E8%8F%8C%E7%AD%89%E6%A5%AD%E5%8B%99%20%E4%B8%80%E5%BC%8F.pdf>) | 国立大学法人東京科学大学 | 2026-11-24 | 原文を確認 | 教育研究評議会学長選考・監察会議広報誌・刊行物広報誌・刊行物トップ大学紹介動画大学紹介動画トップ大学紹介動画キャンパスライフ編留学制度編多職種連携教育編学長×医学部学生懇談学長×歯学部学生懇談東京医科歯科大学の歴史大学概要(冊子)統合報告書広報誌広報誌トップ広報誌「Bloom! 医科歯科大」英語版広報誌「TMDU AN… | — |
@@ -112,9 +116,5 @@
 | 茨城県 | [【電子入札】【電子契約】小型無人機対処資機材の導入に伴う環境整備](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01628.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-11-09 | 2026-12-25 | ※4:記録写真について、撮影に当たっては事前に原子力機構の承認を得るものとし、撮影した写真に建屋やフェンス等が含まれないようにすること | — |
 | 東京都 | [日野市立平山季重ふれあい館防水等修繕](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-1104-1-1.pdf>) | 東京都日野市 | 2026-11-06 | 2026-12-03 | 努なお、写真の撮影位置め がわかるよう位置記載るをした図面をと添付すること | [仕様書 （PDF 179.5KB）](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-1104-1-2.pdf>) / [図面 （PDF 793.6KB）](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-1104-1-3.pdf>) |
 | 千葉県 | [松契一般第300号 松戸市市民交流会館文化施設高圧ケーブル交換修繕（PDF：335KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106syuuzen.files/300.pdf>) | 千葉県松戸市 | 2026-11-06 | 2026-11-06 | 特記事項 1.写真は、施工状況がわかるように修繕前・修繕中・修繕後の写真を撮影し、完了届とともに提出すること | [松契一般第300号 設計図書（PDF：1,327KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106syuuzen.files/300s.pdf>) |
-| 千葉県 | [松契一般第297号 松戸市立小中学校屋内消火栓ポンプ修繕（PDF：344KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106syuuzen.files/297.pdf>) | 千葉県松戸市 | 2026-11-06 | 2026-11-06 | (5)工程写真は、修繕前・修繕中・修繕後の写真を撮影し、提出すること | [松契一般第297号 設計図書（PDF：581KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106syuuzen.files/297s.pdf>) |
-| 千葉県 | [松契一般第298号 法面等定期点検業務委託（PDF：352KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106sokuryou.files/298.pdf>) | 千葉県松戸市 | 2026-11-06 | 2026-11-30 | 点検に伴う交通規制の方法、近接手段等について現場の概況を調査して記録(写真撮影含む)するものとする | [松契一般第298号 設計図書（PDF：2,466KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106sokuryou.files/298s.pdf>) |
-| 千葉県 | [松契一般第312号 街路樹せん定委託（西馬橋イチョウ通り他）（PDF：138KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106itaku.files/312.pdf>) | 千葉県松戸市 | 2026-11-06 | 2026-11-12 | の作業を行う場合はそれらの作業内容毎)に、同一の構図で作業前・中・後の写真を撮影すること | [松契一般第312号 設計図書（PDF：1,640KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106itaku.files/312s.pdf>) |
-| 千葉県 | [松契一般第310号 街路樹せん定委託（日暮ケヤキ通り）（PDF：136KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106itaku.files/310.pdf>) | 千葉県松戸市 | 2026-11-06 | 2026-11-12 | の作業を行う場合はそれらの作業内容毎)に、同一の構図で作業前・中・後の写真を撮影すること | [松契一般第310号 設計図書（PDF：1,416KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106itaku.files/310s.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

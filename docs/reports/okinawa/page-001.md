@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-11-28T12:42+09:00（収集時点）
+最終更新：2026-11-29T11:48+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：沖縄県
 
-**80件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**82件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 1
 
@@ -17,6 +17,8 @@
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
 | 沖縄県 | [浄水場見学者用動画作成業務委託の一般競争入札](<https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/041/625/r8_18_01.pdf>) | 沖縄県 | 2026-10-09 | 2026-10-21 | 浄水場見学者用動画作成業務委託の一般競争入札 | [入札説明書 （PDF 138.8KB）](<https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/041/625/r8_18_03.pdf>) |
+| 沖縄県 | [那覇港湾合同庁舎１階シャワー室等改修工事](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji71/kouji71koukoku.pdf>) | 海上保安庁第十一管区海上保安本部 | 2026-11-28 | 2026-12-23 | ウ)工事に関する資料(各種保証書・証明書等)(2)工事工程写真及び完成写真の撮影並びに写真の整理方法等詳細は、「工事写真の撮り方」(国土交通省大臣官房官庁営繕部監修)による | [仕様書](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji71/kouji71siyousyo.pdf>) |
+| 沖縄県 | [古宇利島灯台撤去工事](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji70/kouji70koukoku.pdf>) | 海上保安庁第十一管区海上保安本部 | 2026-11-28 | 2026-12-23 | (2) 工事完成後に視認できない箇所については、工事の進捗につれて写真撮影を行う | [仕様書](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji70/kouji70siyousyo.pdf>) |
 | 沖縄県 | [血管造影室映像システム](<https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/11/d6b24316a70658adc56cf3a7746ad1bb.pdf>) | 国立大学法人琉球大学 | 2026-11-21 | 2026-12-01 | び構成内訳血管造影室映像システム 一式(構成内訳)1.サーバー設備2.映像収録設備3.連携対応3 技術的要件の概要1. 本調達物品に係る性能・機能及び技術等の要求要件は別紙に示すとおりである | [入札説明書](<https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/11/32663861f236c76e453f1808f188c5f5.pdf>) / [仕様書](<https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/11/e6209931f1227526c43b4fdf75f6538c.pdf>) |
 | 沖縄県 | [内視鏡室映像システム](<https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/11/7fee233440a52331deecc129caf63b02.pdf>) | 国立大学法人琉球大学 | 2026-11-21 | 2026-12-01 | 目的2 調達物品及び構成内訳内視鏡室映像システム 一式(構成内訳)1.映像収録設備2.連携対応3 技術的要件の概要1. 本調達物品に係る性能・機能及び技術等の要求要件は別紙に示すとおりである | [入札説明書](<https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/11/6646399b449294b1e717c6dee655c5f5.pdf>) / [仕様書](<https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/11/5a48373d549508dfea0537ac1a68dd7a.pdf>) |
 | 沖縄県 | [防災行政用無線石垣中継局自営受電線路改修工事（再公告）](<https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/041/946/01kokoku.pdf>) | 沖縄県 | 2026-11-19 | 2026-12-10 | )(2) 主任技術者及び監理技術者の雇用関係についてア(3)※営繕工事写真撮影要領(令和5年版)イ※(4)○ (1) 関連工事との取り合いは、別表-1による | [02 入札説明書 （PDF 253.6KB）](<https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/041/946/02nyusatusetumeisyo.pdf>) / [03 設計図面 （PDF 1.4MB）](<https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/041/946/03zumen.pdf>) |

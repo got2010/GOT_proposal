@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-11-28T12:42+09:00（収集時点）
+最終更新：2026-11-29T11:48+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**591件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**595件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 5 / 6
 
@@ -16,6 +16,10 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 茨城県 | [【電子入札】【電子契約】有価物（金属スクラップ）売却](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01282.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-09-01 | 2026-10-16 | 写真撮影を行う場合は、事前申請制のため、現物確認の3日前までに撮影許可証を提出すること | — |
+| 東京都 | [2026.8.31\_東京科学大学病院における鋼製小物を用いた手術支援業務 一式](<https://www.tmd.ac.jp/archive-tmdu/medkanri/%E2%96%B62026.8.31_%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6%E7%97%85%E9%99%A2%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E9%8B%BC%E8%A3%BD%E5%B0%8F%E7%89%A9%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E6%89%8B%E8%A1%93%E6%94%AF%E6%8F%B4%E6%A5%AD%E5%8B%99%20%E4%B8%80%E5%BC%8F.pdf>) | 国立大学法人東京科学大学 | 2026-08-31 | 原文を確認 | 教育研究評議会学長選考・監察会議広報誌・刊行物広報誌・刊行物トップ大学紹介動画大学紹介動画トップ大学紹介動画キャンパスライフ編留学制度編多職種連携教育編学長×医学部学生懇談学長×歯学部学生懇談東京医科歯科大学の歴史大学概要(冊子)統合報告書広報誌広報誌トップ広報誌「Bloom! 医科歯科大」英語版広報誌「TMDU AN… | — |
+| 東京都 | [【特許庁】令和８年度特許庁のソーシャル・メディアに係る改善調査事業](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 経済産業省 | 2026-08-31 | 2026-10-01 | 画・仕様書「4.4 SNSを通じた広報活動の実施」のうちの(2)の横型動画の企画とシナリオ作成・仕様書「4.4 SNSを通じた広報活動の実施」のうちの(3)の縦型ショート動画の企画とシナリオ作成・仕様書「4.4 SNSを通じた広報活動の実施」のうちの(4)の企画・仕様書「4.5 SNSを通じた広報活動の調査報告書の作成… | — |
+| 群馬県 | [砂川地区外有害鳥獣（ニホンジカ）誘引捕獲委託事業（R7当初明許）](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/tone/20260831-001.html>) | 林野庁関東森林管理局利根沼田森林管理署 | 2026-08-31 | 2026-12-10 | (2) 捕獲個体の記録写真受託者は、以下の項目を踏まえ、記録写真を撮影すること | [入札公告(PDF : 880KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/tone/attach/pdf/20260831-001-1.pdf>) / [(1)入札説明書(PDF : 1,109KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/tone/attach/pdf/20260831-001-2.pdf>) / [(3)共通仕様書(PDF : 927KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/tone/attach/pdf/20260831-001-4.pdf>) / [(4)特記仕様書(PDF : 267KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/tone/attach/pdf/20260831-001-5.pdf>) / [(5)実施個所位置図(PDF : 2,032KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/tone/attach/pdf/20260831-001-6.pdf>) |
 | 茨城県 | [【電子入札】【電子契約】遮へい容器の製作](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00623.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-08-31 | 原文を確認 | 4.6 写真等の管理受注者は、作業の必要上写真、ビデオ映像等の撮影を行う場合には、次の事項を厳守すること | — |
 | 茨城県 | [【電子入札】【電子契約】JWTF空調換気設備送排風機等の点検](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01355.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-08-31 | 2026-10-21 | (16) 以下に従い写真を撮影し、作業報告書に添付すること | — |
 | 茨城県 | [【電子入札】【電子契約】プルトニウム燃料第三開発室送排風機動力制御盤配線用遮断器の交換](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C03414.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-08-31 | 2026-10-22 | 火気使用作業に係る手続き等6 入構及び物品の搬出入に係る手続き等7 写真撮影に係る手続き等1 非管理区域作業に係る手続き等非管理区域作業を行う時は、受注者は契約締結後から作業開始2週間前までのなるべく早い時期に、作業計画書及び附属書類「表1」を作成し、JAEAの確認を受けること | — |
@@ -112,9 +116,5 @@
 | 茨城県 | [【電子入札】【電子契約】複合ビーム加工観察装置の購入](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C00676.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-07-31 | 原文を確認 | ただし、コピーや写真撮影等の行為は禁止する | — |
 | 東京都 | [入札公告「水道情報活用システムに関する事例記事制作・掲載業務」に係る一般競争入札](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/nyusatsu20260731-2.html>) | 独立行政法人情報処理推進機構 | 2026-07-31 | 2026-08-19 | 4.4 費用範囲1 本契約金額には、人件費・執筆・編集・デザイン・写真撮影・図表作成・媒体掲載費用・取材現場への出張に係る旅費その他関連するすべての費用を含むものとする | [入札説明書(PDF:685 KB)](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/rcu1hd0000017sh4-att/nyusatsu20260731-2.pdf>) |
 | 千葉県 | [松契一般第188号 松戸駅西口地下駐車場トイレ改修工事（第1期）（PDF：234KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0731kouji.files/188.pdf>) | 千葉県松戸市 | 2026-07-31 | 2026-07-31 | りたたみ製本 部 本工事中に作成した工事関係書類等をまとめたもの※完成写真の撮影者は、監督員が承諾した撮影者とする | [松契一般第188号 設計図書（PDF：6,513KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0731kouji.files/188s.pdf>) |
-| 千葉県 | [松契一般第187号 松戸市立小金原保育所トイレ改修工事（PDF：233KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0731kouji.files/187.pdf>) | 千葉県松戸市 | 2026-07-31 | 2026-07-31 | 理人以外の検査とする)【工事完了後速やかに】報告1■工事写真(建築工事写真撮影基準に準拠)■1工事記録写真■2完成写真【工事完了後速やかに】写真帳写真帳11建1.2.4電1.2.4機1.2.4代表者■完成図PDF,CADデータCDもしくはDVD2建1.7.2電1.7.2機1.7.2□電子納品電子媒体電子媒体納品書CDも… | [松契一般第187号 設計図書（PDF：11,485KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0731kouji.files/187s.pdf>) |
-| 千葉県 | [我孫子行政サービスセンター窓口業務委託（公契約）](<https://www.city.abiko.chiba.jp/jigyousha/nyusatsukeiyaku/r8_nyusatsujoho/proposal_r8.files/R8.7.31_madoguchi_yoko.pdf>) | 千葉県我孫子市 | 2026-07-31 | 2026-08-24 | (イ) 写真は撮影時期を聴取するとともに、外務省が定める基準に則っているか確認し、受付ができない写真の場合は、再撮影を求めること | [仕様書（PDF：315KB）](<https://www.city.abiko.chiba.jp/jigyousha/nyusatsukeiyaku/r8_nyusatsujoho/proposal_r8.files/R8.7.31_madoguchi_shiyo.pdf>) / [別紙1（個別業務仕様書）（PDF：491KB）](<https://www.city.abiko.chiba.jp/jigyousha/nyusatsukeiyaku/r8_nyusatsujoho/proposal_r8.files/R8.7.31_madoguchi_shiyo_bessi1.pdf>) |
-| 千葉県 | [防災研修事業業務委託に係る企画提案の募集について](<https://www.pref.chiba.lg.jp/bousaik/nyuu-kei/buppin-itaku/nyuusatsukoukoku/bousaikensyu-kikakuteian_r8.html>) | 千葉県 | 2026-07-31 | 2026-09-25 | よる研修(消防学校における研修又は出前講座)イ オンライン会議ツールや動画配信等を活用した研修(以下「オンライン研修」という | [防災研修事業業務企画提案仕様書（PDF：523.8KB）](<https://www.pref.chiba.lg.jp/bousaik/nyuu-kei/buppin-itaku/nyuusatsukoukoku/documents/siyousyor8.pdf>) |
-| 茨城県 | [令和8年度 草刈業務委託【清水入池／角来上池／菱木川】](<https://www.city.kasumigaura.lg.jp/data/doc/1785284951_doc_14_0.pdf>) | 茨城県かすみがうら市 | 2026-07-30 | 2026-08-21 | (9)完了写真撮影後、除草範囲を示す杭・リボンテープは速やかに返還・撤去すること | [平面図](<https://www.city.kasumigaura.lg.jp/data/doc/1785284959_doc_14_0.pdf>) / [仕様書](<https://www.city.kasumigaura.lg.jp/data/doc/1785284963_doc_14_0.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-004.md) ｜ [次の100件](page-006.md)
