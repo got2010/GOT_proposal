@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-11-30T12:08+09:00（収集時点）
+最終更新：2026-12-01T19:22+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**214件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**216件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 3
 
@@ -16,6 +16,8 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 長野県 | [令和8年度 町単道路舗装事業町道2383号線工事（令和8年9月18日公告）](<https://www.town.tatsuno.lg.jp/material/files/group/3/01_kokoku911.pdf>) | 長野県辰野町 | 2026-09-18 | 2026-10-08 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [2 設計書 (PDFファイル: 29.3KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/02_sekkeisyo911.pdf>) / [3 特記仕様書 (PDFファイル: 179.4KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/03_tokkisiyo911.pdf>) / [5 位置図 (PDFファイル: 240.3KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/05_itizu911.pdf>) / [6 図面 (PDFファイル: 26.1KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/06_zumen911.pdf>) / [7 工事内訳書 (Excelファイル: 42.0KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/07_utiwake911.xls>) |
+| 長野県 | [令和8年度 町単道路舗装事業町道1523号線工事（令和8年9月18日公告）](<https://www.town.tatsuno.lg.jp/material/files/group/3/01_kokoku910.pdf>) | 長野県辰野町 | 2026-09-18 | 2026-10-08 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [2 設計書 (PDFファイル: 29.3KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/02_sekkeisyo910.pdf>) / [3 特記仕様書 (PDFファイル: 172.4KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/03_tokkisiyo910.pdf>) / [5 位置図 (PDFファイル: 250.7KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/05_itizu910.pdf>) / [6 図面 (PDFファイル: 18.9KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/06_zumen910.pdf>) / [7 工事内訳書 (Excelファイル: 42.0KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/07_utiwake910.xls>) |
 | 新潟県 | [11時10分 別條1号線道路舗装工事 (圧縮ファイル: 6.1MB)](<https://www.town.seiro.niigata.jp/material/files/group/6/20260930_7.zip>) | 新潟県聖籠町 | 2026-09-16 | 2026-09-29 | を装着した建設機 械を使用する場合、施工現場において使用する建設機械の写真撮影を行い 提出するものとする | — |
 | 長野県 | [令和8年度 伊那東小学校トイレ改修工事 実施設計業務委託【建築コンサルタント（一級・二級建築士2名以下）（市内本店）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080915_3_koukoku.files/3_1_koukoku_inahigasi_toire_sekkei.pdf>) | 長野県伊那市 | 2026-09-15 | 2026-10-13 | (エ) 透視図作成(CG 着色パース、A3 判、外観〇面、内観〇面) (オ) 簡易な透視図作成(計画段階の確認用及び色決め用程度) (カ) 石綿含有事前調査1箇所(分析:事前調査) (キ) 窓枠シーリング材 PCB 含有検査(試料採取及び分析)〇箇所 (ク) 照明器具安定器、変圧器・コンデンサー PCB 含有検査(試料… | [特記仕様書（PDF：271KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080915_3_koukoku.files/3_3_tokki_inahigasi_toire_sekkei.pdf>) / [業務委託に関する参考資料（PDF：83KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080915_3_koukoku.files/3_4_siryou_inahigasi_toire_sekkei.pdf>) / [位置図（PDF：520KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080915_3_koukoku.files/3_5_itizu_inahigasi_toire_sekkei.pdf>) / [図面（PDF：832KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080915_3_koukoku.files/3_6_zumen_inahigasi_toire_sekkei.pdf>) |
 | 長野県 | [令和8年度 舗装長寿命化事業舗装維持工事 市道三峰川右岸土地改良幹線【舗装工事Ａ・Ｂ・Ｃ級（市内本店）（支店・営業所の本店扱い含む）（一抜け方式2番）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080915_2_koukoku.files/2_1_koukoku_mibugawa_ugan.pdf>) | 長野県伊那市 | 2026-09-15 | 2026-10-06 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [特記仕様書（PDF：125KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080915_2_koukoku.files/2_3_tokki_mibugawa_ugan.pdf>) / [位置図（PDF：2,818KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080915_2_koukoku.files/2_4_itizu_mibugawa_ugan.pdf>) / [図面（PDF：22KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080915_2_koukoku.files/2_5_zumen_mibugawa_ugan.pdf>) |
@@ -114,7 +116,5 @@
 | 長野県 | [令和8年度～9年度 農村整備事業（農業集落排水施設整備事業）上片桐下地区 処理施設機能強化工事](<https://www.town.matsukawa.lg.jp/material/files/group/2/2026-0820-89.pdf>) | 長野県松川町 | 2026-07-27 | 2026-08-25 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行ない、監督員に提出するものとする | [令和8年度～9年度 農村整備事業（農業集落排水施設整備事業） 上片桐下地区 処理施設機能強化工事 (圧縮ファイル: 7.4MB)](<https://www.town.matsukawa.lg.jp/material/files/group/2/2026-0820-89.zip>) / [松川町工事請負契約に係る最低制限価格制度取扱要綱(平成27年6月1日告示第55号) (PDFファイル: 115.8KB)](<https://www.town.matsukawa.lg.jp/material/files/group/2/saitriseigenkakaku.pdf>) / [入札関連書式 (圧縮ファイル: 216.4KB)](<https://www.town.matsukawa.lg.jp/material/files/group/2/nyuusatu-syosiki.zip>) |
 | 山梨県 | [防災倉庫建築工事](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11577.pdf>) | 山梨県山梨市 | 2026-07-24 | 2026-07-31 | 工事報告書には月間工程表、工事写真(定点撮影を含む)を添付する | [第一般３８号 設計書 \[その他のファイル／1.85MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11576.zip>) |
 | 山梨県 | [10 古市場10号線舗装修繕工事 (PDF 226KB)](<https://www.city.minami-alps.yamanashi.jp/fs/1/4/5/2/4/6/_/10____10________.pdf>) | 山梨県南アルプス市 | 2026-07-24 | 2026-08-24 | 異変形が生じないように注意して施工するものとし、各種施設の調査を測量、写真撮影により、施工前、施工中、施工後及び必要に応じて随時行うこと | [5081000068 (ZIP 2.98MB)](<https://www.city.minami-alps.yamanashi.jp/fs/1/4/5/2/1/0/_/5081000068.zip>) |
-| 山梨県 | [08 公共下水道舗装本復旧工事(西新居工区) (PDF 222KB)](<https://www.city.minami-alps.yamanashi.jp/fs/1/4/5/2/4/4/_/08____________________.pdf>) | 山梨県南アルプス市 | 2026-07-24 | 2026-08-24 | 異変形が生じないように注意して施工するものとし、各種施設の調査を測量、写真撮影により、施工前、施工中、施工後及び必要に応じて随時行うこと | [5081000066 (ZIP 4.46MB)](<https://www.city.minami-alps.yamanashi.jp/fs/1/4/5/2/0/9/_/5081000066.zip>) |
-| 山梨県 | [07 公共下水道舗装本復旧工事(桃園1工区) (PDF 222KB)](<https://www.city.minami-alps.yamanashi.jp/fs/1/4/5/2/4/3/_/07________________1___.pdf>) | 山梨県南アルプス市 | 2026-07-24 | 2026-08-24 | 異変形が生じないように注意して施工するものとし、各種施設の調査を測量、写真撮影により、施工前、施工中、施工後及び必要に応じて随時行うこと | [5081000065 (ZIP 9.55MB)](<https://www.city.minami-alps.yamanashi.jp/fs/1/4/5/2/0/8/_/5081000065.zip>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

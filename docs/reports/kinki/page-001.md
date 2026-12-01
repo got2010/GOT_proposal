@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-11-30T12:08+09:00（収集時点）
+最終更新：2026-12-01T19:22+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
 
-**278件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**280件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -28,6 +28,8 @@
 | 兵庫県 | [宝塚市広報番組制作業務委託に係る公募型プロポーザル](<https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/057/657/boshuyoko.pdf>) | 兵庫県宝塚市 | 2026-08-05 | 原文を確認 | 宝塚市広報番組制作業務委託に係る公募型プロポーザル | [業務仕様書 （PDF 345.9 KB）](<https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/057/657/2_gyomusiyosho.pdf>) / [資料2\_秘密保持等に関する特記仕様書 （PDF 196.0 KB）](<https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/057/657/2_himituhojitounikansurutoltukisiyousho.pdf>) |
 | 京都府 | [令和8年度きょうとプレコン推進事業（幼児期から中学生等を対象とした教育プログラムに係るデザイン・動画作成事業）](<https://www.pref.kyoto.jp/kosodate/news/2026/purecon-sougouhyoka.html>) | 京都府 | 2026-08-03 | 2027-03-31 | 令和8年度きょうとプレコン推進事業(幼児期から中学生等を対象とした教育プログラムに係るデザイン・動画作成事業) | [総合評価競争入札公告（PDF：264KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/01_koukoku.pdf>) / [入札説明書（PDF：228KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/02_nyuusatusetumeisyo_1.pdf>) / [(別紙1)業務委託仕様書（PDF：267KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/03_siyousyo.pdf>) / [(別紙2)企画提案書作成要領（PDF：137KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/03_sakuseiyouryou.pdf>) / [落札者決定基準（PDF：52KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/15_ketteikizyunn.pdf>) |
 | 京都府 | [令和８年度京都市美術館所蔵品撮影業務](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/432372.htm>) | 京都府京都市 | 2026-07-27 | 原文を確認 | 令和8年度京都市美術館所蔵品撮影業務 | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./432372_12_07241115.pdf>) |
+| 京都府 | [（単価契約）移動式拠点回収事業に係る有害・危険ごみ等の現地回収、搬送等業務委託](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/200215.htm>) | 京都府京都市 | 2026-11-30 | 原文を確認 | 種類に応じて仕分け、種類ごとにその重量(容器を含む)を計測するとともに写真を撮影すること | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/./200215_12_11241714.pdf>) |
+| 大阪府 | [令和８年度瀬戸内海国立公園六甲地域における航空レーザ測量データ等活用による現況調査業務](<https://kinki.env.go.jp/content/000443937.pdf>) | 環境省近畿地方環境事務所 | 2026-11-30 | 2026-12-18 | また、林内の林層構造、構成樹種、林床の概要を記録、写真撮影すること | [別紙１\_入札心得\[PDF 174KB\]](<https://kinki.env.go.jp/content/000443938.pdf>) / [別紙２\_業務請負条件\[Word 31KB\]](<https://kinki.env.go.jp/content/000443940.docx>) / [別添１\_契約書（案）\[PDF 197KB\]](<https://kinki.env.go.jp/content/000443941.pdf>) / [別添２\_仕様書\[PDF 511KB\]](<https://kinki.env.go.jp/content/000443942.pdf>) |
 | 奈良県 | [ガバメントクラウド接続回線事業に係る一般競争入札について](<https://www.city.nara.lg.jp/soshiki/6/280279.html>) | 奈良県奈良市 | 2026-11-27 | 2026-12-17 | 第4条(撮影・記録等の制限)当社は、発注者の事前の承諾なく、現地での写真・動画撮影、録音、図面等の複写・複製、情報の記録・持出しを行いません | [ガバメントクラウド接続回線事業に係る一般競争入札 公告文 \[PDFファイル／147KB\]](<https://www.city.nara.lg.jp/uploaded/life/280279_626760_misc.pdf>) / [別添1\_入札説明書 \[PDFファイル／810KB\]](<https://www.city.nara.lg.jp/uploaded/life/280279_626797_misc.pdf>) / [別添3\_現地調査に関する秘密保持誓約書 \[PDFファイル／168KB\]](<https://www.city.nara.lg.jp/uploaded/life/280279_626768_misc.pdf>) |
 | 京都府 | [京都市中央卸売市場第一市場施設保全業務 ただし、水産棟井水ろ過設備整備業務委託](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/461431.htm>) | 京都府京都市 | 2026-11-27 | 原文を確認 | (5)機器ごとに作業手順を追って写真撮影し、本市の求めに応じて随時提出すること | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./461431_12_11201305.pdf>) |
 | 京都府 | [（単価契約）カラー複合機印刷料等（教育委員会事務局）令和9年4月1日〜令和14年3月31日](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/200194.htm>) | 京都府京都市 | 2026-11-27 | 原文を確認 | (8) 機器について、設置状況の写真を撮影し、納品物として提出すること | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/./200194_12_11191447.pdf>) |
@@ -114,7 +116,5 @@
 | 京都府 | [浜田海上保安部女性シャワー室新設工事](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kei24/kei24-koukoku.pdf>) | 海上保安庁第八管区海上保安本部 | 2026-10-15 | 2026-11-06 | 槽配管に接続写真2写真3写真4 写真5凡例 WM既設給水管水道メーター写真矢印は撮影方向を示す給水管給湯管排水管コア削孔(別途写真8参照)写真9写真11写真10写真67写真1L-1配電盤浜田港湾合同庁舎給排水 1階平面図 S=1/1007,100 7,10014,2006,000 6,000 6,000 6,000 6… | [入札説明書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kei24/kei24-nyuusetu.pdf>) / [仕様書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kei24/kei24-siyousyo.pdf>) |
 | 兵庫県 | [【制限付一般競争入札】中崎公会堂屋根雨樋等修繕業務 （10月14日発注）](<https://www.city.akashi.lg.jp/documents/40502/20261013_03_koukokubun.pdf>) | 兵庫県明石市 | 2026-10-14 | 原文を確認 | 繕着手前に敷地内外(敷地内の既存建物、近接建物、道路等の構造物など)の写真撮影を行い、修繕完成時に現状復旧が行われているか確認すること | [共通仕様書（PDF：474KB）](<https://www.city.akashi.lg.jp/documents/40502/20261013_20_kyoutuushiyosyo.pdf>) / [特記仕様書（PDF：188KB）](<https://www.city.akashi.lg.jp/documents/40502/20261013_21_toltukishiyosyo.pdf>) |
 | 大阪府 | [令和8年度近畿環境局管内国立公園タイアップ記事等作成業務](<https://kinki.env.go.jp/content/000434782.pdf>) | 環境省近畿地方環境事務所 | 2026-10-14 | 2026-11-02 | の3国立公園のオンラインプロモーション強化を目的に、タイアップ記事及び動画等を作成し、国立公園ならではの高付加価値な体験や地域の魅力を発信することで、国立公園の誘客を促進するとともに、地域の持続可能な観光の推進及び地域経済の活性化に寄与することを目的するものである | [別紙1\_入札心得\[PDF 172KB\]](<https://kinki.env.go.jp/content/000434783.pdf>) / [別紙2\_業務請負条件\[Word 29KB\]](<https://kinki.env.go.jp/content/000434785.docx>) / [別添1\_契約書（案）\[PDF 195KB\]](<https://kinki.env.go.jp/content/000434786.pdf>) / [別添2\_仕様書\[PDF 217KB\]](<https://kinki.env.go.jp/content/000434787.pdf>) |
-| 奈良県 | [令和8年度自動車騒音常時監視面的評価業務委託の入札(令和8年10月13日公告)](<https://www.city.gojo.lg.jp/material/files/group/25/nyuusatukoukokuR8.pdf>) | 奈良県五條市 | 2026-10-13 | 2026-11-04 | なお測定箇所は、概況が判別できるよう周辺の写真撮影を行い、台帳を整理する | [入札説明書 (PDFファイル: 106.0KB)](<https://www.city.gojo.lg.jp/material/files/group/25/nyuusatusetumeisyoR8.pdf>) / [仕様書 (PDFファイル: 135.7KB)](<https://www.city.gojo.lg.jp/material/files/group/25/shiyousyoR8.pdf>) / [金抜き設計書 (PDFファイル: 84.9KB)](<https://www.city.gojo.lg.jp/material/files/group/25/kinnukisekkeisyoR8.pdf>) |
-| 大阪府 | [令和８年度 こどもつながるＵＲの実現にむけたコミュニティ拠点の活用方策等検討業務 （令和8年10月13日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44265_2.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-10-13 | 2026-11-30 | の明示できる図表、既往成果等を用いることは支障ないが、本件のために特に作成したCG、詳細図面等を用いることは認めない | [仕様書\[1230KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44265_4.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

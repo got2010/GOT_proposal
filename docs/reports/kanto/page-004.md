@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-11-30T12:08+09:00（収集時点）
+最終更新：2026-12-01T19:22+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**595件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**599件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 4 / 6
 
@@ -16,6 +16,10 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（シティハイツ烏山団地他2団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44026_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[18998KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44026_3.pdf>) / [仕様書\[23691KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44026_4.pdf>) |
+| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（南六郷一丁目団地他１団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44027_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[18930KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44027_3.pdf>) / [仕様書\[18742KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44027_4.pdf>) |
+| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（蒲田本町一丁目団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44028_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[18873KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44028_3.pdf>) / [仕様書\[18358KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44028_4.pdf>) |
+| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（栗原団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44029_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19051KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44029_3.pdf>) / [仕様書\[18541KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44029_4.pdf>) |
 | 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（多摩ニュータウン エステート聖ヶ丘２団地他４団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44020_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19389KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44020_3.pdf>) / [仕様書\[20203KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44020_4.pdf>) |
 | 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（多摩ニュータウン 長峰杜の一番街団地他１団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44021_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19268KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44021_3.pdf>) / [仕様書\[18725KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44021_4.pdf>) |
 | 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（小山田桜台団地他１団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44022_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19046KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44022_3.pdf>) / [仕様書\[19405KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44022_4.pdf>) |
@@ -112,9 +116,5 @@
 | 埼玉県 | [【9月2日公告】狭山市立柏原中学校除湿温度保持工事（電気設備）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202609021.files/8-29_koukoku.pdf>) | 埼玉県狭山市 | 2026-09-02 | 原文を確認 | (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を (6)改修工事等を施工する場合、… | [入札説明書（PDF・86KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202609021.files/8-29-1_nyuusatusetumeisyo.pdf>) / [図面（PDF・7,653KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202609021.files/8-29-2_zumen.pdf>) / [参考様式：内訳書（建設工事）（ワード・19KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202609021.files/uchiwakekouji_202512.docx>) / [様式一式（工事・単体企業用）（ワード・105KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202609021.files/kouhosyayousikitantai.doc>) |
 | 茨城県 | [R8国補公下（更生）第1号](<https://www.city.tsuchiura.lg.jp/data/doc/1788314123_doc_245_0.pdf>) | 茨城県土浦市 | 2026-09-02 | 2026-09-25 | 1 工事概要2 職務分担及び緊急時の連絡体制3 工事記録写真撮影計画4 実務工程表5 施工工法(※)6 主要機械7 主要資材8 材料設計及び水理性能評価9 材料品質証明の内容10 前処理計画(※)11 施工管理(※)12 品質管理(※)13 環境対策14 安全・衛生管理15 材料の製造から使用までの保管期間と保管方法1… | [設計図書等](<https://www.city.tsuchiura.lg.jp/data/doc/1788314359_doc_245_0.zip>) / [位置図](<https://www.city.tsuchiura.lg.jp/data/doc/1788314173_doc_245_0.pdf>) |
 | 群馬県 | [令和8年度 富岡小学校南校舎解体工事](<https://www.city.tomioka.lg.jp/www/contents/1787199556059/simple/26100121k.pdf>) | 群馬県富岡市 | 2026-09-02 | 原文を確認 | の・ 建設工事執行規則・ 建設工事元請・下請関係適正化要綱・ 建築工事写真撮影要領及び工事写真撮影ガイドブック(CORINS)の登録・ 適用しない※ 適用する(請負精算額が500万円以上の場合) 3.工事実績情報技術者※ 適用しない ・ 適用する 4.電気保安工事の施工中に事故が発生した場合は,直ちに監督職員に通報する… | [（PDF／521KB）](<https://www.city.tomioka.lg.jp/www/contents/1787199556059/simple/26100121s1.pdf>) / [（PDF／5MB）](<https://www.city.tomioka.lg.jp/www/contents/1787199556059/simple/26100121s2.pdf>) / [（PDF／9MB）](<https://www.city.tomioka.lg.jp/www/contents/1787199556059/simple/26100121s3.pdf>) / [（PDF／7MB）](<https://www.city.tomioka.lg.jp/www/contents/1787199556059/simple/26100121s4.pdf>) |
-| 神奈川県 | [ＵＲ賃貸住宅におけるホールライフカーボン算定等検討業務（その２） （令和8年9月2日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43937_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-09-02 | 2026-10-09 | 料収集、要約といった簡易な業務・ トレース業務、模型製作、パース作成、写真撮影・ 計算(日影、省エネルギー関係、防災関係)・ データ入力(CAD、電算)※ 記載のない内容を再委託する場合は、その作業の質と表の範囲を勘案して判断する7ものとする | [仕様書\[219KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43937_4.pdf>) |
-| 東京都 | [港区放課GO→クラブあかばね運営事業候補者をプロポーザル方式により募集します](<https://www.city.minato.tokyo.jp/documents/180076/20260831103735.pdf>) | 東京都港区 | 2026-09-01 | 2026-11-04 | から9月4日(金)午後5時までウ 見学時における注意事項・会場の様子を写真・動画等で撮影する場合、個人情報保護の観点から、児童等の顔や氏名が特定できるような撮影は禁止します | [【別紙1】仕様書（PDF：647KB）](<https://www.city.minato.tokyo.jp/documents/180076/20260828225950.pdf>) |
-| 東京都 | [港区放課GO→クラブしば運営事業候補者をプロポーザル方式により募集します](<https://www.city.minato.tokyo.jp/documents/180077/20260831123253.pdf>) | 東京都港区 | 2026-09-01 | 2026-11-04 | から9月3日(木)午後5時までウ 見学時における注意事項・会場の様子を写真・動画等で撮影する場合、個人情報保護の観点から、児童等の顔や氏名が特定できるような撮影は禁止します | [【別紙1】仕様書（PDF：640KB）](<https://www.city.minato.tokyo.jp/documents/180077/20260831130037.pdf>) |
-| 茨城県 | [【電子入札】【電子契約】ＨＴＴＲ補機／一般冷却水設備定期点検作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01186.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-09-01 | 2026-10-22 | 合的な検討・評価4次回推奨する点検項目(交換部品含む)また、以下に従い写真を撮影して報告書に添付する | — |
 
 [この地域の目次](README.md) ｜ [前の100件](page-003.md) ｜ [次の100件](page-005.md)

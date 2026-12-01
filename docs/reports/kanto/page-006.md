@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-11-30T12:08+09:00（収集時点）
+最終更新：2026-12-01T19:22+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**595件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**599件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 6 / 6
 
@@ -16,6 +16,10 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 茨城県 | [【電子入札】【電子契約】ウラン移動に係る水試料の採水及び水質分析](<https://keiyaku.jaea.go.jp/compe/02/pdf/0810C00191.pdf>) | 国立研究開発法人日本原子力研究開発機構人形峠 | 2026-07-31 | 2026-09-16 | 翌朝のミーティングまで 1部 必要に応じて撮影許可証 〇 構内における写真撮影時打合せ議事録 打合せ後速やかに 2部分析結果報告書 納期まで 2部その他 その都度 1式 原子力機構の指示による(提出場所)原子力機構 鉱山施設課(1) 打合せ議事録採水開始前及び分析中に原子力機構あるいは受注者より発議し、両者の協議の上実… | — |
+| 茨城県 | [【電子入札】【電子契約】複合ビーム加工観察装置の購入](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C00676.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-07-31 | 原文を確認 | ただし、コピーや写真撮影等の行為は禁止する | — |
+| 東京都 | [入札公告「水道情報活用システムに関する事例記事制作・掲載業務」に係る一般競争入札](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/nyusatsu20260731-2.html>) | 独立行政法人情報処理推進機構 | 2026-07-31 | 2026-08-19 | 4.4 費用範囲1 本契約金額には、人件費・執筆・編集・デザイン・写真撮影・図表作成・媒体掲載費用・取材現場への出張に係る旅費その他関連するすべての費用を含むものとする | [入札説明書(PDF:685 KB)](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/rcu1hd0000017sh4-att/nyusatsu20260731-2.pdf>) |
+| 千葉県 | [松契一般第188号 松戸駅西口地下駐車場トイレ改修工事（第1期）（PDF：234KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0731kouji.files/188.pdf>) | 千葉県松戸市 | 2026-07-31 | 2026-07-31 | りたたみ製本 部 本工事中に作成した工事関係書類等をまとめたもの※完成写真の撮影者は、監督員が承諾した撮影者とする | [松契一般第188号 設計図書（PDF：6,513KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0731kouji.files/188s.pdf>) |
 | 千葉県 | [松契一般第187号 松戸市立小金原保育所トイレ改修工事（PDF：233KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0731kouji.files/187.pdf>) | 千葉県松戸市 | 2026-07-31 | 2026-07-31 | 理人以外の検査とする)【工事完了後速やかに】報告1■工事写真(建築工事写真撮影基準に準拠)■1工事記録写真■2完成写真【工事完了後速やかに】写真帳写真帳11建1.2.4電1.2.4機1.2.4代表者■完成図PDF,CADデータCDもしくはDVD2建1.7.2電1.7.2機1.7.2□電子納品電子媒体電子媒体納品書CDも… | [松契一般第187号 設計図書（PDF：11,485KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0731kouji.files/187s.pdf>) |
 | 千葉県 | [我孫子行政サービスセンター窓口業務委託（公契約）](<https://www.city.abiko.chiba.jp/jigyousha/nyusatsukeiyaku/r8_nyusatsujoho/proposal_r8.files/R8.7.31_madoguchi_yoko.pdf>) | 千葉県我孫子市 | 2026-07-31 | 2026-08-24 | (イ) 写真は撮影時期を聴取するとともに、外務省が定める基準に則っているか確認し、受付ができない写真の場合は、再撮影を求めること | [仕様書（PDF：315KB）](<https://www.city.abiko.chiba.jp/jigyousha/nyusatsukeiyaku/r8_nyusatsujoho/proposal_r8.files/R8.7.31_madoguchi_shiyo.pdf>) / [別紙1（個別業務仕様書）（PDF：491KB）](<https://www.city.abiko.chiba.jp/jigyousha/nyusatsukeiyaku/r8_nyusatsujoho/proposal_r8.files/R8.7.31_madoguchi_shiyo_bessi1.pdf>) |
 | 千葉県 | [防災研修事業業務委託に係る企画提案の募集について](<https://www.pref.chiba.lg.jp/bousaik/nyuu-kei/buppin-itaku/nyuusatsukoukoku/bousaikensyu-kikakuteian_r8.html>) | 千葉県 | 2026-07-31 | 2026-09-25 | よる研修(消防学校における研修又は出前講座)イ オンライン会議ツールや動画配信等を活用した研修(以下「オンライン研修」という | [防災研修事業業務企画提案仕様書（PDF：523.8KB）](<https://www.pref.chiba.lg.jp/bousaik/nyuu-kei/buppin-itaku/nyuusatsukoukoku/documents/siyousyor8.pdf>) |

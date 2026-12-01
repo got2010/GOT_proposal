@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-11-30T12:08+09:00（収集時点）
+最終更新：2026-12-01T19:22+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**595件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**599件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 6
 
@@ -56,6 +56,10 @@
 | 東京都 | [2027（令和９）年国民生活基礎調査マニュアル動画・広報用動画改修業務一式](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 厚生労働省 | 2026-08-05 | 2026-09-09 | 2027(令和9)年国民生活基礎調査マニュアル動画・広報用動画改修業務一式 | — |
 | 東京都 | [緊急地震速報20周年映像資料の制作](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-07-29 | 2026-08-19 | 緊急地震速報20周年映像資料の制作 | — |
 | 東京都 | [令和７年度新宿御苑日本館御殿工事（Ⅰ）展示映像撮影業務（総合評価落札方式）](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 環境省 | 2026-07-23 | 2026-08-05 | 令和7年度新宿御苑日本館御殿工事(I)展示映像撮影業務(総合評価落札方式) | — |
+| 東京都 | [江戸川区マイナンバーカード交付等関連業務委託に係るプロポーザルの実施](<https://www.city.edogawa.tokyo.jp/documents/75523/jisshiyoryo_1.pdf>) | 東京都江戸川区 | 2026-11-30 | 2027-01-06 | に関する業務ケ マイナポータル(オンライン資格確認用)設定支援業務コ 写真撮影対応サ 広報業務(申請支援業務を含む)シ 対応内容の記録及び報告ス 問い合わせ対応等に基づいた質疑応答集の更新セ その他付随する業務2 業務の内容ア 案内業務(a) マイナンバーカードの交付及び更新等の手続対象者が来庁時に、予約状況を確認し待… | [江戸川区マイナンバーカード交付等関連業務委託仕様書（PDF：223KB）](<https://www.city.edogawa.tokyo.jp/documents/75523/shiyosho.pdf>) |
+| 栃木県 | [佐野市立葛生義務教育学校スクールバス運行業務委託](<https://www.city.sano.lg.jp/material/files/group/18/081130d01.pdf>) | 栃木県佐野市 | 2026-11-30 | 2026-12-08 | 行に従事する運転手は、業務開始前に市が指定する性暴力防止に関する研修(研修動画の視聴等)を受講すること | [入札説明書 (PDFファイル: 172.8KB)](<https://www.city.sano.lg.jp/material/files/group/18/081130d02.pdf>) / [仕様書 (PDFファイル: 901.5KB)](<https://www.city.sano.lg.jp/material/files/group/18/081130d03.pdf>) |
+| 栃木県 | [佐野市立あそ野学園義務教育学校スクールバス運行業務委託](<https://www.city.sano.lg.jp/material/files/group/18/081130c01.pdf>) | 栃木県佐野市 | 2026-11-30 | 2026-12-08 | 行に従事する運転手は、業務開始前に市が指定する性暴力防止に関する研修(研修動画の視聴等)を受講すること | [入札説明書 (PDFファイル: 172.8KB)](<https://www.city.sano.lg.jp/material/files/group/18/081130c02.pdf>) / [仕様書 (PDFファイル: 970.0KB)](<https://www.city.sano.lg.jp/material/files/group/18/081130c03.pdf>) |
+| 東京都 | [令和９年度国立能楽堂高木等剪定業務委託](<https://www.ntj.jac.go.jp/assets/files/03_chotatsu/noh/2026/11/kokoku_koboku.pdf>) | 独立行政法人日本芸術文化振興会 | 2026-11-30 | 2027-01-14 | (3)実施状況を作業記録写真として撮影、整理する | [入札説明書等 (353.97KB)](<https://www.ntj.jac.go.jp/assets/files/03_chotatsu/noh/2026/11/setsumeisho_koboku.pdf>) / [仕様書等 (528.35KB)](<https://www.ntj.jac.go.jp/assets/files/03_chotatsu/noh/2026/11/shiyosho_koboku.pdf>) |
 | 東京都 | [【公募型プロポーザル】「広報いたばし」編集業務委託事業者の募集](<https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/049/770/bosyu2026.pdf>) | 東京都板橋区 | 2026-11-28 | 2027-01-25 | (3)取材・撮影・原稿作成➀特集版・リニューアル版(特集記事掲載号)において、カメラマン・ライターを手配し、取材・撮影・原稿作成を行う(年6回程度) | [【別紙】仕様書（案） （PDF 185.9KB）](<https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/049/770/siyosyo2026.pdf>) |
 | 東京都 | [国立三瓶青少年交流の家 宿泊棟非常用照明器具LED化工事](<https://www.niye.go.jp/wp-content/uploads/2026/11/20261127%E4%B8%89%E7%93%B6%E5%85%A5%E6%9C%AD%E5%85%AC%E5%91%8A01.pdf>) | 独立行政法人国立青少年教育振興機構 | 2026-11-27 | 2027-01-07 | なお、本項に規定していない事項は「工事写真撮影要領(文部科学省大臣官房文教施設企画・防災部参事官)」に準ずる | [入札説明書（PDF/2MB）](<https://www.niye.go.jp/wp-content/uploads/2026/11/20261127%E4%B8%89%E7%93%B6%E6%9B%B8%E9%A1%9E%E4%B8%80%E5%BC%8F02.pdf>) / [設計図書（PDF/1MB）](<https://www.niye.go.jp/wp-content/uploads/2026/11/20261127%E4%B8%89%E7%93%B6%E4%BB%95%E6%A7%98%E6%9B%B803.pdf>) |
 | 茨城県 | [【電子入札】【電子契約】調整池等の清掃及び汚泥処理作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C04912.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-11-27 | 2027-01-25 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
@@ -112,9 +116,5 @@
 | 東京都 | [令和8年度空中写真ネガフィルムのデジタル化等業務(PDF : 265KB)](<https://www.rinya.maff.go.jp/j/supply/nyusatu/buppin/attach/pdf/sonota-815.pdf>) | 林野庁 | 2026-11-10 | 2026-11-30 | (2)(1)でジオリファレンスした標定図を基に、写真撮影地点のポイントデータ(shape形式)を作成し、別添2に基づき属性情報を入力する | [入札説明書(PDF : 613KB)](<https://www.rinya.maff.go.jp/j/supply/nyusatu/buppin/attach/pdf/sonota-816.pdf>) / [仕様書(PDF : 602KB)](<https://www.rinya.maff.go.jp/j/supply/nyusatu/buppin/attach/pdf/sonota-817.pdf>) |
 | 東京都 | [港区立中学校海外修学旅行事業業務委託事業候補者をプロポーザル方式により募集します](<https://www.city.minato.tokyo.jp/documents/182181/20261106140244.pdf>) | 東京都港区 | 2026-11-09 | 2026-12-25 | 特別支援学級を含む)教員(事務局含む)介助員医療的ケア看護師付添看護師写真撮影事業者1御成門学園御成門中学校西新橋3-25-30 108名 11名 1名 1名 1名 1名 123名 4名 4名 4台2 三田中学校 三田4-13-13 130名 9名 1名 1名 1名 1名 143名 4名 4名 4台3 高松中学校 高輪… | [【別紙１】仕様書（PDF：460KB）](<https://www.city.minato.tokyo.jp/documents/182181/20261106140307.pdf>) |
 | 茨城県 | [（RE-09803）容器内機器流量・温度監視ソフトの作成及び校正作業【掲載期間：2026-11-9～2026-11-30】](<https://www.qst.go.jp/uploaded/attachment/53881.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-11-09 | 原文を確認 | (5) QSTは、立会現場の写真撮影の必要性を認める場合には、撮影できることとする | [仕様書 \[PDFファイル／621KB\]](<https://www.qst.go.jp/uploaded/attachment/53882.pdf>) |
-| 茨城県 | [【電子入札】【電子契約】AGF屋上冷水配管更新作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01747.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-11-09 | 2027-01-06 | 作業記録として適宜写真撮影を行い、作業報告書につけること | — |
-| 茨城県 | [【電子入札】【電子契約】小型無人機対処資機材の導入に伴う環境整備](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01628.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-11-09 | 2026-12-25 | ※4:記録写真について、撮影に当たっては事前に原子力機構の承認を得るものとし、撮影した写真に建屋やフェンス等が含まれないようにすること | — |
-| 東京都 | [日野市立平山季重ふれあい館防水等修繕](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-1104-1-1.pdf>) | 東京都日野市 | 2026-11-06 | 2026-12-03 | 努なお、写真の撮影位置め がわかるよう位置記載るをした図面をと添付すること | [仕様書 （PDF 179.5KB）](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-1104-1-2.pdf>) / [図面 （PDF 793.6KB）](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-1104-1-3.pdf>) |
-| 千葉県 | [松契一般第300号 松戸市市民交流会館文化施設高圧ケーブル交換修繕（PDF：335KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106syuuzen.files/300.pdf>) | 千葉県松戸市 | 2026-11-06 | 2026-11-06 | 特記事項 1.写真は、施工状況がわかるように修繕前・修繕中・修繕後の写真を撮影し、完了届とともに提出すること | [松契一般第300号 設計図書（PDF：1,327KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106syuuzen.files/300s.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-11-30T12:08+09:00（収集時点）
+最終更新：2026-12-01T19:22+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：青森県 岩手県 宮城県 秋田県 山形県 福島県
 
-**317件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**321件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 4 / 4
 
@@ -16,6 +16,10 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 山形県 | [升形治山工事](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/20260715masugata.html>) | 林野庁東北森林管理局山形森林管理署 | 2026-07-15 | 2026-08-27 | れた苗木の規格及び形質を明らかにするため、監督職員の指示により苗木等の写真撮影をしなければならない | [入札公告(PDF : 151KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715masugata-1.pdf>) / [入札説明書(PDF : 215KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715masugata-2.pdf>) / [現場説明書(PDF : 406KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715masugata-5.pdf>) / [特記仕様書(PDF : 3,093KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715masugata-6.pdf>) / [位置図(PDF : 2,241KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715masugata-7.pdf>) |
+| 青森県 | [十三地区漁業集落排水処理施設マンホールポンプ更新工事](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8i.k025.pdf>) | 青森県五所川原市 | 2026-07-15 | 2026-07-23 | 6)品質管理写真 7)出来形管理写真 8)産業廃棄物関係写真 (2)写真の撮影基準 1)写真の撮影にあたっては、工事名、工種内容、測点等の必要な項目を記載した小黒板を写体と共に写し込むこと | [縦覧資料](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8i.j025.zip>) |
+| 青森県 | [旧商工会館解体工事](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8i.k026.pdf>) | 青森県五所川原市 | 2026-07-15 | 2026-07-23 | )について、営繕工事写真撮影要領2.(3)撮影方法に示す項目の電子的記入ができること、かつ信憑性確認(改ざん検知機能)を有するものを使用することとする | [縦覧資料](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8i.j026.zip>) |
+| 宮城県 | [令８−依・宮振・補 伊保石公園市民の森記念館トイレ等改修工事](<https://www.city.shiogama.miyagi.jp/uploaded/life/57549_146066_misc.pdf>) | 宮城県塩竃市 | 2026-07-14 | 2026-07-28 | 記載されていない事項は、「公共建築工事標準仕様書(令和7年・ 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部 令和5年版)及び工事写真撮影ガイドブック(国土交通省大臣官房官庁営繕部監修 令和5年版)監督職員に提出する | [設計書一式 \[その他のファイル／41.33MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/57549_146065_misc.zip>) |
 | 宮城県 | [令８−依・官振・補 伊保石公園市民の森記念館トイレ等改修工事](<https://www.city.shiogama.miyagi.jp/uploaded/life/57496_145889_misc.pdf>) | 宮城県塩竃市 | 2026-07-14 | 2026-07-28 | 記載されていない事項は、「公共建築工事標準仕様書(令和7年・ 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部 令和5年版)及び工事写真撮影ガイドブック(国土交通省大臣官房官庁営繕部監修 令和5年版)監督職員に提出する | [設計書一式 \[その他のファイル／41.33MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/57496_145918_misc.zip>) |
 | 宮城県 | [令８−依・単 旅客ターミナル施設非常用自家発電設備更新工事](<https://www.city.shiogama.miyagi.jp/uploaded/life/57497_145891_misc.pdf>) | 宮城県塩竃市 | 2026-07-14 | 2026-07-28 | 物一式のとりこわし工事に適用とし,機器等の改修工事は適用外※ 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部監修 令和5年版) 及び工事写真撮影ガイドブック (国土交通省大臣官房庁営繕部監修 令和5年版)全 葉図 面 名 称図面番号(令和7年4月1日版)白焼縮小製本A3版二つ折り2部JWW又はDXF形式のCADデー… | [設計書一式 \[その他のファイル／1.07MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/57497_145893_misc.zip>) |
 | 宮城県 | [令８−防安・交 下水道管路耐震化に伴う基礎調査業務委託](<https://www.city.shiogama.miyagi.jp/uploaded/life/57498_145948_misc.pdf>) | 宮城県塩竃市 | 2026-07-14 | 2026-07-28 | 全天球カメラおよび全方位照射型照明を使用してマンホール内部の画像または映像を撮影し,点検を行うものである | [設計書一式 \[その他のファイル／10.41MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/57498_145895_misc.zip>) |

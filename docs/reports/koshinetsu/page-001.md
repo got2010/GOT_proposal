@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-11-30T12:08+09:00（収集時点）
+最終更新：2026-12-01T19:22+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**214件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**216件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -16,6 +16,8 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 山梨県 | [山梨市民総合体育館駐車場造成（その１）工事](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12664.pdf>) | 山梨県山梨市 | 2026-11-30 | 2026-12-07 | おいて指定機械であることを識別するラベルが確認できるように、建設機械を写真撮影し、工事写真帳に添付すること | [第一般７４号 設計書 \[その他のファイル／7.59MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12666.zip>) |
+| 山梨県 | [正徳寺地内 水路改良工事](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12662.pdf>) | 山梨県山梨市 | 2026-11-30 | 2026-12-07 | おいて指定機械であることを識別するラベルが確認できるように、建設機械を写真撮影し、工事写真帳に添付すること | [第一般７３号 設計書 \[その他のファイル／2.03MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12660.zip>) |
 | 新潟県 | [9時30分 寺島網代浜線（寺島2-1工区）道路舗装工事 (圧縮ファイル: 6.7MB)](<https://www.town.seiro.niigata.jp/material/files/group/6/20261208_1.zip>) | 新潟県聖籠町 | 2026-11-27 | 2026-12-07 | を装着した建設機 械を使用する場合、施工現場において使用する建設機械の写真撮影を行い 提出するものとする | — |
 | 長野県 | [令和８年度（翌債）妙高戸隠連山国立公園妙高高原ビジターセンターエントランス改修工事](<https://chubu.env.go.jp/shinetsu/content/000444145.pdf>) | 環境省信越自然環境事務所 | 2026-11-27 | 2026-12-22 | ラー印画紙キャビネ判影業者督職員が承諾する撮実績がある者で、監建築完成写真の撮影の補正を行ったもセル以上で画像半切(324×400mm)・圧縮率1/4程度)カラー木製パネルカラー印画紙キャビネ判工事完成時に次の写真を撮影し、監督職員に提出する | [入札説明書（設計図書を除く）\[PDF 996KB\]](<https://chubu.env.go.jp/shinetsu/content/000444146.pdf>) / [図面・特記仕様書１\[PDF 9.7MB\]](<https://chubu.env.go.jp/shinetsu/content/000444147.pdf>) / [図面・特記仕様書２\[PDF 943KB\]](<https://chubu.env.go.jp/shinetsu/content/000444148.pdf>) |
 | 長野県 | [令和８年度 村単道路改良工事](<https://www.vill.nakagawa.nagano.jp/uploaded/attachment/8816.pdf>) | 長野県中川村 | 2026-11-26 | 原文を確認 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [03 位置図 \[PDFファイル／4.04MB\]](<https://www.vill.nakagawa.nagano.jp/uploaded/attachment/8825.pdf>) / [05 条件明示、特記仕様書 \[PDFファイル／209KB\]](<https://www.vill.nakagawa.nagano.jp/uploaded/attachment/8823.pdf>) / [06 設計図面 \[PDFファイル／2.19MB\]](<https://www.vill.nakagawa.nagano.jp/uploaded/attachment/8824.pdf>) |
@@ -114,7 +116,5 @@
 | 長野県 | [4 巣栗渓谷緑の広場キャンプ場内解体及び整備工事](<https://www.city.ueda.nagano.jp/uploaded/attachment/85697.pdf>) | 長野県上田市 | 2026-09-18 | 2026-10-08 | を行い、工事日誌へ記載するほか、点検内容等を別書面に記録し、実施状況の写真を撮影すること | [設計書 \[PDFファイル／126KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/85700.pdf>) / [設計図 \[PDFファイル／1.04MB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/85702.pdf>) |
 | 長野県 | [東御市防災倉庫新築工事(掲載日:令和8年9月18日)](<https://www.city.tomi.nagano.jp/file/186152.pdf>) | 長野県東御市 | 2026-09-18 | 2026-10-08 | 般 共 通 事 項建設工事公衆災害防止対策要綱 (令和元年)営繕工事写真撮影要領 (令和5年)建築工事標準詳細図 (令和7年)建築工事安全施工技術指針 (令和7年)公共建築改修工事標準仕様書(建築工事編) (令和4年度版)建築物解体工事共通仕様書 (令和4年)公共建築木造工事標準仕様書 (令和4年)デジタル工事写真の小… | [電子入札案件に紙入札により参加する場合の注意事項(pdf 129 kb)](<https://www.city.tomi.nagano.jp/file/183935.pdf>) / [01【案内図】東御市防災倉庫新築工事(pdf 348 kb)](<https://www.city.tomi.nagano.jp/file/186147.pdf>) / [02【金抜設計書】東御市防災倉庫新築工事(pdf 179 kb)](<https://www.city.tomi.nagano.jp/file/186148.pdf>) / [02【金抜設計書】東御市防災倉庫新築工事(xlsx 270 kb)](<https://www.city.tomi.nagano.jp/file/186149.xlsx>) / [03【実施設計図】東御市防災倉庫新築工事(pdf 3,613 kb)](<https://www.city.tomi.nagano.jp/file/186150.pdf>) |
 | 長野県 | [田沢減圧槽フロート弁及び仕切弁更新工事(掲載日:令和8年9月18日)](<https://www.city.tomi.nagano.jp/file/186171.pdf>) | 長野県東御市 | 2026-09-18 | 2026-10-08 | 事記録写真(1) 請負者は、工事着手に先立ち、「施行計画書 工事記録,写真撮影計画書」を作成し、係員に提出すること | [電子入札案件に紙入札により参加する場合の注意事項(pdf 129 kb)](<https://www.city.tomi.nagano.jp/file/183935.pdf>) / [02【特記仕様書】田沢減圧槽フロート弁及び仕切弁更新工事(pdf 173 kb)](<https://www.city.tomi.nagano.jp/file/186166.pdf>) / [04【平図面】田沢減圧槽フロート弁及び仕切弁更新工事(pdf 34 kb)](<https://www.city.tomi.nagano.jp/file/186168.pdf>) / [05【部材断面図】田沢減圧槽フロート弁及び仕切弁更新工事(pdf 94 kb)](<https://www.city.tomi.nagano.jp/file/186169.pdf>) / [06【金抜設計書】田沢減圧槽フロート弁及び仕切弁更新工事(pdf 126 kb)](<https://www.city.tomi.nagano.jp/file/186170.pdf>) |
-| 長野県 | [令和8年度 町単道路舗装事業町道2383号線工事（令和8年9月18日公告）](<https://www.town.tatsuno.lg.jp/material/files/group/3/01_kokoku911.pdf>) | 長野県辰野町 | 2026-09-18 | 2026-10-08 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [2 設計書 (PDFファイル: 29.3KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/02_sekkeisyo911.pdf>) / [3 特記仕様書 (PDFファイル: 179.4KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/03_tokkisiyo911.pdf>) / [5 位置図 (PDFファイル: 240.3KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/05_itizu911.pdf>) / [6 図面 (PDFファイル: 26.1KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/06_zumen911.pdf>) / [7 工事内訳書 (Excelファイル: 42.0KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/07_utiwake911.xls>) |
-| 長野県 | [令和8年度 町単道路舗装事業町道1523号線工事（令和8年9月18日公告）](<https://www.town.tatsuno.lg.jp/material/files/group/3/01_kokoku910.pdf>) | 長野県辰野町 | 2026-09-18 | 2026-10-08 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [2 設計書 (PDFファイル: 29.3KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/02_sekkeisyo910.pdf>) / [3 特記仕様書 (PDFファイル: 172.4KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/03_tokkisiyo910.pdf>) / [5 位置図 (PDFファイル: 250.7KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/05_itizu910.pdf>) / [6 図面 (PDFファイル: 18.9KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/06_zumen910.pdf>) / [7 工事内訳書 (Excelファイル: 42.0KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/07_utiwake910.xls>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

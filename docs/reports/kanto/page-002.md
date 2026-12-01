@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-11-30T12:08+09:00（収集時点）
+最終更新：2026-12-01T19:22+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**595件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**599件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 6
 
@@ -16,6 +16,10 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 茨城県 | [【電子入札】【電子契約】AGF屋上冷水配管更新作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01747.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-11-09 | 2027-01-06 | 作業記録として適宜写真撮影を行い、作業報告書につけること | — |
+| 茨城県 | [【電子入札】【電子契約】小型無人機対処資機材の導入に伴う環境整備](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01628.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-11-09 | 2026-12-25 | ※4:記録写真について、撮影に当たっては事前に原子力機構の承認を得るものとし、撮影した写真に建屋やフェンス等が含まれないようにすること | — |
+| 東京都 | [日野市立平山季重ふれあい館防水等修繕](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-1104-1-1.pdf>) | 東京都日野市 | 2026-11-06 | 2026-12-03 | 努なお、写真の撮影位置め がわかるよう位置記載るをした図面をと添付すること | [仕様書 （PDF 179.5KB）](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-1104-1-2.pdf>) / [図面 （PDF 793.6KB）](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-1104-1-3.pdf>) |
+| 千葉県 | [松契一般第300号 松戸市市民交流会館文化施設高圧ケーブル交換修繕（PDF：335KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106syuuzen.files/300.pdf>) | 千葉県松戸市 | 2026-11-06 | 2026-11-06 | 特記事項 1.写真は、施工状況がわかるように修繕前・修繕中・修繕後の写真を撮影し、完了届とともに提出すること | [松契一般第300号 設計図書（PDF：1,327KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106syuuzen.files/300s.pdf>) |
 | 千葉県 | [松契一般第297号 松戸市立小中学校屋内消火栓ポンプ修繕（PDF：344KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106syuuzen.files/297.pdf>) | 千葉県松戸市 | 2026-11-06 | 2026-11-06 | (5)工程写真は、修繕前・修繕中・修繕後の写真を撮影し、提出すること | [松契一般第297号 設計図書（PDF：581KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106syuuzen.files/297s.pdf>) |
 | 千葉県 | [松契一般第298号 法面等定期点検業務委託（PDF：352KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106sokuryou.files/298.pdf>) | 千葉県松戸市 | 2026-11-06 | 2026-11-30 | 点検に伴う交通規制の方法、近接手段等について現場の概況を調査して記録(写真撮影含む)するものとする | [松契一般第298号 設計図書（PDF：2,466KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106sokuryou.files/298s.pdf>) |
 | 千葉県 | [松契一般第312号 街路樹せん定委託（西馬橋イチョウ通り他）（PDF：138KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106itaku.files/312.pdf>) | 千葉県松戸市 | 2026-11-06 | 2026-11-12 | の作業を行う場合はそれらの作業内容毎)に、同一の構図で作業前・中・後の写真を撮影すること | [松契一般第312号 設計図書（PDF：1,640KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1106itaku.files/312s.pdf>) |
@@ -112,9 +116,5 @@
 | 東京都 | [2026.10.06 入札公告13 細胞培養分取システム 一式](<https://www.tmd.ac.jp/archive-tmdu/zaimukeiyaku/%E2%96%B62026.10.06_%E5%85%A5%E6%9C%AD%E5%85%AC%E5%91%8A13_%E7%B4%B0%E8%83%9E%E5%9F%B9%E9%A4%8A%E5%88%86%E5%8F%96%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%20%E4%B8%80%E5%BC%8F.pdf>) | 国立大学法人東京科学大学 | 2026-10-06 | 原文を確認 | 教育研究評議会学長選考・監察会議広報誌・刊行物広報誌・刊行物トップ大学紹介動画大学紹介動画トップ大学紹介動画キャンパスライフ編留学制度編多職種連携教育編学長×医学部学生懇談学長×歯学部学生懇談東京医科歯科大学の歴史大学概要(冊子)統合報告書広報誌広報誌トップ広報誌「Bloom! 医科歯科大」英語版広報誌「TMDU AN… | — |
 | 埼玉県 | [【10月6日公告】狭山市立柏原中学校除湿温度保持工事（電気設備）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202610061.files/8-30_koukoku.pdf>) | 埼玉県狭山市 | 2026-10-06 | 原文を確認 | (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を (6)改修工事等を施工する場合、… | [入札説明書（PDF・86KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202610061.files/8-30-1_nyuusatusetumeisyo.pdf>) / [図面（PDF・7,653KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202610061.files/8-30-2_zumen.pdf>) / [別紙\_参考数量（別紙明細）（PDF・175KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202610061.files/8-30-4_sankousuuryou_bessi.pdf>) / [参考様式：内訳書（建設工事）（ワード・19KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202610061.files/uchiwakekouji_202512.docx>) / [様式一式（工事・単体企業用）（ワード・105KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202610061.files/kouhosyayousikitantai.doc>) |
 | 茨城県 | [千代田義務教育学校スクールバス運行業務委託](<https://www.city.kasumigaura.lg.jp/data/doc/1791189587_doc_203_0.pdf>) | 茨城県かすみがうら市 | 2026-10-06 | 2026-10-23 | 行に従事する運転手は、業務開始前に市が指定する性暴力防止に関する研修(研修動画の視聴等)を受講すること | [仕様書](<https://www.city.kasumigaura.lg.jp/data/doc/1791189592_doc_203_0.pdf>) |
-| 茨城県 | [霞ヶ浦北小学校スクールバス運行業務委託](<https://www.city.kasumigaura.lg.jp/data/doc/1791189579_doc_203_0.pdf>) | 茨城県かすみがうら市 | 2026-10-06 | 2026-10-23 | 行に従事する運転手は、業務開始前に市が指定する性暴力防止に関する研修(研修動画の視聴等)を受講すること | [仕様書](<https://www.city.kasumigaura.lg.jp/data/doc/1791189584_doc_203_0.pdf>) |
-| 茨城県 | [霞ヶ浦中学校スクールバス運行業務委託](<https://www.city.kasumigaura.lg.jp/data/doc/1791189571_doc_203_0.pdf>) | 茨城県かすみがうら市 | 2026-10-06 | 2026-10-23 | 行に従事する運転手は、業務開始前に市が指定する性暴力防止に関する研修(研修動画の視聴等)を受講すること | [仕様書](<https://www.city.kasumigaura.lg.jp/data/doc/1791189576_doc_203_0.pdf>) |
-| 茨城県 | [霞ヶ浦南小学校スクールバス運行業務委託](<https://www.city.kasumigaura.lg.jp/data/doc/1791189563_doc_203_0.pdf>) | 茨城県かすみがうら市 | 2026-10-06 | 2026-10-23 | 行に従事する運転手は、業務開始前に市が指定する性暴力防止に関する研修(研修動画の視聴等)を受講すること | [仕様書](<https://www.city.kasumigaura.lg.jp/data/doc/1791189568_doc_203_0.pdf>) |
-| 埼玉県 | [【10月5日公告】下川原雨水管耐震化工事（第3工区）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610052.files/8-605_606_koukoku.pdf>) | 埼玉県狭山市 | 2026-10-05 | 原文を確認 | 1 工事概要2 職務分担および緊急時の連絡体制3 工事記録写真撮影計画4 実施工程表5 工法6 主要機械7 主要資材8 材料設計および水理性能評価9 材料品質証明の内容10 施工管理11 品質管理12 環境対策13 安全・衛生管理14 材料の製造から使用までの保管期間と保管方法15 材料の運搬方法16 工事記録等の管理… | [入札説明書（PDF・110KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610052.files/8-605-1_nyuusatusetumeisyo.pdf>) / [位置図（PDF・182KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610052.files/8-605-2_itizu.pdf>) / [仕様書（PDF・148KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610052.files/8-605-3_siyousyo.pdf>) / [特記仕様書（PDF・509KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610052.files/8-605-4_tokkisiyousyo.pdf>) / [設計図（PDF・605KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610052.files/8-605-6_sekkeizu.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)
