@@ -2,20 +2,26 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-01T19:22+09:00（収集時点）
+最終更新：2026-12-03T02:12+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**599件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**605件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
-## 一覧 6 / 6
+## 一覧 6 / 7
 
-[この地域の目次](README.md) ｜ [前の100件](page-005.md)
+[この地域の目次](README.md) ｜ [前の100件](page-005.md) ｜ [次の100件](page-007.md)
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 神奈川県 | [第38回住生活月間中央イベントに係るＵＲ都市機構展示ブースの制作運営等業務 （令和8年7月31日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43808_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-07-31 | 2026-09-04 | ・放映用映像映像:映像データの素材は発注者から提供編集:受注者にて受領した映像データの素材を編集繰り返し再生されるようにすること※提出時はUSBにデータを格納し2個提出すること | [仕様書\[711KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43808_4.pdf>) |
+| 神奈川県 | [植物管理及び団地屋外環境整備に関する技術資料作成その他業務 （令和8年7月31日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43811_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-07-31 | 2026-09-16 | 典の明示できる図表、既往成果を用いることは支障ないが、本件のために特に作成したCG、詳細図面等を用いることは認めない | [仕様書\[586KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43811_4.pdf>) |
+| 茨城県 | [(RE-06749)インバータ棟屋根防水補修工事【掲載期間:2026-7-31～2026-8-21】（令和8年8月7日付 入札公告の変更・質問回答書掲載）](<https://www.qst.go.jp/uploaded/attachment/52693.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-07-31 | 2026-09-18 | c.工事写真 1部(a)撮影箇所a)工事竣工後では確認困難な箇所 | [仕様書 \[PDFファイル／1.13MB\]](<https://www.qst.go.jp/uploaded/attachment/52557.pdf>) |
+| 茨城県 | [（RE-04811）容器内コイル冷却水温度計測システムの整備【掲載期間：2026-07-31～2026-08-06】](<https://www.qst.go.jp/uploaded/attachment/52601.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-07-31 | 原文を確認 | (5) QSTは、立会現場の写真撮影の必要性を認める場合には、撮影できることとする | [仕様書 \[PDFファイル／1.99MB\]](<https://www.qst.go.jp/uploaded/attachment/52602.pdf>) |
+| 茨城県 | [（RE-05964）JT-60制御棟照明器具更新工事【掲載期間：2026-07-31～2026-08-27】](<https://www.qst.go.jp/uploaded/attachment/52511.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-07-31 | 2026-09-30 | デジタルカメラで撮影する場合は、国土交通省が定めた「営繕工事写真撮影要領」有効画素数100~300万画素数程度の仕様とする | [仕様書 \[PDFファイル／1.26MB\]](<https://www.qst.go.jp/uploaded/attachment/52540.pdf>) |
+| 茨城県 | [(RE-06749)インバータ棟屋根防水補修工事【掲載期間:2026-7-31～2026-8-21】](<https://www.qst.go.jp/uploaded/attachment/52594.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-07-31 | 2026-09-18 | c.工事写真 1部(a)撮影箇所a)工事竣工後では確認困難な箇所 | [仕様書 \[PDFファイル／1.13MB\]](<https://www.qst.go.jp/uploaded/attachment/52557.pdf>) |
 | 茨城県 | [【電子入札】【電子契約】ウラン移動に係る水試料の採水及び水質分析](<https://keiyaku.jaea.go.jp/compe/02/pdf/0810C00191.pdf>) | 国立研究開発法人日本原子力研究開発機構人形峠 | 2026-07-31 | 2026-09-16 | 翌朝のミーティングまで 1部 必要に応じて撮影許可証 〇 構内における写真撮影時打合せ議事録 打合せ後速やかに 2部分析結果報告書 納期まで 2部その他 その都度 1式 原子力機構の指示による(提出場所)原子力機構 鉱山施設課(1) 打合せ議事録採水開始前及び分析中に原子力機構あるいは受注者より発議し、両者の協議の上実… | — |
 | 茨城県 | [【電子入札】【電子契約】複合ビーム加工観察装置の購入](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C00676.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-07-31 | 原文を確認 | ただし、コピーや写真撮影等の行為は禁止する | — |
 | 東京都 | [入札公告「水道情報活用システムに関する事例記事制作・掲載業務」に係る一般競争入札](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/nyusatsu20260731-2.html>) | 独立行政法人情報処理推進機構 | 2026-07-31 | 2026-08-19 | 4.4 費用範囲1 本契約金額には、人件費・執筆・編集・デザイン・写真撮影・図表作成・媒体掲載費用・取材現場への出張に係る旅費その他関連するすべての費用を含むものとする | [入札説明書(PDF:685 KB)](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/rcu1hd0000017sh4-att/nyusatsu20260731-2.pdf>) |
@@ -110,10 +116,5 @@
 | 埼玉県 | [駒場運動公園健全性調査業務の入札情報](<https://www.city.saitama.lg.jp/005/001/017/006/003/p131916_d/fil/1_.pdf>) | 埼玉県さいたま市 | 2026-07-13 | 2026-08-06 | 劣化や不具合が見つかった場合は写真を撮影し、その位置を平面図等に記録する | [2\_業務委託特記仕様書（PDF形式 889キロバイト）](<https://www.city.saitama.lg.jp/005/001/017/006/003/p131916_d/fil/2_.pdf>) / [3\_入札説明書（PDF形式 138キロバイト）](<https://www.city.saitama.lg.jp/005/001/017/006/003/p131916_d/fil/3_.pdf>) |
 | 埼玉県 | [富士見市中央防災センター建設工事](<https://www.city.fujimi.saitama.jp/60jigyo/17nyuusatsu/2013-0404-1602-175/2013nyusatu/R8ippankyousoukokuji.files/08_kokuji0713.pdf>) | 埼玉県富士見市 | 2026-07-13 | 原文を確認 | (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を 行う | [仕様書（PDF：22,308KB）](<https://www.city.fujimi.saitama.jp/60jigyo/17nyuusatsu/2013-0404-1602-175/2013nyusatu/R8ippankyousoukokuji.files/08_shiyousho0713.pdf>) |
 | 茨城県 | [Ｒ８建築音響実験棟残響室吸音改修工事](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260727/ippan/14%2026-0001/26-0001.pdf>) | 国立研究開発法人建築研究所 | 2026-07-13 | 原文を確認 | (原本及びアルバム)については、原則デジタル写真とし、仕様は「営繕工事写真撮影要領(令和5年改定 国土交通省大臣官房官庁営繕部制定)」とする | [入札説明書](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260727/ippan/14%2026-0001/26-0002.pdf>) / [仕 様 書](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260727/ippan/14%2026-0001/26-0003.pdf>) |
-| 茨城県 | [画像情報棟防水改修工事](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260727/ippan/13%2026-0001/26-0001.pdf>) | 国立研究開発法人建築研究所 | 2026-07-13 | 原文を確認 | (原本及びアルバム)については、原則デジタル写真とし、仕様は「営繕工事写真撮影要領(令和5年改定 国土交通省大臣官房官庁営繕部制定)」とする | [入札説明書](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260727/ippan/13%2026-0001/26-0002.pdf>) / [仕 様 書](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260727/ippan/13%2026-0001/26-0003.pdf>) |
-| 茨城県 | [Ｒ８建築音響実験棟残響室吸音改修工事](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260713/ippan/14%2026-0001/26-0001.pdf>) | 国立研究開発法人建築研究所 | 2026-07-13 | 原文を確認 | (原本及びアルバム)については、原則デジタル写真とし、仕様は「営繕工事写真撮影要領(令和5年改定 国土交通省大臣官房官庁営繕部制定)」とする | [入札説明書](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260713/ippan/14%2026-0001/26-0002.pdf>) / [仕 様 書](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260713/ippan/14%2026-0001/26-0003.pdf>) |
-| 茨城県 | [画像情報棟防水改修工事](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260713/ippan/13%2026-0001/26-0001.pdf>) | 国立研究開発法人建築研究所 | 2026-07-13 | 原文を確認 | (原本及びアルバム)については、原則デジタル写真とし、仕様は「営繕工事写真撮影要領(令和5年改定 国土交通省大臣官房官庁営繕部制定)」とする | [入札説明書](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260713/ippan/13%2026-0001/26-0002.pdf>) / [仕 様 書](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260713/ippan/13%2026-0001/26-0003.pdf>) |
-| 東京都 | [国立文楽劇場非常放送設備更新工事](<https://www.ntj.jac.go.jp/assets/files/004_NYUSATSU/R8/R8_7/BUNRAKU_HOSOSETSUBI/0713_kokoku.pdf>) | 独立行政法人日本芸術文化振興会 | 2026-07-13 | 2026-09-09 | 無 指定部分○有 6.指定部分工期 年 月 日II 工 事 仕 様工事写真撮影要領(令和元年7月)○ 文部科学省電気設備工事標準図(特記基準)(平成31年版)(以下「文科標準図」という | [入札説明書等 (420.99KB)](<https://www.ntj.jac.go.jp/assets/files/004_NYUSATSU/R8/R8_7/BUNRAKU_HOSOSETSUBI/0713_setsumeisho.pdf>) / [工事概要 (1.16MB)](<https://www.ntj.jac.go.jp/assets/files/004_NYUSATSU/R8/R8_7/BUNRAKU_HOSOSETSUBI/0713_gaiyo.pdf>) |
-| 茨城県 | [【電子入札】【電子契約】FMF低圧ターボ冷凍機定期点検](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C00896.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-07-13 | 2026-08-28 | 6 写真を撮影し、作業報告書に添付すること | — |
 
-[この地域の目次](README.md) ｜ [前の100件](page-005.md)
+[この地域の目次](README.md) ｜ [前の100件](page-005.md) ｜ [次の100件](page-007.md)

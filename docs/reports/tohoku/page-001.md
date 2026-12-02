@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-01T19:22+09:00（収集時点）
+最終更新：2026-12-03T02:12+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：青森県 岩手県 宮城県 秋田県 山形県 福島県
 
-**321件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**322件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 4
 
@@ -23,6 +23,7 @@
 | 秋田県 | [【東北地整 秋田】秋田河川国道事務所管内航空写真撮影業務](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-08-17 | 2026-09-16 | 【東北地整 秋田】秋田河川国道事務所管内航空写真撮影業務 | — |
 | 岩手県 | [【東北地整 北上川ダム統管】北上川ダム統管航空写真撮影業務](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-07-21 | 原文を確認 | 【東北地整 北上川ダム統管】北上川ダム統管航空写真撮影業務 | — |
 | 岩手県 | [龍泉洞洞内解説映像コンテンツ制作業務にかかる公募型プロポーザルの実施について](<https://www.town.iwaizumi.lg.jp/docs/2026071400011/file_contents/00.pdf>) | 岩手県岩泉町 | 2026-07-17 | 2026-09-04 | 龍泉洞洞内解説映像コンテンツ制作業務にかかる公募型プロポーザルの実施について | — |
+| 宮城県 | [仕様書（PDF：5,446KB）](<https://www.city.tagajo.miyagi.jp/kanzai/shise/shigoto/nyusatsu/documents/siyosyo__kanrosyuzen.pdf>) | 宮城県多賀城市 | 2026-12-01 | 原文を確認 | 1 工事概要2 職務分担および緊急時の連絡体制3 工事記録写真撮影計画4 実施工程表5 施工工法6 主要機械7 主要資材8 施工管理9 品質管理10 環境対策11 安全・衛生管理12 工事記録等の管理413 その他、監督員の指示事項等4.2 職務分担および緊急時の連絡体制1.受注者は、主任技術者を定めて工事現場に配置し… | — |
 | 宮城県 | [令８−防安・交 藤倉汚水ポンプ場改築工事](<https://www.city.shiogama.miyagi.jp/uploaded/life/59851_154901_misc.pdf>) | 宮城県塩竃市 | 2026-11-30 | 2026-12-02 | 監督職員)における「現場臨場の削減による効率的な時間の活用」を目指し、動画撮影用のカメラ(スマートフォンやウェアラブルカメラ等)とWeb会議システム等を介して「段階確認」、「材料確認」「立会」等の遠隔臨場を行うものである | [設計書一式 \[その他のファイル／12.57MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/59851_154903_misc.zip>) |
 | 宮城県 | [仙台市立小中学校学習支援ソフトウェア調達等業務委託 入札説明書 その2（PDF：2,960KB）](<https://www.city.sendai.jp/buppin/jigyosha/keyaku/kekka/r8itaku/documents/04-02_subcontractforprocurementoflearningsupportsoftwarefors_261130.pdf>) | 宮城県仙台市 | 2026-11-30 | 原文を確認 | ス 撮影した動画や音声、写真、PDF ファイルを最大 2GB までスライドに貼り付けることができ、スライド上でそのまま再生することができること | — |
 | 青森県 | [令和8年度 林道等除雪作業（白沢林道外）外5](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/tugaru/261130josetu_shikatu.html>) | 林野庁東北森林管理局津軽森林管理署 | 2026-11-30 | 2026-12-17 | 了時に表示板等に日時、作業内容等を記載の上、使用機械と作業場所が入った写真を撮影すること | [入札公告(PDF : 251KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/tugaru/./attach/pdf/261130josetu_shikatu-1.pdf>) / [（2）入札説明書(PDF : 241KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/tugaru/./attach/pdf/261130josetu_shikatu-3.pdf>) / [（5）除排雪作業仕様書および除排雪作業実施要領(PDF : 285KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/tugaru/./attach/pdf/261130josetu_shikatu-6.pdf>) / [（6）除雪箇所位置図(PDF : 7,352KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/tugaru/./attach/pdf/261130josetu_shikatu-7.pdf>) / [（7）紙入札参加承諾願(PDF : 21KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/tugaru/./attach/pdf/261130josetu_shikatu-8.pdf>) |
@@ -115,6 +116,5 @@
 | 秋田県 | [【入札】第５０回全国高等学校総合文化祭大会記録集製作等業務委託の条件付き一般競争入札を行います。](<https://www.pref.akita.lg.jp/uploads/public/archive_0000099947_00/01%E3%80%80%E6%9D%A1%E4%BB%B6%E4%BB%98%E3%81%8D%E4%B8%80%E8%88%AC%E7%AB%B6%E4%BA%89%E5%85%A5%E6%9C%AD%E5%85%AC%E5%91%8A.pdf>) | 秋田県 | 2026-10-09 | 2026-10-16 | 4 大会記録映像大会記録映像DVDは別途提供する | [02-1 【仕様書】大会記録集製作等業務委託 \[135KB\]](<https://www.pref.akita.lg.jp/uploads/public/archive_0000099947_00/02-1%E3%80%80%E3%80%90%E4%BB%95%E6%A7%98%E6%9B%B8%E3%80%91%E5%A4%A7%E4%BC%9A%E8%A8%98%E9%8C%B2%E9%9B%86%E8%A3%BD%E4%BD%9C%E7%AD%89%E6%A5%AD%E5%8B%99%E5%A7%94%E8%A8%97.pdf>) / [02-2 【別紙１】大会記録集\_編集計画書 \[56KB\]](<https://www.pref.akita.lg.jp/uploads/public/archive_0000099947_00/02-2%E3%80%80%E3%80%90%E5%88%A5%E7%B4%99%EF%BC%91%E3%80%91%E5%A4%A7%E4%BC%9A%E8%A8%98%E9%8C%B2%E9%9B%86_%E7%B7%A8%E9%9B%86%E8%A8%88%E7%94%BB%E6%9B%B8.pdf>) / [02-3 【別紙２】大会記録集\_発送先一覧 \[56KB\]](<https://www.pref.akita.lg.jp/uploads/public/archive_0000099947_00/02-3%E3%80%80%E3%80%90%E5%88%A5%E7%B4%99%EF%BC%92%E3%80%91%E5%A4%A7%E4%BC%9A%E8%A8%98%E9%8C%B2%E9%9B%86_%E7%99%BA%E9%80%81%E5%85%88%E4%B8%80%E8%A6%A7.pdf>) |
 | 青森県 | [ナラ枯れ防除事業請負（中里・今泉・市浦地区）](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/kanagi/naragare261008.html>) | 林野庁東北森林管理局津軽森林管理署金木支署 | 2026-10-08 | 2026-11-17 | 出来形管理基準(b) 出来形図面(3) 実行記録写真 (a) 実行記録写真の撮影要領(b) 実行記録写真の撮影と整理4.管理の実施(1) 現場代理人は、作業の実施の都度、その結果を記録するとともに、その結果に基づいて適切な実行管理を行わなければならない | [入札公告(PDF : 182KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/kanagi/./attach/pdf/naragare261008-8.pdf>) / [01\_入札説明書(PDF : 202KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/kanagi/./attach/pdf/naragare261008-9.pdf>) / [02\_申請書様式・記載要領(PDF : 195KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/kanagi/./attach/pdf/naragare261008-1.pdf>) / [03\_造林事業標準仕様書・特記仕様書(PDF : 824KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/kanagi/./attach/pdf/naragare261008-10.pdf>) / [06\_図面(PDF : 9,314KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/kanagi/./attach/pdf/naragare261008-4.pdf>) |
 | 宮城県 | [令和7年度(繰) 野球場スタンド改修工事（その２）【入札公告】](<https://www.city.kakuda.lg.jp/uploaded/attachment/11059.pdf>) | 宮城県角田市 | 2026-10-07 | 原文を確認 | ・フリーアルバム・ 箇所 枚 (台紙寸法323×270程度)・営繕工事写真撮影要領により、完成届に添付する完成写真とは別に次のものを原本(電子媒体)とともに監督職員に提出する | [図面 \[PDFファイル／16.14MB\]](<https://www.city.kakuda.lg.jp/uploaded/attachment/11060.pdf>) / [公開数量表 \[PDFファイル／239KB\]](<https://www.city.kakuda.lg.jp/uploaded/attachment/11061.pdf>) |
-| 福島県 | [大熊町農業復興の歩みを伝える魅力発信業務公募型プロポーザルについて](<https://www.town.okuma.fukushima.jp/uploaded/attachment/12070.pdf>) | 福島県大熊町 | 2026-10-07 | 2026-11-05 | イベントへの参加・体験を通じて、YouTubeやInstagram等で動画・写真コンテンツを制作・発信する | [仕様書 \[PDFファイル／253KB\]](<https://www.town.okuma.fukushima.jp/uploaded/attachment/12071.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

@@ -2,20 +2,26 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-01T19:22+09:00（収集時点）
+最終更新：2026-12-03T02:12+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**599件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**605件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
-## 一覧 5 / 6
+## 一覧 5 / 7
 
 [この地域の目次](README.md) ｜ [前の100件](page-004.md) ｜ [次の100件](page-006.md)
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 茨城県 | [【電子入札】【電子契約】ふげん敷地内斜面復旧工事](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00667.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-09-03 | 2026-10-15 | て、部品の取外し及び取付けを伴う作業がある場合には、分解前に当該箇所の写真を撮影し、点検後の部品の取付けの際に当該写真を確認し、取付けることを記載すること | — |
+| 茨城県 | [【電子入札】【電子契約】高速炉安全性第2試験室 実験準備室屋根の補修作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01263.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-09-03 | 2026-10-19 | 仕様書「1.7 提出書類」5))・作業前・中・後、材料搬入時、検査時の写真撮影を行い、写真帳としてまとめる他、完成図面を含めた作業完了報告書を作成し、原子力機構へ提出する | — |
+| 茨城県 | [【電子入札】【電子契約】UFターボ冷凍機点検整備作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C03407.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-09-03 | 2026-10-20 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
+| 埼玉県 | [【9月2日公告】狭山市立柏原中学校除湿温度保持工事（電気設備）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202609021.files/8-29_koukoku.pdf>) | 埼玉県狭山市 | 2026-09-02 | 原文を確認 | (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を (6)改修工事等を施工する場合、… | [入札説明書（PDF・86KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202609021.files/8-29-1_nyuusatusetumeisyo.pdf>) / [図面（PDF・7,653KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202609021.files/8-29-2_zumen.pdf>) / [参考様式：内訳書（建設工事）（ワード・19KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202609021.files/uchiwakekouji_202512.docx>) / [様式一式（工事・単体企業用）（ワード・105KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202609021.files/kouhosyayousikitantai.doc>) |
+| 茨城県 | [R8国補公下（更生）第1号](<https://www.city.tsuchiura.lg.jp/data/doc/1788314123_doc_245_0.pdf>) | 茨城県土浦市 | 2026-09-02 | 2026-09-25 | 1 工事概要2 職務分担及び緊急時の連絡体制3 工事記録写真撮影計画4 実務工程表5 施工工法(※)6 主要機械7 主要資材8 材料設計及び水理性能評価9 材料品質証明の内容10 前処理計画(※)11 施工管理(※)12 品質管理(※)13 環境対策14 安全・衛生管理15 材料の製造から使用までの保管期間と保管方法1… | [設計図書等](<https://www.city.tsuchiura.lg.jp/data/doc/1788314359_doc_245_0.zip>) / [位置図](<https://www.city.tsuchiura.lg.jp/data/doc/1788314173_doc_245_0.pdf>) |
+| 群馬県 | [令和8年度 富岡小学校南校舎解体工事](<https://www.city.tomioka.lg.jp/www/contents/1787199556059/simple/26100121k.pdf>) | 群馬県富岡市 | 2026-09-02 | 原文を確認 | の・ 建設工事執行規則・ 建設工事元請・下請関係適正化要綱・ 建築工事写真撮影要領及び工事写真撮影ガイドブック(CORINS)の登録・ 適用しない※ 適用する(請負精算額が500万円以上の場合) 3.工事実績情報技術者※ 適用しない ・ 適用する 4.電気保安工事の施工中に事故が発生した場合は,直ちに監督職員に通報する… | [（PDF／521KB）](<https://www.city.tomioka.lg.jp/www/contents/1787199556059/simple/26100121s1.pdf>) / [（PDF／5MB）](<https://www.city.tomioka.lg.jp/www/contents/1787199556059/simple/26100121s2.pdf>) / [（PDF／9MB）](<https://www.city.tomioka.lg.jp/www/contents/1787199556059/simple/26100121s3.pdf>) / [（PDF／7MB）](<https://www.city.tomioka.lg.jp/www/contents/1787199556059/simple/26100121s4.pdf>) |
 | 神奈川県 | [ＵＲ賃貸住宅におけるホールライフカーボン算定等検討業務（その２） （令和8年9月2日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43937_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-09-02 | 2026-10-09 | 料収集、要約といった簡易な業務・ トレース業務、模型製作、パース作成、写真撮影・ 計算(日影、省エネルギー関係、防災関係)・ データ入力(CAD、電算)※ 記載のない内容を再委託する場合は、その作業の質と表の範囲を勘案して判断する7ものとする | [仕様書\[219KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43937_4.pdf>) |
 | 東京都 | [港区放課GO→クラブあかばね運営事業候補者をプロポーザル方式により募集します](<https://www.city.minato.tokyo.jp/documents/180076/20260831103735.pdf>) | 東京都港区 | 2026-09-01 | 2026-11-04 | から9月4日(金)午後5時までウ 見学時における注意事項・会場の様子を写真・動画等で撮影する場合、個人情報保護の観点から、児童等の顔や氏名が特定できるような撮影は禁止します | [【別紙1】仕様書（PDF：647KB）](<https://www.city.minato.tokyo.jp/documents/180076/20260828225950.pdf>) |
 | 東京都 | [港区放課GO→クラブしば運営事業候補者をプロポーザル方式により募集します](<https://www.city.minato.tokyo.jp/documents/180077/20260831123253.pdf>) | 東京都港区 | 2026-09-01 | 2026-11-04 | から9月3日(木)午後5時までウ 見学時における注意事項・会場の様子を写真・動画等で撮影する場合、個人情報保護の観点から、児童等の顔や氏名が特定できるような撮影は禁止します | [【別紙1】仕様書（PDF：640KB）](<https://www.city.minato.tokyo.jp/documents/180077/20260831130037.pdf>) |
@@ -110,11 +116,5 @@
 | 茨城県 | [【電子入札】【電子契約】再処理第2変電所等受変電設備点検等作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C02899.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-08-03 | 2026-09-17 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
 | 千葉県 | [柏市上下水道料金徴収等業務委託に係る公募型プロポーザル方式の実施について](<https://www.city.kashiwa.lg.jp/documents/46354/01bosyuu-youryou.pdf>) | 千葉県柏市 | 2026-08-03 | 2026-11-16 | ア 現地確認の結果,次のいずれかに該当する場合は,接続状況がわかる写真を撮影し,料金業務担当部署に速やかに報告すること | [06柏市上下水道料金徴収等業務委託仕様書（一総論）（PDF：377KB）](<https://www.city.kashiwa.lg.jp/documents/46354/0601shiyousyo-souron.pdf>) / [07柏市上下水道料金徴収等業務委託仕様書（二共通事項）（PDF：142KB）](<https://www.city.kashiwa.lg.jp/documents/46354/0702shiyousyo-kyoutsuujikou.pdf>) / [08柏市上下水道料金徴収等業務委託仕様書（三水道料金に関する業務）（PDF：207KB）](<https://www.city.kashiwa.lg.jp/documents/46354/0803shiyousyo-suidouryoukin.pdf>) / [09柏市上下水道料金徴収等業務委託仕様書（四下水道使用料に関する業務）（PDF：168KB）](<https://www.city.kashiwa.lg.jp/documents/46354/0904shiyousyo-gesuidoushiyouryou.pdf>) / [10柏市上下水道料金徴収等業務委託仕様書（五その他下水道に関する業務）（PDF：56KB）](<https://www.city.kashiwa.lg.jp/documents/46354/1005shiyousyo-sonotagesui.pdf>) |
 | 東京都 | [ファミリースポーツチャレンジ運営業務委託プロポーザルの実施について](<https://www.city.koto.lg.jp/104010/documents/02zissiyouryou.pdf>) | 東京都江東区 | 2026-07-31 | 2026-08-28 | d.当日、臨時停留所5カ所の様子を写真で撮影し、事業報告書として提出すること | [委託仕様書(案)（PDF：504KB）（別ウィンドウで開きます）](<https://www.city.koto.lg.jp/104010/documents/02siyousyo.pdf>) |
-| 神奈川県 | [第38回住生活月間中央イベントに係るＵＲ都市機構展示ブースの制作運営等業務 （令和8年7月31日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43808_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-07-31 | 2026-09-04 | ・放映用映像映像:映像データの素材は発注者から提供編集:受注者にて受領した映像データの素材を編集繰り返し再生されるようにすること※提出時はUSBにデータを格納し2個提出すること | [仕様書\[711KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43808_4.pdf>) |
-| 神奈川県 | [植物管理及び団地屋外環境整備に関する技術資料作成その他業務 （令和8年7月31日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43811_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-07-31 | 2026-09-16 | 典の明示できる図表、既往成果を用いることは支障ないが、本件のために特に作成したCG、詳細図面等を用いることは認めない | [仕様書\[586KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43811_4.pdf>) |
-| 茨城県 | [(RE-06749)インバータ棟屋根防水補修工事【掲載期間:2026-7-31～2026-8-21】（令和8年8月7日付 入札公告の変更・質問回答書掲載）](<https://www.qst.go.jp/uploaded/attachment/52693.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-07-31 | 2026-09-18 | c.工事写真 1部(a)撮影箇所a)工事竣工後では確認困難な箇所 | [仕様書 \[PDFファイル／1.13MB\]](<https://www.qst.go.jp/uploaded/attachment/52557.pdf>) |
-| 茨城県 | [（RE-04811）容器内コイル冷却水温度計測システムの整備【掲載期間：2026-07-31～2026-08-06】](<https://www.qst.go.jp/uploaded/attachment/52601.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-07-31 | 原文を確認 | (5) QSTは、立会現場の写真撮影の必要性を認める場合には、撮影できることとする | [仕様書 \[PDFファイル／1.99MB\]](<https://www.qst.go.jp/uploaded/attachment/52602.pdf>) |
-| 茨城県 | [（RE-05964）JT-60制御棟照明器具更新工事【掲載期間：2026-07-31～2026-08-27】](<https://www.qst.go.jp/uploaded/attachment/52511.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-07-31 | 2026-09-30 | デジタルカメラで撮影する場合は、国土交通省が定めた「営繕工事写真撮影要領」有効画素数100~300万画素数程度の仕様とする | [仕様書 \[PDFファイル／1.26MB\]](<https://www.qst.go.jp/uploaded/attachment/52540.pdf>) |
-| 茨城県 | [(RE-06749)インバータ棟屋根防水補修工事【掲載期間:2026-7-31～2026-8-21】](<https://www.qst.go.jp/uploaded/attachment/52594.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-07-31 | 2026-09-18 | c.工事写真 1部(a)撮影箇所a)工事竣工後では確認困難な箇所 | [仕様書 \[PDFファイル／1.13MB\]](<https://www.qst.go.jp/uploaded/attachment/52557.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-004.md) ｜ [次の100件](page-006.md)

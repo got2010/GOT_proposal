@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-01T19:22+09:00（収集時点）
+最終更新：2026-12-03T02:12+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：青森県 岩手県 宮城県 秋田県 山形県 福島県
 
-**321件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**322件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 3 / 4
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 青森県 | [8354.zip](<https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/8354.zip>) | 青森県南部町 | 2026-08-28 | 2026-09-17 | 小黒板情報の電子的記入受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | — |
 | 岩手県 | [建設機械等チャーター単価契約（花巻地区3外）](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/iwatenanbu/chata_r8_8.html>) | 林野庁東北森林管理局岩手南部森林管理署 | 2026-08-27 | 2026-09-10 | 了時に表示板等に日時、作業内容等を記載の上、使用機械と作業場所が入った写真を撮影すること | [入札公告(PDF : 132KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/iwatenanbu/./attach/pdf/chata_r8_8-1.pdf>) / [入札説明書(PDF : 162KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/iwatenanbu/./attach/pdf/chata_r8_8-3.pdf>) / [作業実施要領等(PDF : 116KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/iwatenanbu/./attach/pdf/chata_r8_8-6.pdf>) / [運転時間実施計画書(PDF : 158KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/iwatenanbu/./attach/pdf/chata_r8_8-10.pdf>) / [図面(PDF : 9,730KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/iwatenanbu/./attach/pdf/chata_r8_8-8.pdf>) |
 | 山形県 | [8月26日公告（土木一式AB）格付指定型一般競争入札の公告について 工事名：鶴岡市都市公園施設長寿命化対策工事](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20260826koukoku2.files/20260826koukoku2-1.pdf>) | 山形県鶴岡市 | 2026-08-26 | 原文を確認 | (3) 緊急巡回にあたっては、写真撮影をし、日時及びその状況を記録しておくものとする | [閲覧図書 （PDF：2,550KB）](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20260826koukoku2.files/20260826koukoku2-2.pdf>) |
 | 山形県 | [8月26日公告（土木一式）災害復旧型一般競争入札の公告について 工事名：令和6年災33-104鷺畑第一揚水機場再度災害防止工事](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20260826koukoku3.files/20260826koukoku3-1.pdf>) | 山形県鶴岡市 | 2026-08-26 | 原文を確認 | III 緊急巡回にあたっては、写真撮影をし、日時及びその状況を記録しておくものとする | [閲覧図書 （PDF：1,276KB）](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20260826koukoku3.files/20260826koukoku3-2.pdf>) |
@@ -115,6 +116,5 @@
 | 宮城県 | [令和８年度 富谷市高木街路樹点検業務](<https://www.tomiya-city.miyagi.jp/uploads/pdf/30c49983b2b21fee5f385d5dd43393043e1dc41a.pdf>) | 宮城県富谷市 | 2026-07-15 | 原文を確認 | 1 作業ごとにその内容が確認できる全体写真及び部分写真を撮影したもの2 現場の看板や保安施設等の設置状況,安全訓練等の安全管理に関わるもの3 交通誘導員を配置した場合,その作業状況,配置状況が分かるもの2)撮影に際しては,以下に示す項目を明記した黒板を用いるものとする | [仕様書](<https://www.tomiya-city.miyagi.jp/uploads/pdf/7a9a75c26bde0e54c855dca561d925380350ce9c.pdf>) |
 | 宮城県 | [令和8年度 角田市営関ノ内住宅改修工事【入札公告】（総合評価一般競争入札）](<https://www.city.kakuda.lg.jp/uploaded/attachment/10662.pdf>) | 宮城県角田市 | 2026-07-15 | 原文を確認 | 記載されていない事項は、「公共建築工事標準仕様書(令和7年・ 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部 令和5年版)及び工事写真撮影ガイドブック(国土交通省大臣官房官庁営繕部監修 令和5年版)監督職員に提出する | [図面 \[PDFファイル／22.49MB\]](<https://www.city.kakuda.lg.jp/uploaded/attachment/10663.pdf>) / [公開数量表 \[PDFファイル／423KB\]](<https://www.city.kakuda.lg.jp/uploaded/attachment/10664.pdf>) / [落札決定基準（令和8年度 角田市営関ノ内住宅改修工事） \[Wordファイル／55KB\]](<https://www.city.kakuda.lg.jp/uploaded/attachment/10666.docx>) |
 | 秋田県 | [林道除草単価契約](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yuri/260715.html>) | 林野庁東北森林管理局由利森林管理署 | 2026-07-15 | 2026-08-03 | 了時に表示板等に日時、作業内容等を記載の上、使用機械と作業場所が入った写真を撮影すること | [入札公告(PDF : 131KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yuri/./attach/pdf/260715-1.pdf>) / [1.入札説明書(PDF : 158KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yuri/./attach/pdf/260715-2.pdf>) / [5.作業実施要領(PDF : 227KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yuri/./attach/pdf/260715-6.pdf>) / [7.位置図(5万分の1)(PDF : 3,188KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yuri/./attach/pdf/260715-8.pdf>) / [8.紙入札参加承諾願(PDF : 22KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yuri/./attach/pdf/260715-9.pdf>) |
-| 山形県 | [沼前川治山工事](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/20260715numamaegawa.html>) | 林野庁東北森林管理局山形森林管理署 | 2026-07-15 | 2026-08-27 | れた苗木の規格及び形質を明らかにするため、監督職員の指示により苗木等の写真撮影をしなければならない | [入札公告(PDF : 152KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715numamaegawa-1.pdf>) / [入札説明書(PDF : 217KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715numamaegawa-2.pdf>) / [特記仕様書(PDF : 3,083KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715numamaegawa-5.pdf>) / [現場説明書(PDF : 405KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715numamaegawa-6.pdf>) / [位置図(PDF : 2,135KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715numamaegawa-7.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-002.md) ｜ [次の100件](page-004.md)

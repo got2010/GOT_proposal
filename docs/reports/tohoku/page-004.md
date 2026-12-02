@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-01T19:22+09:00（収集時点）
+最終更新：2026-12-03T02:12+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：青森県 岩手県 宮城県 秋田県 山形県 福島県
 
-**321件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**322件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 4 / 4
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 山形県 | [沼前川治山工事](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/20260715numamaegawa.html>) | 林野庁東北森林管理局山形森林管理署 | 2026-07-15 | 2026-08-27 | れた苗木の規格及び形質を明らかにするため、監督職員の指示により苗木等の写真撮影をしなければならない | [入札公告(PDF : 152KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715numamaegawa-1.pdf>) / [入札説明書(PDF : 217KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715numamaegawa-2.pdf>) / [特記仕様書(PDF : 3,083KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715numamaegawa-5.pdf>) / [現場説明書(PDF : 405KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715numamaegawa-6.pdf>) / [位置図(PDF : 2,135KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715numamaegawa-7.pdf>) |
 | 山形県 | [升形治山工事](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/20260715masugata.html>) | 林野庁東北森林管理局山形森林管理署 | 2026-07-15 | 2026-08-27 | れた苗木の規格及び形質を明らかにするため、監督職員の指示により苗木等の写真撮影をしなければならない | [入札公告(PDF : 151KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715masugata-1.pdf>) / [入札説明書(PDF : 215KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715masugata-2.pdf>) / [現場説明書(PDF : 406KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715masugata-5.pdf>) / [特記仕様書(PDF : 3,093KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715masugata-6.pdf>) / [位置図(PDF : 2,241KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/mogami/./attach/pdf/20260715masugata-7.pdf>) |
 | 青森県 | [十三地区漁業集落排水処理施設マンホールポンプ更新工事](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8i.k025.pdf>) | 青森県五所川原市 | 2026-07-15 | 2026-07-23 | 6)品質管理写真 7)出来形管理写真 8)産業廃棄物関係写真 (2)写真の撮影基準 1)写真の撮影にあたっては、工事名、工種内容、測点等の必要な項目を記載した小黒板を写体と共に写し込むこと | [縦覧資料](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8i.j025.zip>) |
 | 青森県 | [旧商工会館解体工事](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8i.k026.pdf>) | 青森県五所川原市 | 2026-07-15 | 2026-07-23 | )について、営繕工事写真撮影要領2.(3)撮影方法に示す項目の電子的記入ができること、かつ信憑性確認(改ざん検知機能)を有するものを使用することとする | [縦覧資料](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8i.j026.zip>) |

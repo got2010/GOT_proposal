@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-01T19:22+09:00（収集時点）
+最終更新：2026-12-03T02:12+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：沖縄県
 
-**82件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**84件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 1
 
@@ -17,6 +17,8 @@
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
 | 沖縄県 | [浄水場見学者用動画作成業務委託の一般競争入札](<https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/041/625/r8_18_01.pdf>) | 沖縄県 | 2026-10-09 | 2026-10-21 | 浄水場見学者用動画作成業務委託の一般競争入札 | [入札説明書 （PDF 138.8KB）](<https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/041/625/r8_18_03.pdf>) |
+| 沖縄県 | [自動設計製図装置購入契約](<https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/263/koukoku121.zip>) | 沖縄県 | 2026-12-01 | 2026-12-16 | ルチ表示・リモート発表・マーキング・キーボードロック/ブラックアウト・動画配信・マイク音声配信 スキャナー/デジカメ共有インターネット禁止機能/URL配信機能アクティブディレクトリ対応 生徒名表示・マイフォルダ・アカウントメーカー・生徒フォルダ自動作成・ファルダ管理簡単操作メニュー環境復元機能付き,(学習用ソフトウェア… | — |
+| 沖縄県 | [21世紀の森公園テニスコートナイター照明施設改修工事（その２）発注資料](<https://www.city.nago.okinawa.jp/kurashi/2018071800281/file_contents/20261201_065_01koukoku.pdf>) | 沖縄県名護市 | 2026-12-01 | 2027-03-18 | 示施設(板) 19 付表-1-1 週間工程表 20 資料-1-8 工事写真撮影方法 21 資料-1-17 完成図書 30 資料-1-18 完成図面及び設計図面 31 付表-1-2 交通信号機工事完成図書式 32 付図-1-1 交通信号機工事完成図作図基準 33 付表-1-3 交通信号機管理簿書式 34 付表-1-4 視… | [6-1 特記仕様書\[PDF：372KB\]](<https://www.city.nago.okinawa.jp/kurashi/2018071800281/file_contents/20261201_065_06-01tokki.pdf>) / [6-2 工事積算に関する説明事項\[PDF：63.9KB\]](<https://www.city.nago.okinawa.jp/kurashi/2018071800281/file_contents/20261201_065_06-02setsumei.pdf>) / [7-1 位置図\[PDF：998KB\]](<https://www.city.nago.okinawa.jp/kurashi/2018071800281/file_contents/20261201_065_07-01icizu.pdf>) / [7-2 図面\[PDF：1.48MB\]](<https://www.city.nago.okinawa.jp/kurashi/2018071800281/file_contents/20261201_065_07-02zumen.pdf>) / [8-2 金抜き設計書\[PDF：262KB\]](<https://www.city.nago.okinawa.jp/kurashi/2018071800281/file_contents/20261201_065_08-02sekkei.pdf>) |
 | 沖縄県 | [那覇港湾合同庁舎１階シャワー室等改修工事](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji71/kouji71koukoku.pdf>) | 海上保安庁第十一管区海上保安本部 | 2026-11-28 | 2026-12-23 | ウ)工事に関する資料(各種保証書・証明書等)(2)工事工程写真及び完成写真の撮影並びに写真の整理方法等詳細は、「工事写真の撮り方」(国土交通省大臣官房官庁営繕部監修)による | [仕様書](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji71/kouji71siyousyo.pdf>) |
 | 沖縄県 | [古宇利島灯台撤去工事](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji70/kouji70koukoku.pdf>) | 海上保安庁第十一管区海上保安本部 | 2026-11-28 | 2026-12-23 | (2) 工事完成後に視認できない箇所については、工事の進捗につれて写真撮影を行う | [仕様書](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji70/kouji70siyousyo.pdf>) |
 | 沖縄県 | [血管造影室映像システム](<https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/11/d6b24316a70658adc56cf3a7746ad1bb.pdf>) | 国立大学法人琉球大学 | 2026-11-21 | 2026-12-01 | び構成内訳血管造影室映像システム 一式(構成内訳)1.サーバー設備2.映像収録設備3.連携対応3 技術的要件の概要1. 本調達物品に係る性能・機能及び技術等の要求要件は別紙に示すとおりである | [入札説明書](<https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/11/32663861f236c76e453f1808f188c5f5.pdf>) / [仕様書](<https://www.u-ryukyu.ac.jp/wp-content/uploads/2026/11/e6209931f1227526c43b4fdf75f6538c.pdf>) |
