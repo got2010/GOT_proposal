@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-03T02:12+09:00（収集時点）
+最終更新：2026-12-04T06:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
 
-**280件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**283件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 3
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 京都府 | [浜田海上保安部女性シャワー室新設工事](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kei24/kei24-koukoku.pdf>) | 海上保安庁第八管区海上保安本部 | 2026-10-15 | 2026-11-06 | 槽配管に接続写真2写真3写真4 写真5凡例 WM既設給水管水道メーター写真矢印は撮影方向を示す給水管給湯管排水管コア削孔(別途写真8参照)写真9写真11写真10写真67写真1L-1配電盤浜田港湾合同庁舎給排水 1階平面図 S=1/1007,100 7,10014,2006,000 6,000 6,000 6,000 6… | [入札説明書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kei24/kei24-nyuusetu.pdf>) / [仕様書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kei24/kei24-siyousyo.pdf>) |
+| 兵庫県 | [【制限付一般競争入札】中崎公会堂屋根雨樋等修繕業務 （10月14日発注）](<https://www.city.akashi.lg.jp/documents/40502/20261013_03_koukokubun.pdf>) | 兵庫県明石市 | 2026-10-14 | 原文を確認 | 繕着手前に敷地内外(敷地内の既存建物、近接建物、道路等の構造物など)の写真撮影を行い、修繕完成時に現状復旧が行われているか確認すること | [共通仕様書（PDF：474KB）](<https://www.city.akashi.lg.jp/documents/40502/20261013_20_kyoutuushiyosyo.pdf>) / [特記仕様書（PDF：188KB）](<https://www.city.akashi.lg.jp/documents/40502/20261013_21_toltukishiyosyo.pdf>) |
+| 大阪府 | [令和8年度近畿環境局管内国立公園タイアップ記事等作成業務](<https://kinki.env.go.jp/content/000434782.pdf>) | 環境省近畿地方環境事務所 | 2026-10-14 | 2026-11-02 | の3国立公園のオンラインプロモーション強化を目的に、タイアップ記事及び動画等を作成し、国立公園ならではの高付加価値な体験や地域の魅力を発信することで、国立公園の誘客を促進するとともに、地域の持続可能な観光の推進及び地域経済の活性化に寄与することを目的するものである | [別紙1\_入札心得\[PDF 172KB\]](<https://kinki.env.go.jp/content/000434783.pdf>) / [別紙2\_業務請負条件\[Word 29KB\]](<https://kinki.env.go.jp/content/000434785.docx>) / [別添1\_契約書（案）\[PDF 195KB\]](<https://kinki.env.go.jp/content/000434786.pdf>) / [別添2\_仕様書\[PDF 217KB\]](<https://kinki.env.go.jp/content/000434787.pdf>) |
 | 奈良県 | [令和8年度自動車騒音常時監視面的評価業務委託の入札(令和8年10月13日公告)](<https://www.city.gojo.lg.jp/material/files/group/25/nyuusatukoukokuR8.pdf>) | 奈良県五條市 | 2026-10-13 | 2026-11-04 | なお測定箇所は、概況が判別できるよう周辺の写真撮影を行い、台帳を整理する | [入札説明書 (PDFファイル: 106.0KB)](<https://www.city.gojo.lg.jp/material/files/group/25/nyuusatusetumeisyoR8.pdf>) / [仕様書 (PDFファイル: 135.7KB)](<https://www.city.gojo.lg.jp/material/files/group/25/shiyousyoR8.pdf>) / [金抜き設計書 (PDFファイル: 84.9KB)](<https://www.city.gojo.lg.jp/material/files/group/25/kinnukisekkeisyoR8.pdf>) |
 | 大阪府 | [令和８年度 こどもつながるＵＲの実現にむけたコミュニティ拠点の活用方策等検討業務 （令和8年10月13日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44265_2.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-10-13 | 2026-11-30 | の明示できる図表、既往成果等を用いることは支障ないが、本件のために特に作成したCG、詳細図面等を用いることは認めない | [仕様書\[1230KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44265_4.pdf>) |
 | 兵庫県 | [携帯電話回線（モバイルルーター）提供業務](<https://www.police.pref.hyogo.lg.jp/chotatu/kou_data/2026/B26100903.pdf>) | 国家公安委員会（警察庁）兵庫県警察 | 2026-10-09 | 2026-10-29 | 秘密に属する物件三 一号又は二号に掲げるものを基に、乙が作成(複製及び写真撮影を含む | — |
@@ -113,8 +116,5 @@
 | 京都府 | [不用物品売却（普通特種自動車（塵芥車）計１台）について](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/437706.htm>) | 京都府京都市 | 2026-08-28 | 原文を確認 | ついて文字等の抹消が完了した車両の車台番号とその車両全体一周を中断なく動画撮影し、1台分を1ファイルとして保存すること | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./437706_12_08200920.pdf>) |
 | 奈良県 | [令和8年 奈良市基盤地図データ更新等業務委託に係る一般競争入札について](<https://www.city.nara.lg.jp/soshiki/6/272768.html>) | 奈良県奈良市 | 2026-08-27 | 2026-09-09 | 公告日を基準に過去2年間に、政令市又は中核市の発注において、撮影業務、地形図更新業務の業務実績を各2件以上有する者であること | [公告文 \[Wordファイル／21KB\]](<https://www.city.nara.lg.jp/uploaded/life/272768_610568_misc.docx>) / [入札説明書 \[Wordファイル／36KB\]](<https://www.city.nara.lg.jp/uploaded/life/272768_610577_misc.docx>) / [仕様書 \[Wordファイル／32KB\]](<https://www.city.nara.lg.jp/uploaded/life/272768_610569_misc.docx>) / [別図\_図郭割図 \[PDFファイル／1.06MB\]](<https://www.city.nara.lg.jp/uploaded/life/272768_610570_misc.pdf>) |
 | 京都府 | [kou14-koukoku.pdf](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kou14/kou14-koukoku.pdf>) | 海上保安庁第八管区海上保安本部 | 2026-08-27 | 2026-09-16 | 建築改修工事標準仕様書(機械設備工事編)・建築工事標準詳細図・営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部監修)・土木工事共通仕様書(国土交通省)・電気通信設備工事共通仕様書(国土交通省大臣官房技術調査課電気通信室編集)・建築工事標準仕様書(JASS)(日本建築学会)・港湾工事共通仕様書(国土交通省港湾局)全ての… | [入札説明書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kou14/kou14-nyuusetu.pdf>) / [仕様書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kou14/kou14-siyousyo.pdf>) |
-| 滋賀県 | [伊崎国有林境界検測事業](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/siga/20260827_1.html>) | 林野庁近畿中国森林管理局滋賀森林管理署 | 2026-08-27 | 2026-09-30 | 2 契約区間の総ての境界標識の容態の確認及び写真撮影を行う | [入札公告(PDF : 164KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/siga/attach/pdf/20260827_1-1.pdf>) / [入札説明書(PDF : 141KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/siga/attach/pdf/20260827_1-2.pdf>) / [閲覧図書１(PDF : 24,818KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/siga/attach/pdf/20260827_1-5.pdf>) / [閲覧図書２(PDF : 15,176KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/siga/attach/pdf/20260827_1-4.pdf>) |
-| 和歌山県 | [田辺市庁舎総合管理業務に係る公募型プロポーザルの実施について](<https://www.city.tanabe.lg.jp/material/files/group/10/koukokubun_r8tyousyakanri.pdf>) | 和歌山県田辺市 | 2026-08-26 | 2026-11-11 | 、施工前、施工中及び施工後の状況について、同一位置及び同一方向から記録写真を撮影し、報告書へ添付すること | [実施要領 (PDFファイル: 172.3KB)](<https://www.city.tanabe.lg.jp/material/files/group/10/jissiyouryou_r8tyousyakanri_.pdf>) / [仕様書 (PDFファイル: 1.8MB)](<https://www.city.tanabe.lg.jp/material/files/group/10/siyousyo_r8tyousyakanri.pdf>) |
-| 大阪府 | [令和9年執行統一地方選挙における公営選挙ポスター掲示場設置等業務に係る条件付一般競争入札の実施について](<https://www.city.yao.osaka.jp/_res/projects/default_project/_page_/001/025/065/0826koukokubun01.pdf>) | 大阪府八尾市 | 2026-08-26 | 2026-09-09 | 3設置作業に着手する日までに、すべての場所の現場確認を行い、写真を撮影し、データで選管に提出すること | [仕様書 （zip 519.4KB）](<https://www.city.yao.osaka.jp/_res/projects/default_project/_page_/001/025/065/0826siyousyo005.zip>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

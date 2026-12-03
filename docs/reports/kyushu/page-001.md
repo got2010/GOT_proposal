@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-03T02:12+09:00（収集時点）
+最終更新：2026-12-04T06:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県
 
-**228件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**229件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -20,6 +20,7 @@
 | 宮崎県 | [令和8年度広報用航空写真撮影業務委託に係る一般競争入札について](<https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/chotatsu/20260916094125.html>) | 宮崎県 | 2026-09-16 | 原文を確認 | 令和8年度広報用航空写真撮影業務委託に係る一般競争入札について | [入札説明書（PDF：105KB）](<https://www.pref.miyazaki.lg.jp/documents/112559/112559_20260916104237-1.pdf>) / [仕様書（PDF：39KB）](<https://www.pref.miyazaki.lg.jp/documents/112559/112559_20260916104305-1.pdf>) |
 | 鹿児島県 | [「令和8年度鹿児島県国民保護共同実動・図上訓練の撮影・録画・配信業務」に係る一般競争入札について](<https://www.pref.kagoshima.jp/aj01/documents/130491_20260915111211-1.pdf>) | 鹿児島県 | 2026-09-15 | 原文を確認 | 「令和8年度鹿児島県国民保護共同実動・図上訓練の撮影・録画・配信業務」に係る一般競争入札について | [仕様書（PDF：106KB）](<https://www.pref.kagoshima.jp/aj01/documents/130491_20260915111312-1.pdf>) |
 | 佐賀県 | [令和8年度 嬉野市行政番組制作業務に係る公募型プロポーザルの実施について](<https://www.city.ureshino.lg.jp/var/rev0/0049/4695/12612295343.pdf>) | 佐賀県嬉野市 | 2026-09-01 | 原文を確認 | 令和8年度 嬉野市行政番組制作業務に係る公募型プロポーザルの実施について | [令和8年度 嬉野市行政番組制作業務 仕様書](<https://www.city.ureshino.lg.jp/var/rev0/0049/4696/12612292658.pdf>) / [仕様書別表1](<https://www.city.ureshino.lg.jp/var/rev0/0049/4697/12612294028.pdf>) / [令和8年度 嬉野市行政番組制作業務プロポーザル実施要領](<https://www.city.ureshino.lg.jp/var/rev0/0049/4698/12612292121.pdf>) / [（様式2）仕様書等に関する質問表](<https://www.city.ureshino.lg.jp/var/rev0/0049/4701/12612292320.doc>) |
+| 宮崎県 | [「都城市ふるさと納税推進事業受付等業務」について公募型プロポーザルを実施します](<https://www.city.miyakonojo.miyazaki.jp/uploaded/attachment/49518.pdf>) | 宮崎県都城市 | 2026-12-03 | 2027-01-29 | 類等の郵送に関する業務(6)返礼品の在庫管理に関する業務(7)返礼品の写真撮影に関する業務(8)返礼品の画像加工に関する業務(9)返礼品の発送に関する業務(10)ワンストップ特例制度に関する業務(11)寄附者対応に関する業務(コールセンター業務)(12)返礼品提供事業者(以下、「事業者」という | [02 別紙1\_ふるさと納税推進事業受付等業務委託仕様書 \[PDFファイル／356KB\]](<https://www.city.miyakonojo.miyazaki.jp/uploaded/attachment/49519.pdf>) |
 | 福岡県 | [入札公告「王丸・久原線外1路線道路改良工事（3工区）」](<https://www.city.munakata.lg.jp/kiji00310668/3_10668_20243_up_ypyjtgw7.zip>) | 福岡県宗像市 | 2026-11-27 | 2027-01-08 | ・ 使用する道路や側溝、その他工事の影響を受ける恐れがあるものは写真撮影等により事前調査を実施すること | — |
 | 福岡県 | [通信施設撤去等工事](<https://www.kyushu.npa.go.jp/from_2023/bidding/bidding_pdf/nyuusatu/kouji20261127-1211.pdf>) | 国家公安委員会（警察庁）九州管区警察局 | 2026-11-27 | 原文を確認 | (特定資料並びに特定物件の複製及び写真撮影)第6条 乙は、主たる契約に定められている場合を除き、特定資料を複製し又は 特定物件の見取図、試験成績表等の製作若しくは写真撮影をしようとするとき は、あらかじめ甲の許可を受けるものとする | — |
 | 佐賀県 | [福岡都市圏における佐賀県ブランドイメージ等調査・集計業務に係る企画競争を実施します](<https://www.pref.saga.lg.jp/kiji003121964/3_121964_405400_up_c4y4tz6l.pdf>) | 佐賀県 | 2026-11-25 | 2027-03-26 | \[MA\]1.テレビCM2.テレビ番組(情報番組、ニュース等)3.ラジオ4.新聞5.雑誌6.ホームページ7.SNS8.YouTube9.ポスター・チラシ10.口コミ11.その他( )Q13.(Q11について)あなたが、過去1年間に見聞きした「佐賀県」に関する情報の内容として当てはまるものをすべてお知らせください | [03企画競争参加申込書](<https://www.pref.saga.lg.jp/kiji003121964/3_121964_405401_up_od2d6awl.doc>) / [05実績書](<https://www.pref.saga.lg.jp/kiji003121964/3_121964_405403_up_c7h0djp5.doc>) / [07評価基準](<https://www.pref.saga.lg.jp/kiji003121964/3_121964_405406_up_km861abu.pdf>) / [08(参考)R7調査の設問項目](<https://www.pref.saga.lg.jp/kiji003121964/3_121964_405407_up_dlze6slr.pdf>) |
@@ -115,6 +116,5 @@
 | 熊本県 | [【入札関係】船場町遺跡第4次調査区に係る掘削等業務委託に係る一般競争入札について](<https://www.city.kumamoto.jp/kiji00373003/3_73003_518335_up_u0p60swi.pdf>) | 熊本県熊本市 | 2026-09-25 | 原文を確認 | 管理 調査補助員:約47人日程度 発掘作業員:約600人日程度2 空中写真撮影 1式(本業務の体制)第3条 本業務における発掘調査の管理・運営体制は以下のとおりとする | [仕様書（PDF：196.7キロバイト）](<https://www.city.kumamoto.jp/kiji00373003/3_73003_518336_up_v80zea4e.pdf>) |
 | 熊本県 | [【入札関係】産業道路バス社会実験効果検証等業務委託](<https://www.city.kumamoto.jp/kiji00373031/3_73031_518612_up_yypv7k0i.pdf>) | 熊本県熊本市 | 2026-09-25 | 原文を確認 | 回バス利用状況調査(主要停留所定点)実験中単 9 号1 回バス停周辺ビデオ撮影単 10 号1 式計熊本市8産業道路バス社会実験効果検証等業務委託【 第 4 号 明細書 】所要時間・定時性・車両運用データ整理 1 式 当り名 称 ・ 規 格 数 量 単位 単 価 金 額 明細単価番号 基 準GPS・運行ログ等の収集・整形… | [02 金抜設計書（PDF：367.5キロバイト）](<https://www.city.kumamoto.jp/kiji00373031/3_73031_518630_up_dwnu3p6o.pdf>) / [03 仕様書（PDF：555.3キロバイト）](<https://www.city.kumamoto.jp/kiji00373031/3_73031_518613_up_4vl8y08i.pdf>) / [04 交通量調査位置図（PDF：1.38メガバイト）](<https://www.city.kumamoto.jp/kiji00373031/3_73031_518544_up_acdx8qks.pdf>) |
 | 福岡県 | [34624.zip](<https://www.city.chikushino.fukuoka.jp/uploaded/attachment/34624.zip>) | 福岡県筑紫野市 | 2026-09-25 | 原文を確認 | 引渡書工竣工引渡備品工具び工具箱予備材料そ資料材料器具類鍵び鍵箱竣工工写真撮影個竣工写真指示撮影個そ都度そ都度竣工時竣工時試後日内そ都度そ都度報そ都度そ都度そ都度工完了日前竣工後日内撮影枚数部契約後日内契約後日内指示面範指示部数板付用地補強及び基礎避雷及び接地工高架水槽換気扇等付枠共電源工各種銘板設備機器表示板尿浄化槽… | [図面(5の1) \[PDFファイル／19.8MB\]](<https://www.city.chikushino.fukuoka.jp/uploaded/attachment/34617.pdf>) / [図面(5の2) \[PDFファイル／2.35MB\]](<https://www.city.chikushino.fukuoka.jp/uploaded/attachment/34618.pdf>) / [図面(5の3) \[PDFファイル／12.18MB\]](<https://www.city.chikushino.fukuoka.jp/uploaded/attachment/34619.pdf>) / [図面(5の4) \[PDFファイル／3.98MB\]](<https://www.city.chikushino.fukuoka.jp/uploaded/attachment/34620.pdf>) / [図面(5の5) \[PDFファイル／3.77MB\]](<https://www.city.chikushino.fukuoka.jp/uploaded/attachment/34621.pdf>) |
-| 宮崎県 | [「水産研究・教育センター（仮称）管理棟建設工事に伴う仮設管理棟賃貸借」に係る一般競争入札（条件付）について](<https://www.pref.miyazaki.lg.jp/suisanseisaku/kense/chotatsu/20260907162800.html>) | 宮崎県 | 2026-09-24 | 2026-10-13 | デジタル工事写真の小黒板情報電子化の導入に必要な使用機器は、営繕工事写真撮影要領2.(3)撮影方法に示す項目の電子的記入ができ、かつ、信憑性確認機能(「電子政府における調達のために参照すべき暗号のリスト」(CRYPTREC 暗号リスト)(URL「https://www.cryptrec.go.jp/list.html」… | [01入札公告（PDF：127KB）](<https://www.pref.miyazaki.lg.jp/documents/112352/112352_20260917070759-1.pdf>) / [02入札説明書（PDF：118KB）](<https://www.pref.miyazaki.lg.jp/documents/112352/112352_20260917070814-1.pdf>) / [03現場説明書（PDF：193KB）](<https://www.pref.miyazaki.lg.jp/documents/112352/112352_20260917070905-1.pdf>) / [04仕様書（PDF：149KB）](<https://www.pref.miyazaki.lg.jp/documents/112352/112352_20260917070929-1.pdf>) / [06設計書（PDF：189KB）](<https://www.pref.miyazaki.lg.jp/documents/112352/112352_20260917071002-1.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

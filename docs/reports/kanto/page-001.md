@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-03T02:12+09:00（収集時点）
+最終更新：2026-12-04T06:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**605件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**611件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 7
 
@@ -59,6 +59,12 @@
 | 東京都 | [2027（令和９）年国民生活基礎調査マニュアル動画・広報用動画改修業務一式](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 厚生労働省 | 2026-08-05 | 2026-09-09 | 2027(令和9)年国民生活基礎調査マニュアル動画・広報用動画改修業務一式 | — |
 | 東京都 | [緊急地震速報20周年映像資料の制作](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-07-29 | 2026-08-19 | 緊急地震速報20周年映像資料の制作 | — |
 | 東京都 | [令和７年度新宿御苑日本館御殿工事（Ⅰ）展示映像撮影業務（総合評価落札方式）](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 環境省 | 2026-07-23 | 2026-08-05 | 令和7年度新宿御苑日本館御殿工事(I)展示映像撮影業務(総合評価落札方式) | — |
+| 東京都 | [一般競争入札公告（生産性の向上（業務効率化・合理化）を推進するチームマネジメントに関するワークショップ型研修）](<https://www.pmda.go.jp/procurements/public-bidding/general-competition/1714.html>) | 独立行政法人医薬品医療機器総合機構 | 2026-12-03 | 2027-01-06 | (3)実施形態:1事前学習動画(事前収録式 | [入札説明書\[214KB\]](<https://www.pmda.go.jp/files/000283799.pdf>) / [仕様書\[329KB\]](<https://www.pmda.go.jp/files/000283801.pdf>) |
+| 神奈川県 | [令和８年度ＵＲまちとくらしのミュージアム施設建物申請等業務 （令和8年12月3日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_44583_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-12-03 | 2027-01-18 | プロ、印刷・製本、データ入力、計算処理、トレース、資料収集、資料整理、写真撮影、模型製作、パース作成等をいう | [仕様書\[7870KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_44583_4.pdf>) |
+| 神奈川県 | [令和９年度能登半島地震に係る機構支援業務 （令和8年12月2日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_44575_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-12-02 | 2027-02-15 | できる図表、既往成果、現地写真を用いることに支障はないが、本件のために作成したCG、詳細図面等を用いることは認めない | [仕様書\[619KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_44575_4.pdf>) |
+| 茨城県 | [【電子入札】【電子契約】R9幌延深地層研究計画に係る環境調査](<https://keiyaku.jaea.go.jp/compe/02/pdf/0908C00001.pdf>) | 国立研究開発法人日本原子力研究開発機構幌延 | 2026-12-02 | 2027-02-05 | から調査区間ごとに種の同定、個体数、魚体測定(体長、体重)等を記録し、写真撮影を行い、その後、速やかに覚醒させてから元の生息箇所に放流すること | — |
+| 茨城県 | [【電子入札】【電子契約】アナンシェータ設備及び施設運転監視装置の点検作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C04680.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-12-02 | 2027-01-22 | (4) 現地作業にて、火気(半田コテを含む)を使用する場合、写真撮影を行う場合、または、管理区域に器材を持ち込む場合は、それぞれ以下に示す書類(JAEA指定様式)を提出し、許可を受けること | — |
+| 千葉県 | [令和9年度県民の日中央行事企画運営業務委託の企画提案募集について](<https://www.pref.chiba.lg.jp/bunshin/nyuu-kei/buppin-itaku/nyuusatsukoukoku/r9kenminnohi.html>) | 千葉県 | 2026-12-02 | 2027-01-12 | ク アンケートの実施及び記録映像の作成等(ア)来場者アンケートの作成、回収、集計○設問項目を県に事前に提案すること | [令和9年度県民の日中央行事企画運営業務委託仕様書（PDF：247.5KB）](<https://www.pref.chiba.lg.jp/bunshin/nyuu-kei/buppin-itaku/nyuusatsukoukoku/documents/01siyousyo2027.pdf>) / [仕様書【別紙1】企画提案概要（PDF：194.5KB）](<https://www.pref.chiba.lg.jp/bunshin/nyuu-kei/buppin-itaku/nyuusatsukoukoku/documents/02kikakugaiyou.pdf>) / [仕様書【別紙2】県が調整している内容一覧（PDF：132KB）](<https://www.pref.chiba.lg.jp/bunshin/nyuu-kei/buppin-itaku/nyuusatsukoukoku/documents/03cyouseirisuto.pdf>) / [仕様書【別紙3】貸出可能資材一覧（ちば文化資産）（PDF：256.4KB）](<https://www.pref.chiba.lg.jp/bunshin/nyuu-kei/buppin-itaku/nyuusatsukoukoku/documents/04kasidasisozai.pdf>) |
 | 神奈川県 | [作業環境中のダイオキシン類及び総粉じん濃度測定分析業務委託](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8koukoku_sagyoutyudaiokisinntouhaisyutusokutei.pdf>) | 神奈川県逗子市 | 2026-12-01 | 2026-12-16 | (作業写真)第8条 受注者は、作業中の写真を撮影し、業務着手前、施工中、完成時の工程順に整理編集し、作業完了後写真帳を提出すること | [02\_図面一式 （PDF 321.8 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8zumen_sagyoutyudaiokisinntouhaisyutusokutei2.pdf>) / [01\_仕様書一式 （PDF 145.7 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8siyo_sagyoutyudaiokisinntouhaisyutusokutei.pdf>) |
 | 神奈川県 | [ダイオキシン類排出源測定分析業務委託](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8koukoku_daiokisinnhaisyutusokutei.pdf>) | 神奈川県逗子市 | 2026-12-01 | 2026-12-16 | (作業写真)第8条 受注者は、作業中の写真を撮影し、業務着手前、施工中、完成時の工程順に整理編集し、作業完了後写真帳を提出すること | [02\_図面等一式 （PDF 520.2 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8zumen_daiokisinnhaisyutusokutei.pdf>) / [01\_仕様書一式 （PDF 171.3 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8siyo_daiokisinnhaisyutusokutei.pdf>) |
 | 神奈川県 | [最終処分場残余容量測量業務委託](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8koukoku_saisyusobunnzyosokuryo.pdf>) | 神奈川県逗子市 | 2026-12-01 | 2026-12-16 | (作業写真)第8条 受注者は、作業中の写真を撮影し、業務着手前、施工中、完成時の工程順に整理編集し、作業完了後写真帳を提出すること | [02\_図面一式 （PDF 443.3 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8zumen_saisyusobunnzyosokuryo.pdf>) / [01\_仕様書一式 （PDF 147.4 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8siyo_saisyusobunnzyosokuryo.pdf>) |
@@ -110,11 +116,5 @@
 | 千葉県 | [（RE-14921）総合管理棟等放送設備改修工事【掲載期間：2026年11月13日～2026年12月3日】](<https://www.qst.go.jp/uploaded/attachment/54098.pdf>) | 国立研究開発法人量子科学技術研究開発機構本部・放射線医学総合研究所 | 2026-11-13 | 2026-12-04 | (e) 装丁写真は撮影箇所及び作業内容を表示すること | [仕様書 \[PDFファイル／365KB\]](<https://www.qst.go.jp/uploaded/attachment/54097.pdf>) |
 | 茨城県 | [【電子入札】【電子契約】集合体縦型試験装置制御系の更新](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01641.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-11-13 | 原文を確認 | ・調査は写真撮影、寸法測定等を実施する | — |
 | 千葉県 | [松契一般第318号 公共樹林地樹木更新等整備委託（PDF：137KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1113itaku.files/318.pdf>) | 千葉県松戸市 | 2026-11-13 | 2026-11-13 | の作業を行う場合はそれらの作業内容毎)に、同一の構図で作業前・中・後の写真を撮影すること | [松契一般第318号 設計図書（PDF：784KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1113itaku.files/318s.pdf>) |
-| 群馬県 | [【入札公告】ジョブカフェぐんま原状回復工事 (事後審査方式)(入札説明書を兼ねる)](<https://www.pref.gunma.jp/site/nyuusatsu/782765.html>) | 群馬県 | 2026-11-12 | 原文を確認 | 32 小黒板情報電子化 工事写真の撮影時に電子小黒板を利用する場合は平成29年5月1日適用技術基準(電子小黒板を利用した写真撮影の運用開始について)による | [現場説明書（一般競争入札） （PDF：420KB）](<https://www.pref.gunma.jp/uploaded/attachment/719233.pdf>) / [図面一式 （PDF：1.57MB）](<https://www.pref.gunma.jp/uploaded/attachment/719302.pdf>) / [群馬県競争入札心得 （PDF：2.02MB）](<https://www.pref.gunma.jp/uploaded/attachment/719236.pdf>) |
-| 神奈川県 | [都市再生事業におけるグリーンインフラの導入促進手法検討調査業務 （令和8年11月12日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_44430_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-11-12 | 2026-11-27 | 補助的な業務\[例\]・コピー、印刷、製本・トレース、資料収集、資料整理、写真撮影・データ入力(CAD、電算)、計算処理※記載のない内容を再委託する場合は、その作業の質と表の範囲を勘案して判断するもの6とする | [仕様書\[423KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_44430_4.pdf>) |
-| 茨城県 | [【電子入札】【電子契約】圧力管下部延長管切断に係る切断試験機の製作](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00678.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-11-12 | 原文を確認 | 4.6 写真等の管理受注者は、作業の必要上写真、ビデオ映像等の撮影を行う場合には、次の事項を厳守すること | — |
-| 東京都 | [入札公告「Open Data Spaces (ODS)のブランド確立及び普及に向けたコンテンツ企画・制作事業」に係る一般競争入札](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/nyusatsu20261112.html>) | 独立行政法人情報処理推進機構 | 2026-11-12 | 2026-12-03 | 任意 201.2 (A-1)ODS User Voice動画の企画と制作・実施内容を理解し、適切な計画の下で、妥当な提案を行っているか | [入札説明書(PDF:1.1 MB)](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/rqr7mi000000fgw1-att/nyusatsu20261112.pdf>) |
-| 神奈川県 | [次世代型地熱発電模型の製作業務](<https://www.nedo.go.jp/content/800075639.pdf>) | 国立研究開発法人新エネルギー・産業技術総合開発機構 | 2026-11-11 | 2026-12-04 | 入物の事前確認1 模型(a)(b)(c)それぞれ塗装前、塗装後に現況を写真撮影し、作業状況の報告を行うこと | [仕様書（192KB）](<https://www.nedo.go.jp/content/800075638.pdf>) |
-| 茨城県 | [【電子入札】【電子契約】プル警備所キュービクル点検作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C04442.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-11-11 | 2026-12-24 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

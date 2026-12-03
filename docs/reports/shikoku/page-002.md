@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-03T02:12+09:00（収集時点）
+最終更新：2026-12-04T06:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：徳島県 香川県 愛媛県 高知県
 
-**174件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**178件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 2
 
@@ -16,6 +16,10 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 愛媛県 | [松山市長選挙投票率向上プロジェクト業務委託（公募型プロポーザル方式）（選挙管理委員会事務局）](<https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/senkanpuropotokutei.files/1-bosyuuyouryou.pdf>) | 愛媛県松山市 | 2026-08-28 | 原文を確認 | 2.委託業務概要(1)Youtubeを活用した啓発動画制作および配信・期日前投票および当日投票の2種類の15秒動画とし、選挙とキャンペーン両方を周知するものであること | [仕様書（別紙1）（PDF：277KB）](<https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/senkanpuropotokutei.files/2-siyousyo.pdf>) |
+| 高知県 | [令和8年度複製基本図修正及び国有林野施業実施計画図製作](<https://www.rinya.maff.go.jp/shikoku/apply/publicsale/keikaku/attach/pdf/260828-1.pdf>) | 林野庁四国森林管理局 | 2026-08-28 | 2026-10-15 | 管理局、森林管理署等及び森林事務所名十二 調製方法及び機関名十三 空中写真撮影年度及び写真番号十四 その他特に必要とする事項(整飾の表示要領)第99条 整飾の表示要領は、注記表(整飾)及び添付図を標準とする | — |
+| 高知県 | [(建第08096号)市道白岩一号線道路改良工事【8月26日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_kendai08096.pdf>) | 高知県香南市 | 2026-08-26 | 2026-09-24 | の処理数量を重さ(「t」)の単位とする場合 等のスケールをあてデジタル写真撮影をする | [金抜き設計書 (PDFファイル: 543.6KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_kendai08096.pdf>) / [公表単価一覧表 (PDFファイル: 37.4KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kouhyoutanka_kendai08096.pdf>) / [位置図 (PDFファイル: 462.1KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_kendai08096.pdf>) / [図面 (PDFファイル: 163.2KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/zumen_kendai08096.pdf>) |
+| 高知県 | [(生第08098号)香我美市民館非構造部材耐震化工事（電気設備）【8月26日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_shoudai08098.pdf>) | 高知県香南市 | 2026-08-26 | 2026-09-11 | 写真の撮り方は、「国土交通省大臣官房官庁営繕部監修 営繕工事写真撮影要領(平成28年版による 工事写真撮影ガイドブック 電気設備工事編 平成30年版」による | [金抜き設計書 (PDFファイル: 28.9KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_shoudai08098.pdf>) / [設計図 (PDFファイル: 3.7MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/sekkei-shoudai08098.pdf>) / [参考図 (PDFファイル: 1.8MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/sankou_shoudai08098.pdf>) / [位置図 (PDFファイル: 1.5MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_shoudai08098.pdf>) |
 | 高知県 | [(建第08035号)下井西（2）地区30号水路外水路改修工事【8月26日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_ken08035.pdf>) | 高知県香南市 | 2026-08-26 | 2026-09-14 | 正に処理されてい 荷姿、運搬車のナンバーが写るよう運搬車後面のデジタル写真撮影をする | [金抜き設計書 (PDFファイル: 411.8KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_ken08035.pdf>) / [公表単価一覧表 (PDFファイル: 3.0KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kouhyoutanka_ken08035.pdf>) / [数量計算書 (PDFファイル: 87.1KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/suryou_ken08035.pdf>) / [位置図 (PDFファイル: 432.9KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_ken08035.pdf>) / [図面 (PDFファイル: 586.5KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/zumen_ken08035.pdf>) |
 | 徳島県 | [市道富岡小東線ほか配水管布設替工事](<https://www.city.anan.tokushima.jp/docs/2026082400079/file_contents/20260825-6.pdf>) | 徳島県阿南市 | 2026-08-25 | 原文を確認 | 受注者は、工事全般にわたって、監督員の指示により、工事過程を段階的に撮影、編集して工事検査の際写真帳として提出しなければならない | [市道富岡小東線ほか配水管布設替工事 03.水道工事特記仕様書\[PDF：256KB\]](<https://www.city.anan.tokushima.jp/docs/2026082400079/file_contents/20260825-6-03.pdf>) / [市道富岡小東線ほか配水管布設替工事 04.石綿管撤去特記仕様書\[PDF：826KB\]](<https://www.city.anan.tokushima.jp/docs/2026082400079/file_contents/20260825-6-04.pdf>) / [市道富岡小東線ほか配水管布設替工事 05.設計書\[PDF：3.15MB\]](<https://www.city.anan.tokushima.jp/docs/2026082400079/file_contents/20260825-6-05.pdf>) / [市道富岡小東線ほか配水管布設替工事 07.位置図\[PDF：161KB\]](<https://www.city.anan.tokushima.jp/docs/2026082400079/file_contents/20260825-6-07.pdf>) / [市道富岡小東線ほか配水管布設替工事 08.図面\[PDF：3.31MB\]](<https://www.city.anan.tokushima.jp/docs/2026082400079/file_contents/20260825-6-08.pdf>) |
 | 徳島県 | [阿南市防犯灯新設工事](<https://www.city.anan.tokushima.jp/docs/2026082400048/file_contents/20260825-2.pdf>) | 徳島県阿南市 | 2026-08-25 | 原文を確認 | トイレ ・阿南市建築工事様式集で監督員が指示した図書(必要部数)◎工事写真の撮影は, 国土交通省大臣官房官庁営繕部監修「営繕工事写真撮影要領」によること. 的確に確認できること.完成写真については, 工事目的物の状態が,資機材, 施工状況等については,不可視部分の出来形が写真で◎工事写真の電子データは完成写真, 着手前… | [阿南市防犯灯新設工事 1.閲覧補足説明書\[PDF：93.3KB\]](<https://www.city.anan.tokushima.jp/docs/2026082400048/file_contents/20260825-2-1.pdf>) / [阿南市防犯灯新設工事 2.図面\[PDF：791KB\]](<https://www.city.anan.tokushima.jp/docs/2026082400048/file_contents/20260825-2-2.pdf>) |

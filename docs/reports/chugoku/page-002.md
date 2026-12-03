@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-03T02:12+09:00（収集時点）
+最終更新：2026-12-04T06:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：鳥取県 島根県 岡山県 広島県 山口県
 
-**267件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**269件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 3
 
@@ -16,6 +16,8 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 広島県 | [旧不燃物処理工場ストックヤード外解体工事](<https://www.city.mihara.hiroshima.jp/uploaded/attachment/166528.pdf>) | 広島県三原市 | 2026-09-18 | 2026-10-09 | ・完成写真(竣工写真)の撮影を外注する場合は、撮影データを三原市が利用することについての承諾書を提出す ること | [仕様書等](<https://www.city.mihara.hiroshima.jp/uploaded/attachment/166570.pdf>) |
+| 山口県 | [令和９年度版下関市職員募集パンフレット等作成業務に係る公募型プロポーザルの実施について](<https://www.city.shimonoseki.lg.jp/uploaded/life/163545_647106_misc.pdf>) | 山口県下関市 | 2026-09-17 | 2026-10-30 | 職員募集パンフレット、職種別パンフレット及びポスターの作成に係る企画、写真撮影、ページ構成、編集、校正、データ納品、印刷納品等の業務一式4 契約期間契約締結日から令和9年3月31日まで5 仕様等(1)パンフレットア 規格 A4縦、中綴じ20ページ(表紙含む)、両面4色フルカラーマットコート紙110kg、1,500部イ … | [０２ （260930訂正）業務仕様書 \[PDFファイル／155KB\]](<https://www.city.shimonoseki.lg.jp/uploaded/life/163545_647113_misc.pdf>) / [０２ 業務仕様書 \[PDFファイル／155KB\]](<https://www.city.shimonoseki.lg.jp/uploaded/life/163545_647107_misc.pdf>) / [０３ （260930訂正）実施要領 \[PDFファイル／215KB\]](<https://www.city.shimonoseki.lg.jp/uploaded/life/163545_647114_misc.pdf>) / [０３ 実施要領 \[PDFファイル／217KB\]](<https://www.city.shimonoseki.lg.jp/uploaded/life/163545_647108_misc.pdf>) |
 | 広島県 | [大塚地区ほか下水管路施設テレビカメラ調査その他業務８－３](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640104600102.pdf>) | 広島県広島市 | 2026-09-15 | 原文を確認 | また、異常がない場合は5m毎に1回、管内の状況が把握できるようカラー写真撮影を行わなければならない | [03\_設計書](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640104600103.pdf>) |
 | 広島県 | [旧津久志プール解体工事](<https://www.town.sera.hiroshima.jp/uploaded/attachment/12800.pdf>) | 広島県世羅郡世羅町 | 2026-09-14 | 2026-10-01 | (2)工事中写真(1)工程写真官庁営繕部制定の「営繕工事写真撮影要領」によるものとする | [2\_一般競争入札（事後審査型）公告共通事項 \[PDFファイル／1.08MB\]](<https://www.town.sera.hiroshima.jp/uploaded/attachment/12801.pdf>) / [3\_入札指示事項 \[PDFファイル／265KB\]](<https://www.town.sera.hiroshima.jp/uploaded/attachment/12802.pdf>) / [4\_特約事項 \[PDFファイル／604KB\]](<https://www.town.sera.hiroshima.jp/uploaded/attachment/12803.pdf>) / [5\_建設工事請負契約約款 \[PDFファイル／10.92MB\]](<https://www.town.sera.hiroshima.jp/uploaded/attachment/12804.pdf>) / [6\_設計書 \[PDFファイル／2.29MB\]](<https://www.town.sera.hiroshima.jp/uploaded/attachment/12805.pdf>) |
 | 広島県 | [令和８年度広島県庁舎東館ほか７棟建築物等定期点検業務の入札について](<https://www.pref.hiroshima.lg.jp/uploaded/life/1146254_9806211_misc.pdf>) | 広島県 | 2026-09-14 | 2026-10-08 | 点検票及び定期点検結果図(点検経路図等を用いて作成)に点検結果を記入、写真撮影等を行う | [入札説明書 (PDFファイル)(84KB)](<https://www.pref.hiroshima.lg.jp/uploaded/life/1146254_9806216_misc.pdf>) / [契約書案 (PDFファイル)(453KB)](<https://www.pref.hiroshima.lg.jp/uploaded/life/1146254_9806212_misc.pdf>) / [業務委託特記仕様書等 (PDFファイル)(402KB)](<https://www.pref.hiroshima.lg.jp/uploaded/life/1146254_9806213_misc.pdf>) / [共通仕様書 (PDFファイル)(115KB)](<https://www.pref.hiroshima.lg.jp/uploaded/life/1146254_9806251_misc.pdf>) |
@@ -114,7 +116,5 @@
 | 広島県 | [2号7-108-162昭和川河川整備工事(PDFファイル:92.2KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-162kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-01 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかと、紙媒体のダイジェスト 版(着手前及び完成、主たる工種の施工状況)とする | [7-108-162(PDFファイル:3.5MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-162tosho2.pdf>) |
 | 広島県 | [2号7-108-161高屋地区災害復旧工事（8-1）(PDFファイル:90.3KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-161kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-01 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかと、紙媒体のダイジェスト 版(着手前及び完成、主たる工種の施工状況)とする | [7-108-161(PDFファイル:3.9MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-161tosho.pdf>) |
 | 広島県 | [2号7-108-160飯田工業団地（2工区）道路改良工事(PDFファイル:94.4KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-160.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-02 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-160(PDFファイル:2.5MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-160tosho.pdf>) |
-| 広島県 | [2号7-108-159志和堀西10号線道路改良工事(PDFファイル:96.9KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-159kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-01 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-159(PDFファイル:6.8MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-159tosho.pdf>) |
-| 広島県 | [2号7-108-158河内地区交通安全施設整備工事(PDFファイル:91.1KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-158kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-02 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-158(PDFファイル:1.2MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-158tosho.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

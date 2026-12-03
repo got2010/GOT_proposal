@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-03T02:12+09:00（収集時点）
+最終更新：2026-12-04T06:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**605件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**611件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 4 / 7
 
@@ -16,6 +16,12 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（光が丘パークタウン公園南団地他１団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44004_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19336KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44004_3.pdf>) / [仕様書\[2856KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44004_4.pdf>) |
+| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（光が丘パークタウンプロムナード十番街団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44005_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19380KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44005_3.pdf>) / [仕様書\[2039KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44005_4.pdf>) |
+| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（多摩ニュータウン コリナス長池団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44016_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19188KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44016_3.pdf>) / [仕様書\[18371KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44016_4.pdf>) |
+| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（多摩ニュータウン 長池公園せせらぎ通り北団地他１団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44017_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19319KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44017_3.pdf>) / [仕様書\[18745KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44017_4.pdf>) |
+| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（多摩ニュータウン 松が谷団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44018_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19052KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44018_3.pdf>) / [仕様書\[18203KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44018_4.pdf>) |
+| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（多摩ニュータウン エステート鶴牧５団地他５団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44019_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19457KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44019_3.pdf>) / [仕様書\[21444KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44019_4.pdf>) |
 | 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（赤羽南一丁目団地他１団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44010_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19295KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44010_3.pdf>) / [仕様書\[3214KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44010_4.pdf>) |
 | 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（八王子パークヒル宇津木台団地他２団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44011_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19521KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44011_3.pdf>) / [仕様書\[19791KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44011_4.pdf>) |
 | 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（八王子みなみ野シティ ヴェルディールみなみ野西団地他1団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44012_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19342KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44012_3.pdf>) / [仕様書\[13089KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44012_4.pdf>) |
@@ -110,11 +116,5 @@
 | 千葉県 | [松契一般第207号 松戸市消防局空調設備改修工事（第3期）（PDF：139KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0904kouji.files/207k.pdf>) | 千葉県松戸市 | 2026-09-04 | 2026-09-04 | 〇全空気方式〇工事写真@ 国土交通省大臣官房官庁営繕部制定の「営繕工事写真撮影要領(令和5年版)」による | [松契一般第207号 設計図書（PDF：2,003KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0904kouji.files/207s.pdf>) |
 | 千葉県 | [松契一般第211号 松戸駅西口地下駐車場空調設備等交換修繕 （PDF：135KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0904syuuzen.files/211k.pdf>) | 千葉県松戸市 | 2026-09-04 | 2026-09-04 | (3)着手前と完了時の写真撮影は、同一方向から行うものとする | [松契一般第211号 設計図書（PDF：2,505KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0904syuuzen.files/211s.pdf>) |
 | 埼玉県 | [農業集落排水処理施設及びマンホールポンプ施設維持管理業務委託](<https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/672/8-300375koukoku.pdf>) | 埼玉県川越市 | 2026-09-03 | 2026-09-14 | (9)路線ごとに報告用の写真を撮影すること | [仕様書（川越市上下水道局公告財務第101号） （PDF 4.1MB）](<https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/672/8-300375shiyousyo.pdf>) |
-| 茨城県 | [令和8年度 市道路側草刈業務委託第2回【第3工区】](<https://www.city.kasumigaura.lg.jp/data/doc/1788226310_doc_14_0.pdf>) | 茨城県かすみがうら市 | 2026-09-03 | 2026-10-01 | (2)除草及び集草・積込み・運搬等の作業状況の写真を撮影すること | [平面図](<https://www.city.kasumigaura.lg.jp/data/doc/1788226318_doc_14_0.pdf>) / [共通仕様書](<https://www.city.kasumigaura.lg.jp/data/doc/1788226326_doc_14_0.pdf>) |
-| 茨城県 | [令和8年度 市道路側草刈業務委託第2回【第1工区】](<https://www.city.kasumigaura.lg.jp/data/doc/1788225880_doc_14_0.pdf>) | 茨城県かすみがうら市 | 2026-09-03 | 2026-10-01 | (2)除草及び集草・積込み・運搬等の作業状況の写真を撮影すること | [平面図](<https://www.city.kasumigaura.lg.jp/data/doc/1788225888_doc_14_0.pdf>) / [共通仕様書](<https://www.city.kasumigaura.lg.jp/data/doc/1788225896_doc_14_0.pdf>) |
-| 茨城県 | [令和8年度 市道路側草刈業務委託第2回【第4工区】](<https://www.city.kasumigaura.lg.jp/data/doc/1788225353_doc_14_0.pdf>) | 茨城県かすみがうら市 | 2026-09-03 | 2026-10-01 | (2)除草及び集草・積込み・運搬等の作業状況の写真を撮影すること | [平面図](<https://www.city.kasumigaura.lg.jp/data/doc/1788225361_doc_14_0.pdf>) / [共通仕様書](<https://www.city.kasumigaura.lg.jp/data/doc/1788225369_doc_14_0.pdf>) |
-| 茨城県 | [令和8年度 市道路側草刈業務委託第2回【第2工区】](<https://www.city.kasumigaura.lg.jp/data/doc/1788224886_doc_14_0.pdf>) | 茨城県かすみがうら市 | 2026-09-03 | 2026-10-01 | (2)除草及び集草・積込み・運搬等の作業状況の写真を撮影すること | [平面図](<https://www.city.kasumigaura.lg.jp/data/doc/1788224894_doc_14_0.pdf>) / [共通仕様書](<https://www.city.kasumigaura.lg.jp/data/doc/1788224902_doc_14_0.pdf>) |
-| 神奈川県 | [ＵＲ構造設計基準類に係る解説編改定等業務 （令和8年9月3日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43938_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-09-03 | 2026-10-19 | 料収集、要約といった簡易な業務・ トレース業務、模型製作、パース作成、写真撮影・ 計算(日影、省エネルギー関係、防災関係)・ データ入力(CAD、電算)※ 記載のない内容を再委託する場合は、その作業の質と表の範囲を勘案して判断するものとする | [仕様書\[433KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43938_4.pdf>) |
-| 東京都 | [令和８年度国立劇場公演記録写真フィルムのデジタル化](<https://www.ntj.jac.go.jp/assets/files/004_NYUSATSU/R8/R8_9/koenkiroku_digital/01_R8koenkirokudigital_koukoku.pdf>) | 独立行政法人日本芸術文化振興会 | 2026-09-03 | 2026-09-29 | 1.3 目的振興会が所蔵する公演記録写真フィルムは、撮影からすでに50年以上が経過しているものもあり、経年劣化が懸念される | [入札説明書等 (400.64KB)](<https://www.ntj.jac.go.jp/assets/files/004_NYUSATSU/R8/R8_9/koenkiroku_digital/02_R8koenkirokudigital_explanation.pdf>) / [仕様書 (2.28MB)](<https://www.ntj.jac.go.jp/assets/files/004_NYUSATSU/R8/R8_9/koenkiroku_digital/03_R8koenkirokudigital_0809shiyousyo.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-003.md) ｜ [次の100件](page-005.md)

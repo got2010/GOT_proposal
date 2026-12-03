@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-03T02:12+09:00（収集時点）
+最終更新：2026-12-04T06:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
 
-**280件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**283件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 3 / 3
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 滋賀県 | [伊崎国有林境界検測事業](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/siga/20260827_1.html>) | 林野庁近畿中国森林管理局滋賀森林管理署 | 2026-08-27 | 2026-09-30 | 2 契約区間の総ての境界標識の容態の確認及び写真撮影を行う | [入札公告(PDF : 164KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/siga/attach/pdf/20260827_1-1.pdf>) / [入札説明書(PDF : 141KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/siga/attach/pdf/20260827_1-2.pdf>) / [閲覧図書１(PDF : 24,818KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/siga/attach/pdf/20260827_1-5.pdf>) / [閲覧図書２(PDF : 15,176KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/siga/attach/pdf/20260827_1-4.pdf>) |
+| 和歌山県 | [田辺市庁舎総合管理業務に係る公募型プロポーザルの実施について](<https://www.city.tanabe.lg.jp/material/files/group/10/koukokubun_r8tyousyakanri.pdf>) | 和歌山県田辺市 | 2026-08-26 | 2026-11-11 | 、施工前、施工中及び施工後の状況について、同一位置及び同一方向から記録写真を撮影し、報告書へ添付すること | [実施要領 (PDFファイル: 172.3KB)](<https://www.city.tanabe.lg.jp/material/files/group/10/jissiyouryou_r8tyousyakanri_.pdf>) / [仕様書 (PDFファイル: 1.8MB)](<https://www.city.tanabe.lg.jp/material/files/group/10/siyousyo_r8tyousyakanri.pdf>) |
+| 大阪府 | [令和9年執行統一地方選挙における公営選挙ポスター掲示場設置等業務に係る条件付一般競争入札の実施について](<https://www.city.yao.osaka.jp/_res/projects/default_project/_page_/001/025/065/0826koukokubun01.pdf>) | 大阪府八尾市 | 2026-08-26 | 2026-09-09 | 3設置作業に着手する日までに、すべての場所の現場確認を行い、写真を撮影し、データで選管に提出すること | [仕様書 （zip 519.4KB）](<https://www.city.yao.osaka.jp/_res/projects/default_project/_page_/001/025/065/0826siyousyo005.zip>) |
 | 大阪府 | [08-高見フローラルタウン四番街他２団地総合設計業務 （令和8年8月26日）](<https://www.ur-net.go.jp/orders/west/pdf/order_43884_3.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-08-26 | 原文を確認 | 理(日影、省エネルギー関係、防災関係)、トレース、資料収集、資料整理、写真撮影、模型 製作、パース作成、写真撮影等をいい、これらを第三者に再委託する場合は、発注者の承諾を特に得なくともよい | [仕様書\[8520KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_43884_4.pdf>) |
 | 京都府 | [令和８年度クリーンセンターに係る大気質調査委託](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/437758.htm>) | 京都府京都市 | 2026-08-25 | 原文を確認 | 量証明に係る分析、報告書の作成、提出に係る費用(2) 各種試験、検査、写真撮影等に必要な費用(3) 打合せ、解析結果の報告説明等のための本市施設への訪問に伴う交通費(4) 本市の施設・職員及び第三者等に損害を与えた場合、復旧する費用及び補償(5) 官公署等に対する書類の作成及び届出等の手続きに必要な費用(6) 受注者の… | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./437758_12_08201051.pdf>) |
 | 奈良県 | [ネットワーク道路整備工事（橘地内）](<https://www.asukamura.jp/files/nyusatsu_joho/260824/08-114-01.pdf>) | 奈良県明日香村 | 2026-08-24 | 原文を確認 | 4 工事写真 共通仕様書1-1-1-26-8 - ○ 1 ○ ○・工事写真の撮影にあたっては、写真管理基準(案)を適用する | [特記仕様書](<https://www.asukamura.jp/files/nyusatsu_joho/260824/08-114-02.pdf>) / [数量計算書](<https://www.asukamura.jp/files/nyusatsu_joho/260824/08-114-04.pdf>) / [図面](<https://www.asukamura.jp/files/nyusatsu_joho/260824/08-114-05.pdf>) / [工事関係書類一覧表](<https://www.asukamura.jp/files/nyusatsu_joho/260824/08-114-08.pdf>) / [位置図](<https://www.asukamura.jp/files/nyusatsu_joho/260824/08-114-09.pdf>) |

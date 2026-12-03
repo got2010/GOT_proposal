@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-03T02:12+09:00（収集時点）
+最終更新：2026-12-04T06:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：鳥取県 島根県 岡山県 広島県 山口県
 
-**267件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**269件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 3 / 3
 
@@ -16,6 +16,8 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 広島県 | [2号7-108-159志和堀西10号線道路改良工事(PDFファイル:96.9KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-159kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-01 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-159(PDFファイル:6.8MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-159tosho.pdf>) |
+| 広島県 | [2号7-108-158河内地区交通安全施設整備工事(PDFファイル:91.1KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-158kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-02 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-158(PDFファイル:1.2MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-158tosho.pdf>) |
 | 広島県 | [2号7-108-156谷政水路改良工事(PDFファイル:92.2KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-156kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-02 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-156(PDFファイル:2.8MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-156tosho.pdf>) |
 | 広島県 | [2号7-108-155大井手水路改良工事(PDFファイル:90.1KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-155kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-02 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納- 7 - 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-155(PDFファイル:4.3MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-155tosho.pdf>) |
 | 広島県 | [2号7-108-154 10の組西線舗装修繕工事(PDFファイル:88.8KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-154kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-02 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-154(PDFファイル:658.1KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-154tosho.pdf>) |

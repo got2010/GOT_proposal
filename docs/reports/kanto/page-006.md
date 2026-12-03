@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-03T02:12+09:00（収集時点）
+最終更新：2026-12-04T06:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**605件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**611件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 6 / 7
 
@@ -16,6 +16,12 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 茨城県 | [（RE-04801）容器内温度監視システムの試験調整作業【掲載期間：2026-08-03～2026-08-31】](<https://www.qst.go.jp/uploaded/attachment/52626.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-08-03 | 原文を確認 | (5) QSTは、立会現場の写真撮影の必要性を認める場合には、撮影できることとする | [仕様書 \[PDFファイル／3.63MB\]](<https://www.qst.go.jp/uploaded/attachment/52627.pdf>) |
+| 茨城県 | [【電子入札】【電子契約】「常陽」2次系通電式ナトリウム漏えい検出器の補修](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01173.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-08-03 | 2026-09-30 | (16) 以下に従い写真を撮影し、作業報告書に添付すること | — |
+| 茨城県 | [【電子入札】【電子契約】再処理第10変電所等受変電設備点検等作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C02880.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-08-03 | 2026-09-18 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
+| 茨城県 | [【電子入札】【電子契約】再処理第2変電所等受変電設備点検等作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C02899.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-08-03 | 2026-09-17 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
+| 千葉県 | [柏市上下水道料金徴収等業務委託に係る公募型プロポーザル方式の実施について](<https://www.city.kashiwa.lg.jp/documents/46354/01bosyuu-youryou.pdf>) | 千葉県柏市 | 2026-08-03 | 2026-11-16 | ア 現地確認の結果,次のいずれかに該当する場合は,接続状況がわかる写真を撮影し,料金業務担当部署に速やかに報告すること | [06柏市上下水道料金徴収等業務委託仕様書（一総論）（PDF：377KB）](<https://www.city.kashiwa.lg.jp/documents/46354/0601shiyousyo-souron.pdf>) / [07柏市上下水道料金徴収等業務委託仕様書（二共通事項）（PDF：142KB）](<https://www.city.kashiwa.lg.jp/documents/46354/0702shiyousyo-kyoutsuujikou.pdf>) / [08柏市上下水道料金徴収等業務委託仕様書（三水道料金に関する業務）（PDF：207KB）](<https://www.city.kashiwa.lg.jp/documents/46354/0803shiyousyo-suidouryoukin.pdf>) / [09柏市上下水道料金徴収等業務委託仕様書（四下水道使用料に関する業務）（PDF：168KB）](<https://www.city.kashiwa.lg.jp/documents/46354/0904shiyousyo-gesuidoushiyouryou.pdf>) / [10柏市上下水道料金徴収等業務委託仕様書（五その他下水道に関する業務）（PDF：56KB）](<https://www.city.kashiwa.lg.jp/documents/46354/1005shiyousyo-sonotagesui.pdf>) |
+| 東京都 | [ファミリースポーツチャレンジ運営業務委託プロポーザルの実施について](<https://www.city.koto.lg.jp/104010/documents/02zissiyouryou.pdf>) | 東京都江東区 | 2026-07-31 | 2026-08-28 | d.当日、臨時停留所5カ所の様子を写真で撮影し、事業報告書として提出すること | [委託仕様書(案)（PDF：504KB）（別ウィンドウで開きます）](<https://www.city.koto.lg.jp/104010/documents/02siyousyo.pdf>) |
 | 神奈川県 | [第38回住生活月間中央イベントに係るＵＲ都市機構展示ブースの制作運営等業務 （令和8年7月31日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43808_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-07-31 | 2026-09-04 | ・放映用映像映像:映像データの素材は発注者から提供編集:受注者にて受領した映像データの素材を編集繰り返し再生されるようにすること※提出時はUSBにデータを格納し2個提出すること | [仕様書\[711KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43808_4.pdf>) |
 | 神奈川県 | [植物管理及び団地屋外環境整備に関する技術資料作成その他業務 （令和8年7月31日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43811_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-07-31 | 2026-09-16 | 典の明示できる図表、既往成果を用いることは支障ないが、本件のために特に作成したCG、詳細図面等を用いることは認めない | [仕様書\[586KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43811_4.pdf>) |
 | 茨城県 | [(RE-06749)インバータ棟屋根防水補修工事【掲載期間:2026-7-31～2026-8-21】（令和8年8月7日付 入札公告の変更・質問回答書掲載）](<https://www.qst.go.jp/uploaded/attachment/52693.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-07-31 | 2026-09-18 | c.工事写真 1部(a)撮影箇所a)工事竣工後では確認困難な箇所 | [仕様書 \[PDFファイル／1.13MB\]](<https://www.qst.go.jp/uploaded/attachment/52557.pdf>) |
@@ -110,11 +116,5 @@
 | 神奈川県 | [自動車騒音常時監視業務委託](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8koukoku_zidousyasouonnkannsi.pdf>) | 神奈川県逗子市 | 2026-07-14 | 2026-07-29 | なお、測定箇所は、概況が判別できるよう、周辺の写真撮影を行い、台帳を整理する | [01\_仕様書 （PDF 230.9 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8siyo_zidousyasouonkansi.pdf>) |
 | 神奈川県 | [桜山第1マンホールポンプ場No.1ポンプ及び沼間第2マンホールポンプ場No.1ポンプ更新工事](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8koukoku_manho-ruponnpuzyoukousin.pdf>) | 神奈川県逗子市 | 2026-07-14 | 2026-07-29 | (工事写真)第8条 受注者は、工事中の写真を撮影し、工事着手前、施工中、完成時の工程順に整理編集し、工事完了後写真帳(デジタルカメラ可)を提出すること | [02\_図面一式 （PDF 3.0 MB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8zumen_manho-ruponnpuzyoukousin.pdf>) / [03\_設計書 （PDF 30.4 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8utiwake_manho-ruponnpuzyoukousin.pdf>) / [01\_仕様書 （PDF 205.9 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8siyou_manho-ruponnpuzyoukousin.pdf>) |
 | 神奈川県 | [ハイランド吐室及び遠方監視制御装置改築工事](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8koukoku_hairandohakisituoyobiennposeigyokaitik.pdf>) | 神奈川県逗子市 | 2026-07-14 | 2026-07-29 | (工事写真)第8条 受注者は、工事中の写真を撮影し、工事着手前、施工中、完成時の工程順に整理編集し、工事完了後写真帳(デジタルカメラ可)を提出すること | [02\_図面一式 （PDF 2.8 MB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8zumen_hairandohakisituoyobiennposeigyokaitik.pdf>) / [03\_設計書 （Excel 71.5 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8utiwake_hairandohakisituoyobiennposeigyokaitik.xlsx>) / [01\_仕様書 （PDF 636.7 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8siyo_hairandohakisituoyobiennposeigyokaitiku.pdf>) |
-| 茨城県 | [【電子入札】【電子契約】取水設備定期点検](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00524.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-07-14 | 2026-07-14 | 囲(1)補機送水管路(取水口ポンプ室含む)1外観調査 : 目視・打診・写真撮影 一式2コンクリート性状調査:表面硬度・ひび割れ幅測定 23箇所中性化調査 8箇所3変位測定 :沈下測定 42箇所水平移動調査 96箇所(2)共同溝、中央配管溝、西側配管溝、ケーブル洞道1外観調査 : 目視・打診・写真撮影 一式2.2.2 作… | — |
-| 茨城県 | [【電子入札】【電子契約】岩盤中の核種移行現象解明とモデル開発のための分析調査](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C02414.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-07-14 | 2026-09-16 | オープンニコルとクロスニコル等の偏光グラスを切替えて写真撮影を行う | — |
-| 東京都 | [%E2%96%B62026.07.13\_%E5%85%A5%E6%9C%AD%E5%85%AC%E5%91%8A4\_%E7%AC%AC%E4%BA%8C%E4%B8%96%E4%BB%A3%E3%82%B7%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%80%E5%BC%8F%20%E5%A4%962%E7%89%…](<https://www.tmd.ac.jp/archive-tmdu/zaimukeiyaku/%E2%96%B62026.07.13_%E5%85%A5%E6%9C%AD%E5%85%AC%E5%91%8A4_%E7%AC%AC%E4%BA%8C%E4%B8%96%E4%BB%A3%E3%82%B7%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%B0%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E4%B8%80%E5%BC%8F%20%E5%A4%962%E7%89%A9%E4%BB%B6.pdf>) | 国立大学法人東京科学大学 | 2026-07-13 | 原文を確認 | 教育研究評議会学長選考・監察会議広報誌・刊行物広報誌・刊行物トップ大学紹介動画大学紹介動画トップ大学紹介動画キャンパスライフ編留学制度編多職種連携教育編学長×医学部学生懇談学長×歯学部学生懇談東京医科歯科大学の歴史大学概要(冊子)統合報告書広報誌広報誌トップ広報誌「Bloom! 医科歯科大」英語版広報誌「TMDU AN… | — |
-| 埼玉県 | [駒場運動公園健全性調査業務の入札情報](<https://www.city.saitama.lg.jp/005/001/017/006/003/p131916_d/fil/1_.pdf>) | 埼玉県さいたま市 | 2026-07-13 | 2026-08-06 | 劣化や不具合が見つかった場合は写真を撮影し、その位置を平面図等に記録する | [2\_業務委託特記仕様書（PDF形式 889キロバイト）](<https://www.city.saitama.lg.jp/005/001/017/006/003/p131916_d/fil/2_.pdf>) / [3\_入札説明書（PDF形式 138キロバイト）](<https://www.city.saitama.lg.jp/005/001/017/006/003/p131916_d/fil/3_.pdf>) |
-| 埼玉県 | [富士見市中央防災センター建設工事](<https://www.city.fujimi.saitama.jp/60jigyo/17nyuusatsu/2013-0404-1602-175/2013nyusatu/R8ippankyousoukokuji.files/08_kokuji0713.pdf>) | 埼玉県富士見市 | 2026-07-13 | 原文を確認 | (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を 行う | [仕様書（PDF：22,308KB）](<https://www.city.fujimi.saitama.jp/60jigyo/17nyuusatsu/2013-0404-1602-175/2013nyusatu/R8ippankyousoukokuji.files/08_shiyousho0713.pdf>) |
-| 茨城県 | [Ｒ８建築音響実験棟残響室吸音改修工事](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260727/ippan/14%2026-0001/26-0001.pdf>) | 国立研究開発法人建築研究所 | 2026-07-13 | 原文を確認 | (原本及びアルバム)については、原則デジタル写真とし、仕様は「営繕工事写真撮影要領(令和5年改定 国土交通省大臣官房官庁営繕部制定)」とする | [入札説明書](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260727/ippan/14%2026-0001/26-0002.pdf>) / [仕 様 書](<https://www.kenken.go.jp/japanese/information/information/bidding/hachuu/20260727/ippan/14%2026-0001/26-0003.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-005.md) ｜ [次の100件](page-007.md)

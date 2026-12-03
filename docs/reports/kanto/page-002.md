@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-03T02:12+09:00（収集時点）
+最終更新：2026-12-04T06:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**605件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**611件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 7
 
@@ -16,6 +16,12 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 群馬県 | [【入札公告】ジョブカフェぐんま原状回復工事 (事後審査方式)(入札説明書を兼ねる)](<https://www.pref.gunma.jp/site/nyuusatsu/782765.html>) | 群馬県 | 2026-11-12 | 原文を確認 | 32 小黒板情報電子化 工事写真の撮影時に電子小黒板を利用する場合は平成29年5月1日適用技術基準(電子小黒板を利用した写真撮影の運用開始について)による | [現場説明書（一般競争入札） （PDF：420KB）](<https://www.pref.gunma.jp/uploaded/attachment/719233.pdf>) / [図面一式 （PDF：1.57MB）](<https://www.pref.gunma.jp/uploaded/attachment/719302.pdf>) / [群馬県競争入札心得 （PDF：2.02MB）](<https://www.pref.gunma.jp/uploaded/attachment/719236.pdf>) |
+| 神奈川県 | [都市再生事業におけるグリーンインフラの導入促進手法検討調査業務 （令和8年11月12日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_44430_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-11-12 | 2026-11-27 | 補助的な業務\[例\]・コピー、印刷、製本・トレース、資料収集、資料整理、写真撮影・データ入力(CAD、電算)、計算処理※記載のない内容を再委託する場合は、その作業の質と表の範囲を勘案して判断するもの6とする | [仕様書\[423KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_44430_4.pdf>) |
+| 茨城県 | [【電子入札】【電子契約】圧力管下部延長管切断に係る切断試験機の製作](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00678.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-11-12 | 原文を確認 | 4.6 写真等の管理受注者は、作業の必要上写真、ビデオ映像等の撮影を行う場合には、次の事項を厳守すること | — |
+| 東京都 | [入札公告「Open Data Spaces (ODS)のブランド確立及び普及に向けたコンテンツ企画・制作事業」に係る一般競争入札](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/nyusatsu20261112.html>) | 独立行政法人情報処理推進機構 | 2026-11-12 | 2026-12-03 | 任意 201.2 (A-1)ODS User Voice動画の企画と制作・実施内容を理解し、適切な計画の下で、妥当な提案を行っているか | [入札説明書(PDF:1.1 MB)](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/rqr7mi000000fgw1-att/nyusatsu20261112.pdf>) |
+| 神奈川県 | [次世代型地熱発電模型の製作業務](<https://www.nedo.go.jp/content/800075639.pdf>) | 国立研究開発法人新エネルギー・産業技術総合開発機構 | 2026-11-11 | 2026-12-04 | 入物の事前確認1 模型(a)(b)(c)それぞれ塗装前、塗装後に現況を写真撮影し、作業状況の報告を行うこと | [仕様書（192KB）](<https://www.nedo.go.jp/content/800075638.pdf>) |
+| 茨城県 | [【電子入札】【電子契約】プル警備所キュービクル点検作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C04442.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-11-11 | 2026-12-24 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
 | 茨城県 | [【電子入札】【電子契約】5号ボイラ保缶処置作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C04705.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-11-11 | 2027-01-07 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
 | 茨城県 | [【電子入札】【電子契約】金属燃料試験用グローブボックスの製作](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C00925.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-11-11 | 原文を確認 | ただし、コピーや写真撮影等の行為は禁止する | — |
 | 茨城県 | [【電子入札】【電子契約】枯松等の伐採作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01750.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-11-11 | 2026-12-25 | \*3: 記録写真の撮影に当たっては事前に機構の承認を得るものとすること | — |
@@ -110,11 +116,5 @@
 | 埼玉県 | [こども育成課：【第518号】春日部第2児童センター屋上防球ネット修繕](<https://www.city.kasukabe.lg.jp/jigyoshamuke/nyusatsu_keiyaku/nyusatsukokokuichiran/65/38731.html>) | 埼玉県春日部市 | 2026-10-09 | 2026-11-05 | は、ビニールシート等で養生を行うものとする・修繕写真 施工前と施工後の写真撮影を行い、整理したものを提出すること・修繕用 水 構内既存の施設を利用することができる・修繕用 電力 構内既存の施設を利用することができる・屋上防球ネット張り替え 故障している春日部第2児童センターの防球ネットを修繕すること | [仕様書(PDFファイル:59.5KB)](<https://www.city.kasukabe.lg.jp/material/files/group/25/siyousho008.pdf>) / [参考資料(PDFファイル:59.8KB)](<https://www.city.kasukabe.lg.jp/material/files/group/25/sankousiryou08.pdf>) |
 | 茨城県 | [【電子入札】【電子契約】中央運転管理室コンデンサ内蔵空調機更新作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C03812.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-10-09 | 2026-12-02 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
 | 千葉県 | [松契一般第243号 京葉ガス第二ビル執務室整備修繕（PDF：340KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1009syuuzen.files/243.pdf>) | 千葉県松戸市 | 2026-10-09 | 2026-10-09 | 細は、別紙設計図書のとおり5.対象 京葉ガス第二ビル 4・5・6階6.写真撮影要領 (1)現地及び工場における写真 a)施工前 b)施工中 c)施工後(2)撮影の方法は、極力同一対象を同一方向からとする | [松契一般第243号 設計図書（PDF：1,595KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1009syuuzen.files/243s.pdf>) |
-| 千葉県 | [松契一般第245号 松戸駅東口デッキ屋根改修工事（PDF：140KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1009kouji.files/245.pdf>) | 千葉県松戸市 | 2026-10-09 | 2026-10-09 | 理人以外の検査とする)【工事完了後速やかに】報告1■工事写真(建築工事写真撮影基準に準拠)■1工事記録写真■2完成写真【工事完了後速やかに】写真帳写真帳11建1.2.4電1.2.4機1.2.4代表者■完成図PDF,CADデータCDもしくはDVD2建1.7.2電1.7.2機1.7.2□電子納品電子媒体電子媒体納品書CDも… | [松契一般第245号 設計図書（PDF：18,660KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1009kouji.files/245s.pdf>) |
-| 東京都 | [杉並区営住宅等維持管理委託業務公募型プロポーザル](<https://www.city.suginami.tokyo.jp/documents/29495/01.pdf>) | 東京都杉並区 | 2026-10-08 | 2026-10-29 | 火災報知器更新工事:古くなった居室内の火災報知機を交換する工事期間中は写真撮影などの記録を作成する | [杉並区営住宅等維持管理業務委託標準業務仕様書（PDF：428KB）](<https://www.city.suginami.tokyo.jp/documents/29495/03.pdf>) / [杉並区営住宅等維持管理業務委託施設管理業務仕様書（PDF：537KB）](<https://www.city.suginami.tokyo.jp/documents/29495/04.pdf>) / [【専有部LED化工事】杉並区営住宅専有部LED化工事仕様書（PDF：393KB）](<https://www.city.suginami.tokyo.jp/documents/29495/11.pdf>) / [【計画修繕】上井草二丁目アパート16・23号棟外壁修繕・手摺改修工事仕様書（PDF：2,448KB）](<https://www.city.suginami.tokyo.jp/documents/29495/12.pdf>) |
-| 茨城県 | [【電子入札】【電子契約】「令和8年度福島廃炉安全工学研究所報告会」各種支援業務](<https://keiyaku.jaea.go.jp/compe/02/pdf/0812C00518.pdf>) | 国立研究開発法人日本原子力研究開発機構福島 | 2026-10-08 | 2026-11-20 | いて、研究発表タイトルやパネリスト及び機構報告者氏名のテロップ挿入等の編集を加えた映像データを作成する | — |
-| 埼玉県 | [【10月7日公告】下水道管路背面空洞調査業務委託](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610071.files/8-814_koukoku.pdf>) | 埼玉県狭山市 | 2026-10-07 | 原文を確認 | 9.作業状況写真受注者は、次の各項に従って、作業状況写真を撮影すること | [入札説明書（PDF・48KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610071.files/8-814-1_nyuusatusetumeisyo.pdf>) / [位置図（PDF・1,019KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610071.files/8-814-2_itizu.pdf>) / [仕様書（PDF・83KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610071.files/8-814-3_siyousyo.pdf>) / [特記仕様書（PDF・144KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610071.files/8-814-4_tokkisiyousyo.pdf>) / [詳細図（PDF・1,797KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610071.files/8-814-6_syousaizu.pdf>) |
-| 埼玉県 | [選挙管理委員会事務局：【第506号】埼玉県議会議員一般選挙 ポスター掲示場設置・撤去等業務委託](<https://www.city.kasukabe.lg.jp/jigyoshamuke/nyusatsu_keiyaku/nyusatsukokokuichiran/17/38363.html>) | 埼玉県春日部市 | 2026-10-07 | 2027-03-31 | (2)写真撮影は、投票区・ポスター掲示場番号を記入した表示とともに、ポスター掲示板全体、ポスター掲示場付近状況等がはっきり分かるように、ポスター掲示板の斜め方向から撮影すること | [仕様書(PDFファイル:2.7MB)](<https://www.city.kasukabe.lg.jp/material/files/group/70/siyousyoposu2.pdf>) |
-| 埼玉県 | [こども育成課：【第510号】春日部第2児童センター屋上防球ネット修繕](<https://www.city.kasukabe.lg.jp/jigyoshamuke/nyusatsu_keiyaku/nyusatsukokokuichiran/65/38615.html>) | 埼玉県春日部市 | 2026-10-07 | 2026-11-05 | は、ビニールシート等で養生を行うものとする・修繕写真 施工前と施工後の写真撮影を行い、整理したものを提出すること・修繕用 水 構内既存の施設を利用することができる・修繕用 電力 構内既存の施設を利用することができる・屋上防球ネット張り替え 故障している春日部第2児童センターの防球ネットを修繕すること | [仕様書(PDFファイル:59.5KB)](<https://www.city.kasukabe.lg.jp/material/files/group/25/siyousho008.pdf>) / [参考資料(PDFファイル:59.8KB)](<https://www.city.kasukabe.lg.jp/material/files/group/25/sankousiryou08.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)
