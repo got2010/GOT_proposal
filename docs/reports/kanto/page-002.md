@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-04T19:55+09:00（収集時点）
+最終更新：2026-12-05T12:17+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**611件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**618件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 7
 
@@ -16,6 +16,13 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 東京都 | [NISTEP企業名辞書の収録情報拡充、企業識別情報整備及びPATSTAT出願人接続表の作成（11月24日仕様書修正）](<https://www.nistep.go.jp/wp/wp-content/uploads/3565b85e82b500a506c4f4a524302b80-15.pdf>) | 文部科学省科学技術・学術政策研究所 | 2026-11-16 | 原文を確認 | CO02 アニメ テレビ・映画・配信向けアニメ作品、CG・作画制作システム、制作受託、配信・ライセンス関連サービス | [入札説明書等（11月24日\_仕様書修正）](<https://www.nistep.go.jp/wp/wp-content/uploads/08053a24927182ca0c44ebfa6cf8d7db-1.zip>) |
+| 茨城県 | [【電子入札】【電子契約】水処理装置点検等作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C04555.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-11-16 | 2027-01-07 | 15 その他 必要数 機構担当者の指示による32.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
+| 東京都 | [国立大洲青少年交流の家 汚水処理施設中空糸膜交換](<https://www.niye.go.jp/wp-content/uploads/2026/11/20261113_%E5%A4%A7%E6%B4%B2%E6%A9%9F%E6%A2%B001.pdf>) | 独立行政法人国立青少年教育振興機構 | 2026-11-13 | 2026-12-23 | なお、本項に規定していない事項は「工事写真撮影要領(文部科学省大臣官房文教施設企画・防災部参事官)」に準ずる | [入札説明書（PDF/1MB）](<https://www.niye.go.jp/wp-content/uploads/2026/11/20261113_%E5%A4%A7%E6%B4%B2%E6%A9%9F%E6%A2%B002.pdf>) / [設計図書（PDF/2MB）](<https://www.niye.go.jp/wp-content/uploads/2026/11/20261113_%E5%A4%A7%E6%B4%B2%E6%A9%9F%E6%A2%B003.pdf>) |
+| 千葉県 | [（RE-14672）高崎地区中央変電所ガスタービン発電機修繕工事【掲載期間：2026年11月13日～2026年12月3日】](<https://www.qst.go.jp/uploaded/attachment/54099.pdf>) | 国立研究開発法人量子科学技術研究開発機構本部・放射線医学総合研究所 | 2026-11-13 | 2026-12-04 | (f)写真は撮影箇所及び作業内容を表示すること | [仕様書 \[PDFファイル／1.15MB\]](<https://www.qst.go.jp/uploaded/attachment/54100.pdf>) |
+| 千葉県 | [（RE-14921）総合管理棟等放送設備改修工事【掲載期間：2026年11月13日～2026年12月3日】](<https://www.qst.go.jp/uploaded/attachment/54098.pdf>) | 国立研究開発法人量子科学技術研究開発機構本部・放射線医学総合研究所 | 2026-11-13 | 2026-12-04 | (e) 装丁写真は撮影箇所及び作業内容を表示すること | [仕様書 \[PDFファイル／365KB\]](<https://www.qst.go.jp/uploaded/attachment/54097.pdf>) |
+| 茨城県 | [【電子入札】【電子契約】集合体縦型試験装置制御系の更新](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01641.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-11-13 | 原文を確認 | ・調査は写真撮影、寸法測定等を実施する | — |
+| 千葉県 | [松契一般第318号 公共樹林地樹木更新等整備委託（PDF：137KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1113itaku.files/318.pdf>) | 千葉県松戸市 | 2026-11-13 | 2026-11-13 | の作業を行う場合はそれらの作業内容毎)に、同一の構図で作業前・中・後の写真を撮影すること | [松契一般第318号 設計図書（PDF：784KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1113itaku.files/318s.pdf>) |
 | 群馬県 | [【入札公告】ジョブカフェぐんま原状回復工事 (事後審査方式)(入札説明書を兼ねる)](<https://www.pref.gunma.jp/site/nyuusatsu/782765.html>) | 群馬県 | 2026-11-12 | 原文を確認 | 32 小黒板情報電子化 工事写真の撮影時に電子小黒板を利用する場合は平成29年5月1日適用技術基準(電子小黒板を利用した写真撮影の運用開始について)による | [現場説明書（一般競争入札） （PDF：420KB）](<https://www.pref.gunma.jp/uploaded/attachment/719233.pdf>) / [図面一式 （PDF：1.57MB）](<https://www.pref.gunma.jp/uploaded/attachment/719302.pdf>) / [群馬県競争入札心得 （PDF：2.02MB）](<https://www.pref.gunma.jp/uploaded/attachment/719236.pdf>) |
 | 神奈川県 | [都市再生事業におけるグリーンインフラの導入促進手法検討調査業務 （令和8年11月12日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_44430_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-11-12 | 2026-11-27 | 補助的な業務\[例\]・コピー、印刷、製本・トレース、資料収集、資料整理、写真撮影・データ入力(CAD、電算)、計算処理※記載のない内容を再委託する場合は、その作業の質と表の範囲を勘案して判断するもの6とする | [仕様書\[423KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_44430_4.pdf>) |
 | 茨城県 | [【電子入札】【電子契約】圧力管下部延長管切断に係る切断試験機の製作](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00678.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-11-12 | 原文を確認 | 4.6 写真等の管理受注者は、作業の必要上写真、ビデオ映像等の撮影を行う場合には、次の事項を厳守すること | — |
@@ -109,12 +116,5 @@
 | 茨城県 | [【電子入札】【電子契約】ボイラ計装機器点検作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C03897.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-10-15 | 2026-12-03 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
 | 茨城県 | [【電子入札】【電子契約】γ線スペクトル分析装置の購入](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C04178.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-10-15 | 2026-12-01 | 受注者 1 作業開始14日前撮影許可申請書 機構 1作業開始14日前(撮影を行う場合)カメラ等持込み・持出し申請書 機構 1作業開始14日前(撮影を行う場合)工事資材等持込・持出申請書 機構 1作業開始14日前(物品の持込・持出を行う場合)持込制限物品の持込・持出申請書 機構 1作業開始14日前(物品の持込・持出を行う… | — |
 | 埼玉県 | [自転車等の放置防止対策包括業務委託に係る公募型プロポーザルの参加者募集について](<https://www.city.kawaguchi.lg.jp/material/files/group/116/zissiyouryou.pdf>) | 埼玉県川口市 | 2026-10-14 | 2026-11-19 | 札の貼付時及び一定時間経過後の確認時は、専用のシステム端末等で1台ずつ写真を撮影(遠景・近景)し、日時や場所等をシステムに記録する | [別紙1\_仕様書 (PDFファイル: 299.0KB)](<https://www.city.kawaguchi.lg.jp/material/files/group/116/siyoousyo.pdf>) |
-| 東京都 | [令和8年度国家森林資源データベースシステムの運用及びデータ整備等業務(PDF : 228KB)](<https://www.rinya.maff.go.jp/j/supply/nyusatu/buppin/attach/pdf/system-718.pdf>) | 林野庁 | 2026-10-13 | 2026-10-28 | 2 閲覧資料については、撮影及び複製を行いません | [入札説明書(PDF : 1,198KB)](<https://www.rinya.maff.go.jp/j/supply/nyusatu/buppin/attach/pdf/system-719.pdf>) / [仕様書(PDF : 2,673KB)](<https://www.rinya.maff.go.jp/j/supply/nyusatu/buppin/attach/pdf/system-720.pdf>) |
-| 東京都 | [江戸川区河川敷施設維持管理業務委託 事業者選定プロポーザルの実施について](<https://www.city.edogawa.tokyo.jp/documents/30835/edogawakukasenjikishisetsuijikanrigyomuitakuboshuyoko.pdf>) | 東京都江戸川区 | 2026-10-13 | 2026-11-13 | ・清掃後の現場写真を毎月1回撮影し、上記報告書に添付すること | [江戸川区河川敷施設維持管理業務委託仕様書（河川敷グラウンド：運営）（PDF：1,085KB）](<https://www.city.edogawa.tokyo.jp/documents/30835/edogawakukasenjikiijikanrigyomuitakushiyosho-kasenjikiground-unei.pdf>) / [江戸川区河川敷施設維持管理業務委託仕様書（河川敷グラウンド：整備・修繕等）（PDF：222KB）](<https://www.city.edogawa.tokyo.jp/documents/30835/edogawakukasenjikiijikanrigyomuitakushiyosho-kasenjikiground-seibishuzento.pdf>) / [江戸川区河川敷施設維持管理業務委託仕様書（河川敷緑地）（PDF：2,151KB）](<https://www.city.edogawa.tokyo.jp/documents/30835/edogawakukasenjikiijikanrigyomuitakushiyosho-kasenjikiryokuchi.pdf>) |
-| 東京都 | [国立赤城青少年交流の家 建具改修工事](<https://www.niye.go.jp/wp-content/uploads/2026/10/20261013_%E8%B5%A4%E5%9F%8E%E5%BB%BA%E5%85%B701.pdf>) | 独立行政法人国立青少年教育振興機構 | 2026-10-13 | 2026-11-16 | なお、本項に規定していない事項は「工事写真撮影要領(文部科学省大臣官房文教施設企画・防災部参事官)」に準ずる | [入札説明書（PDF/1MB）](<https://www.niye.go.jp/wp-content/uploads/2026/10/20261013_%E8%B5%A4%E5%9F%8E%E5%BB%BA%E5%85%B702.pdf>) / [設計図書（PDF/5MB）](<https://www.niye.go.jp/wp-content/uploads/2026/10/20261013_%E8%B5%A4%E5%9F%8E%E5%BB%BA%E5%85%B703.pdf>) |
-| 茨城県 | [【電子入札】【電子契約】ふげん構内除雪作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00490.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-10-10 | 2026-11-25 | 4.6 写真等の管理受注者は、作業の必要上写真、ビデオ映像等の撮影を行う場合には、次の事項を厳守すること | — |
-| 埼玉県 | [こども育成課：【第518号】春日部第2児童センター屋上防球ネット修繕](<https://www.city.kasukabe.lg.jp/jigyoshamuke/nyusatsu_keiyaku/nyusatsukokokuichiran/65/38731.html>) | 埼玉県春日部市 | 2026-10-09 | 2026-11-05 | は、ビニールシート等で養生を行うものとする・修繕写真 施工前と施工後の写真撮影を行い、整理したものを提出すること・修繕用 水 構内既存の施設を利用することができる・修繕用 電力 構内既存の施設を利用することができる・屋上防球ネット張り替え 故障している春日部第2児童センターの防球ネットを修繕すること | [仕様書(PDFファイル:59.5KB)](<https://www.city.kasukabe.lg.jp/material/files/group/25/siyousho008.pdf>) / [参考資料(PDFファイル:59.8KB)](<https://www.city.kasukabe.lg.jp/material/files/group/25/sankousiryou08.pdf>) |
-| 茨城県 | [【電子入札】【電子契約】中央運転管理室コンデンサ内蔵空調機更新作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C03812.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-10-09 | 2026-12-02 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
-| 千葉県 | [松契一般第243号 京葉ガス第二ビル執務室整備修繕（PDF：340KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1009syuuzen.files/243.pdf>) | 千葉県松戸市 | 2026-10-09 | 2026-10-09 | 細は、別紙設計図書のとおり5.対象 京葉ガス第二ビル 4・5・6階6.写真撮影要領 (1)現地及び工場における写真 a)施工前 b)施工中 c)施工後(2)撮影の方法は、極力同一対象を同一方向からとする | [松契一般第243号 設計図書（PDF：1,595KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1009syuuzen.files/243s.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-04T19:55+09:00（収集時点）
+最終更新：2026-12-05T12:17+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**224件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**225件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 3 / 3
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 長野県 | [令和7年度 道路防災工事 市道小豆坂線【とび・土工・コンクリート工事Ａ・Ｂ級（市内本店）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_8_koukoku.files/8_1_koukoku_r7bousai_azuki.pdf>) | 長野県伊那市 | 2026-07-28 | 2026-08-18 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [特記仕様書（PDF：155KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_8_koukoku.files/8_3_jouken_r7bousai_azuki.pdf>) / [位置図（PDF：3,857KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_8_koukoku.files/8_5_itizu_r7bousai_azuki.pdf>) / [図面（PDF：72KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_8_koukoku.files/8_6_zumen_r7bousai_azuki.pdf>) |
 | 長野県 | [令和8年度 一般道路改良工事 市道 古寺4号線【土木一式工事Ｃ・Ｄ・Ｅ級（市内本店）（一抜け方式3番）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_7_koukoku.files/7_1_koukoku_kairyou_furudera4.pdf>) | 長野県伊那市 | 2026-07-28 | 2026-08-18 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [特記仕様書（PDF：178KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_7_koukoku.files/7_3_jouken_kairyou_furudera4.pdf>) / [位置図（PDF：174KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_7_koukoku.files/7_5_itizu_kairyou_furudera4.pdf>) / [図面（PDF：518KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_7_koukoku.files/7_6_zumen_kairyou_furudera4.pdf>) |
 | 長野県 | [令和8年度 一般道路改良工事 市道 中の原7号線【土木一式工事Ｂ・Ｃ・Ｄ級（市内本店）（一抜け方式2番）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_6_koukoku.files/6_1_koukoku_kairyou_nakanohara7.pdf>) | 長野県伊那市 | 2026-07-28 | 2026-08-18 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [特記仕様書（PDF：178KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_6_koukoku.files/6_3_jouken_kairyou_nakanohara7.pdf>) / [位置図（PDF：174KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_6_koukoku.files/6_5_itizu_kairyou_nakanohara7.pdf>) / [図面（PDF：326KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_6_koukoku.files/6_6_zumen_kairyou_nakanohara7.pdf>) |
 | 長野県 | [令和8年度 老朽管更新黒沢配水管布設替工事【水道施設工事Ｂ・Ｃ級（市内本店）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_4_koukoku.files/4_1_koukoku_roukyuu_kurosawa.pdf>) | 長野県伊那市 | 2026-07-28 | 2026-08-18 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [特記仕様書（PDF：280KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_4_koukoku.files/4_3_tokki_roukyuu_kurosawa.pdf>) / [位置図（PDF：113KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_4_koukoku.files/4_5_itizu_roukyuu_kurosawa.pdf>) / [図面（PDF：965KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_4_koukoku.files/4_6_zumen_roukyuu_kurosawa.pdf>) |

@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-04T19:55+09:00（収集時点）
+最終更新：2026-12-05T12:17+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：徳島県 香川県 愛媛県 高知県
 
-**178件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**182件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 2
 
@@ -16,6 +16,10 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 香川県 | [香川県立ミュージアム収蔵品のデジタル撮影に係る美術作品取扱作業等業務の公募について](<https://www.pref.kagawa.lg.jp/documents/63302/01_koukoku_toriatsukai.pdf>) | 香川県 | 2026-09-04 | 2026-09-15 | ブサイト等において収蔵品の効果的な情報発信に活用するために行うデジタル撮影業務に際し、大型・重量美術作品の取扱等を行う | [仕様書（PDF：426KB）](<https://www.pref.kagawa.lg.jp/documents/63302/02_shiyousyo_toriatsukai.pdf>) |
+| 高知県 | [(上水第08028号)大谷地区下水道事業に伴う配水管布設替工事【9月2日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_jyousui08028.pdf>) | 高知県香南市 | 2026-09-02 | 2026-09-24 | ト交付番号も記載 荷姿、運搬車のナンバーが写るよう運搬車後面のデジタル写真撮影をする | [金抜き設計書 (PDFファイル: 416.4KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_jyousui08028.pdf>) / [公表単価一覧表 (PDFファイル: 22.4KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/koukoku_jyousui08028.pdf>) / [位置図 (PDFファイル: 3.8MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_jyousui08028.pdf>) / [図面 (PDFファイル: 3.8MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/zumen_jyousui08028.pdf>) |
+| 高知県 | [(上水第08046号)香我美町山南地区配水管更新工事(2−2工区)【9月2日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_jyousi08046.pdf>) | 高知県香南市 | 2026-09-02 | 2026-09-24 | ト交付番号も記載 荷姿、運搬車のナンバーが写るよう運搬車後面のデジタル写真撮影をする | [金抜き設計書 (PDFファイル: 406.1KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_jyousui08046.pdf>) / [公表単価一覧表 (PDFファイル: 31.8KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kouhyoutanka_jyousui08046.pdf>) / [位置図 (PDFファイル: 625.6KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_jyousui08046.pdf>) / [図面 (PDFファイル: 625.6KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/zumen_jyousui08046.pdf>) |
+| 愛媛県 | [東長戸団地土地有効活用に関するサウンディング型市場調査](<https://shisetsu.office.ehime-u.ac.jp/contents/shisetsukikaku/wp-content/uploads/sites/4/2026/09/yoryo.pdf>) | 国立大学法人愛媛大学 | 2026-09-01 | 2027-01-22 | -3-案内図出典:OpenStreetMap建物写真(南東より撮影)対象地-4--5-3.スケジュール実施要領の公表 令和8年9月1日(火)現地見学会の申込期限(※個別日程希望の場合は随時)令和8年9月24日(木)16時まで現地見学会の開催(※その他、個別日程での対応も可)令和8年9月28日(月)から令和8年9月30日… | — |
 | 愛媛県 | [松山市長選挙投票率向上プロジェクト業務委託（公募型プロポーザル方式）（選挙管理委員会事務局）](<https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/senkanpuropotokutei.files/1-bosyuuyouryou.pdf>) | 愛媛県松山市 | 2026-08-28 | 原文を確認 | 2.委託業務概要(1)Youtubeを活用した啓発動画制作および配信・期日前投票および当日投票の2種類の15秒動画とし、選挙とキャンペーン両方を周知するものであること | [仕様書（別紙1）（PDF：277KB）](<https://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/senkanpuropotokutei.files/2-siyousyo.pdf>) |
 | 高知県 | [令和8年度複製基本図修正及び国有林野施業実施計画図製作](<https://www.rinya.maff.go.jp/shikoku/apply/publicsale/keikaku/attach/pdf/260828-1.pdf>) | 林野庁四国森林管理局 | 2026-08-28 | 2026-10-15 | 管理局、森林管理署等及び森林事務所名十二 調製方法及び機関名十三 空中写真撮影年度及び写真番号十四 その他特に必要とする事項(整飾の表示要領)第99条 整飾の表示要領は、注記表(整飾)及び添付図を標準とする | — |
 | 高知県 | [(建第08096号)市道白岩一号線道路改良工事【8月26日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_kendai08096.pdf>) | 高知県香南市 | 2026-08-26 | 2026-09-24 | の処理数量を重さ(「t」)の単位とする場合 等のスケールをあてデジタル写真撮影をする | [金抜き設計書 (PDFファイル: 543.6KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_kendai08096.pdf>) / [公表単価一覧表 (PDFファイル: 37.4KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kouhyoutanka_kendai08096.pdf>) / [位置図 (PDFファイル: 462.1KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_kendai08096.pdf>) / [図面 (PDFファイル: 163.2KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/zumen_kendai08096.pdf>) |

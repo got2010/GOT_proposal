@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-04T19:55+09:00（収集時点）
+最終更新：2026-12-05T12:17+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：鳥取県 島根県 岡山県 広島県 山口県
 
-**269件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**270件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -24,6 +24,7 @@
 | 岡山県 | [岡山県立倉敷天城高等学校 映像音響配信装置一式に係る一般競争入札（条件付）の実施について](<https://www.pref.okayama.jp/uploaded/life/1061805_10291120_misc.pdf>) | 岡山県 | 2026-10-21 | 原文を確認 | 岡山県立倉敷天城高等学校 映像音響配信装置一式に係る一般競争入札(条件付)の実施について | — |
 | 岡山県 | [中国職業能力開発大学校広報用動画の制作業務について（中国能開大） (PDF 191 KB)](<https://www.jeed.go.jp/location/shibu/okayama/q2k4vk000002zr26-att/aj91gk0000005fjm.pdf>) | 独立行政法人高齢・障害・求職者雇用支援機構岡山支部 | 2026-09-11 | 2026-09-18 | 中国職業能力開発大学校広報用動画の制作業務について(中国能開大) (PDF 191 KB) | — |
 | 岡山県 | [令和８年度岡山市固定資産航空写真撮影業務委託](<https://keiyaku.city.okayama.jp/webftp/itaku/2026025875.pdf>) | 岡山県岡山市 | 2026-09-01 | 原文を確認 | 令和8年度岡山市固定資産航空写真撮影業務委託 | [1](<https://keiyaku.city.okayama.jp/webftp/itaku/2026025875_1.zip>) |
+| 広島県 | [汚水管埋設（8−23−1）工事](<https://www.city.fuchu.hiroshima.jp/material/files/group/11/1204_osuikanmaisetu8-23-1_koukoku.pdf>) | 広島県府中市 | 2026-12-04 | 2026-12-21 | 事記録写真1. 請負者は、「広島県土木工事共通仕様書」に従って工事記録写真を撮影すること | [PDF](<https://www.city.fuchu.hiroshima.jp/material/files/group/11/1204_osuimaisetu_siyousho.pdf>) / [PDF](<https://www.city.fuchu.hiroshima.jp/material/files/group/11/1204_osuimaisetu_zumen.pdf>) |
 | 広島県 | [眼底カメラ](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202630106900101.pdf>) | 広島県広島市 | 2026-12-03 | 2026-12-21 | ウ 被検者の位置合わせ及び撮影を円滑に行う機能を有すること | [02 仕様書](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202630106900102.pdf>) |
 | 広島県 | [市営中野住宅南棟解体工事](<https://www.city.mihara.hiroshima.jp/uploaded/attachment/168325.pdf>) | 広島県三原市 | 2026-12-01 | 2026-12-17 | ・完成写真(竣工写真)の撮影を外注する場合は、撮影データを三原市が利用することについての承諾書を提出す ること | [仕様書等](<https://www.city.mihara.hiroshima.jp/uploaded/attachment/168375.pdf>) |
 | 広島県 | [ペアシティ三原西館カーリフト更新工事（建築主体工事）](<https://www.city.mihara.hiroshima.jp/uploaded/attachment/168316.pdf>) | 広島県三原市 | 2026-12-01 | 2026-12-17 | ・完成写真(竣工写真)の撮影を外注する場合は、撮影データを三原市が利用することについての承諾書を提出す ること | [仕様書等](<https://www.city.mihara.hiroshima.jp/uploaded/attachment/168340.pdf>) |
@@ -115,6 +116,5 @@
 | 広島県 | [中区内公園樹健全度調査その他業務（８－１）](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640106100102.pdf>) | 広島県広島市 | 2026-09-18 | 2026-10-06 | 調査により樹木に異常が確認された場合は、全景及び異常部位の写真を撮影すること | [03\_仕様書、設計書等](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640106100104.pdf>) |
 | 広島県 | [中区内公園樹健全度調査その他業務（８－１）](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640106100101.pdf>) | 広島県広島市 | 2026-09-18 | 2026-10-06 | 調査により樹木に異常が確認された場合は、全景及び異常部位の写真を撮影すること | [03\_仕様書、設計書等](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640106100103.pdf>) |
 | 広島県 | [26051柏西市営住宅電気容量](<https://www.city.takehara.lg.jp/material/files/group/4/26051-1koukoku.pdf>) | 広島県竹原市 | 2026-09-18 | 原文を確認 | 隣接した場所に影響する施設がある場合は、その建物管理者立会のうえ、現状写真を撮影し、整理した写真を一部現場事務所に保管すること | [説明書](<https://www.city.takehara.lg.jp/material/files/group/4/26051-2setsumei.pdf>) / [1](<https://www.city.takehara.lg.jp/material/files/group/4/26051-3shiyou1.pdf>) / [2](<https://www.city.takehara.lg.jp/material/files/group/4/26051-3shiyou2.pdf>) / [3](<https://www.city.takehara.lg.jp/material/files/group/4/26051-3shiyou3.pdf>) |
-| 広島県 | [26052竹原市黒滝ホーム給湯設備](<https://www.city.takehara.lg.jp/material/files/group/4/26052-1koukoku.pdf>) | 広島県竹原市 | 2026-09-18 | 原文を確認 | 隣接した場所に影響する施設がある場合は、その建物管理者立会のうえ、現状写真を撮影し、整理した写真を一部現場事務所に保管すること | [説明書](<https://www.city.takehara.lg.jp/material/files/group/4/26052-2setsumei.pdf>) / [1](<https://www.city.takehara.lg.jp/material/files/group/4/26052-3shiyou1.pdf>) / [2](<https://www.city.takehara.lg.jp/material/files/group/4/26052-3shiyou2.pdf>) / [3](<https://www.city.takehara.lg.jp/material/files/group/4/26052-3shiyou3.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

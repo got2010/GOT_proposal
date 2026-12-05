@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-04T19:55+09:00（収集時点）
+最終更新：2026-12-05T12:17+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
 
-**283件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**286件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 3
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 京都府 | [京都府庁西側施設等管理業務に係る一般競争入札について](<https://www.pref.kyoto.jp/sisan/news/2026building-management.html>) | 京都府 | 2026-10-19 | 2026-11-06 | ケ 写真撮影点検等を実施する場合は、業務着手前、業務実施中、業務完了後のそれぞれについて必要な写真撮影を行い、業務の実施状況が確認できるようにするとともに、撮影した写真を甲に提出すること | [1 入札公告文（PDF：199KB）](<https://www.pref.kyoto.jp/sisan/news/documents/01_nyusatu.pdf>) / [2 業務・施設概要（PDF：377KB）](<https://www.pref.kyoto.jp/sisan/news/documents/02_gaiyo.pdf>) / [3 入札説明書（PDF：300KB）](<https://www.pref.kyoto.jp/sisan/news/documents/03_setumeisyo.pdf>) / [6 業務仕様書（PDF：1,662KB）](<https://www.pref.kyoto.jp/sisan/news/documents/06_siyosyo.pdf>) |
+| 京都府 | [マイナンバーカードオンライン申請補助端末（マイナ・アシスト2）賃貸借に係る一般競争入札の実施について](<https://www.city.fukuchiyama.lg.jp/uploaded/life/89764_157836_misc.zip>) | 京都府福知山市 | 2026-10-19 | 2026-11-02 | サ 顔写真撮影後、彩度、明度、傾き補正を任意で修正可能な機能を有すること | — |
+| 奈良県 | [https://www.city.ikoma.lg.jp/0000042715.html](<https://www.city.ikoma.lg.jp/cmsfiles/contents/0000042/42715/koukoku.pdf>) | 奈良県生駒市 | 2026-10-15 | 原文を確認 | 申請書類に必要事項の記入を案内し、申請補助タブレット端末等を用いて顔写真の撮影やマイナンバーカードの申請を行うこと | [契約主要事項説明書 (PDF形式、126.59KB)](<https://www.city.ikoma.lg.jp/cmsfiles/contents/0000042/42715/syuyoujikou.pdf>) / [仕様書 (PDF形式、451.02KB)](<https://www.city.ikoma.lg.jp/cmsfiles/contents/0000042/42715/shiyousyo.pdf>) |
 | 京都府 | [浜田海上保安部女性シャワー室新設工事](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kei24/kei24-koukoku.pdf>) | 海上保安庁第八管区海上保安本部 | 2026-10-15 | 2026-11-06 | 槽配管に接続写真2写真3写真4 写真5凡例 WM既設給水管水道メーター写真矢印は撮影方向を示す給水管給湯管排水管コア削孔(別途写真8参照)写真9写真11写真10写真67写真1L-1配電盤浜田港湾合同庁舎給排水 1階平面図 S=1/1007,100 7,10014,2006,000 6,000 6,000 6,000 6… | [入札説明書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kei24/kei24-nyuusetu.pdf>) / [仕様書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kei24/kei24-siyousyo.pdf>) |
 | 兵庫県 | [【制限付一般競争入札】中崎公会堂屋根雨樋等修繕業務 （10月14日発注）](<https://www.city.akashi.lg.jp/documents/40502/20261013_03_koukokubun.pdf>) | 兵庫県明石市 | 2026-10-14 | 原文を確認 | 繕着手前に敷地内外(敷地内の既存建物、近接建物、道路等の構造物など)の写真撮影を行い、修繕完成時に現状復旧が行われているか確認すること | [共通仕様書（PDF：474KB）](<https://www.city.akashi.lg.jp/documents/40502/20261013_20_kyoutuushiyosyo.pdf>) / [特記仕様書（PDF：188KB）](<https://www.city.akashi.lg.jp/documents/40502/20261013_21_toltukishiyosyo.pdf>) |
 | 大阪府 | [令和8年度近畿環境局管内国立公園タイアップ記事等作成業務](<https://kinki.env.go.jp/content/000434782.pdf>) | 環境省近畿地方環境事務所 | 2026-10-14 | 2026-11-02 | の3国立公園のオンラインプロモーション強化を目的に、タイアップ記事及び動画等を作成し、国立公園ならではの高付加価値な体験や地域の魅力を発信することで、国立公園の誘客を促進するとともに、地域の持続可能な観光の推進及び地域経済の活性化に寄与することを目的するものである | [別紙1\_入札心得\[PDF 172KB\]](<https://kinki.env.go.jp/content/000434783.pdf>) / [別紙2\_業務請負条件\[Word 29KB\]](<https://kinki.env.go.jp/content/000434785.docx>) / [別添1\_契約書（案）\[PDF 195KB\]](<https://kinki.env.go.jp/content/000434786.pdf>) / [別添2\_仕様書\[PDF 217KB\]](<https://kinki.env.go.jp/content/000434787.pdf>) |
@@ -113,8 +116,5 @@
 | 京都府 | [京都市健康管理システム再構築等業務委託](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/436933.htm>) | 京都府京都市 | 2026-09-01 | 2026-10-09 | たり、研修計画の策定、研修実施に用いる操作マニュアル、研修用テキスト、研修動画等の作成及び利用者からの問合せ対応を行うものとする | [入札公告](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./436933_01_08211648.pdf>) / [入札説明書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./436933_02_08211648.pdf>) / [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./436933_03_08211648.pdf>) / [契約書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./436933_08_08211648.pdf>) |
 | 奈良県 | [庁内マニュアル作成・共有ツール利用及び保守契約に係る一般競争入札](<https://www.city.nara.lg.jp/soshiki/6/273532.html>) | 奈良県奈良市 | 2026-08-31 | 2026-09-30 | (6) マニュアルには任意の画像・動画を取り込み及び編集ができ、作成時にツール内でファイルのアップロード機能を有すること | [庁内マニュアル作成・共有ツール利用及び保守契約に係る一般競争入札 公告文および入札説明書 \[PDFファイル／889KB\]](<https://www.city.nara.lg.jp/uploaded/life/273532_612431_misc.pdf>) / [庁内マニュアル作成・共有ツール利用及び保守契約に係る一般競争入札 書類一式 \[PDFファイル／371KB\]](<https://www.city.nara.lg.jp/uploaded/life/273532_612432_misc.pdf>) |
 | 大阪府 | [郵送期限：9月9日 用地補償総合技術支援業務委託(寝屋川大東線2期)](<https://www.city.kadoma.osaka.jp/material/files/group/40/youryou.pdf>) | 大阪府門真市 | 2026-08-28 | 原文を確認 | その他補償額の算定に必要と認められる事項八 当該設備の概要が把握できる写真の撮影(附帯工作物)第14条 附帯工作物の調査は、附帯工作物調査算定要領(平成24 年3月30 日付け国土用第49号土地・建設産業局地価調査課長通知(以下「附帯工作物要領」という | [仕様書 (PDFファイル: 426.3KB)](<https://www.city.kadoma.osaka.jp/material/files/group/40/shiyousyo.pdf>) / [位置図 (PDFファイル: 387.4KB)](<https://www.city.kadoma.osaka.jp/material/files/group/40/ichizu.pdf>) / [設計書 (PDFファイル: 325.4KB)](<https://www.city.kadoma.osaka.jp/material/files/group/40/sekkeisyo.pdf>) / [様式 (圧縮ファイル: 130.0KB)](<https://www.city.kadoma.osaka.jp/material/files/group/40/youshiki.zip>) |
-| 京都府 | [不用物品売却（普通特種自動車（塵芥車）計１台）について](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/437706.htm>) | 京都府京都市 | 2026-08-28 | 原文を確認 | ついて文字等の抹消が完了した車両の車台番号とその車両全体一周を中断なく動画撮影し、1台分を1ファイルとして保存すること | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./437706_12_08200920.pdf>) |
-| 奈良県 | [令和8年 奈良市基盤地図データ更新等業務委託に係る一般競争入札について](<https://www.city.nara.lg.jp/soshiki/6/272768.html>) | 奈良県奈良市 | 2026-08-27 | 2026-09-09 | 公告日を基準に過去2年間に、政令市又は中核市の発注において、撮影業務、地形図更新業務の業務実績を各2件以上有する者であること | [公告文 \[Wordファイル／21KB\]](<https://www.city.nara.lg.jp/uploaded/life/272768_610568_misc.docx>) / [入札説明書 \[Wordファイル／36KB\]](<https://www.city.nara.lg.jp/uploaded/life/272768_610577_misc.docx>) / [仕様書 \[Wordファイル／32KB\]](<https://www.city.nara.lg.jp/uploaded/life/272768_610569_misc.docx>) / [別図\_図郭割図 \[PDFファイル／1.06MB\]](<https://www.city.nara.lg.jp/uploaded/life/272768_610570_misc.pdf>) |
-| 京都府 | [kou14-koukoku.pdf](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kou14/kou14-koukoku.pdf>) | 海上保安庁第八管区海上保安本部 | 2026-08-27 | 2026-09-16 | 建築改修工事標準仕様書(機械設備工事編)・建築工事標準詳細図・営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部監修)・土木工事共通仕様書(国土交通省)・電気通信設備工事共通仕様書(国土交通省大臣官房技術調査課電気通信室編集)・建築工事標準仕様書(JASS)(日本建築学会)・港湾工事共通仕様書(国土交通省港湾局)全ての… | [入札説明書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kou14/kou14-nyuusetu.pdf>) / [仕様書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kou14/kou14-siyousyo.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

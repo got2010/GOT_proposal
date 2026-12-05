@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-04T19:55+09:00（収集時点）
+最終更新：2026-12-05T12:17+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：岐阜県 静岡県 愛知県 三重県
 
-**132件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**133件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 2
 
@@ -26,6 +26,7 @@
 | 三重県 | [志摩市本庁舎出納執務室改修工事(建築工事)](<https://www.city.shima.mie.jp/material/files/group/7/0201koukokuR081125.pdf>) | 三重県志摩市 | 2026-11-11 | 原文を確認 | 17 工事写真 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部 (令和5年版))に従い撮影すること | [入札参考資料 (PDFファイル: 67.6KB)](<https://www.city.shima.mie.jp/material/files/group/7/0206sankoushiryouR081125.pdf>) / [仕様書等 (圧縮ファイル: 4.8MB)](<https://www.city.shima.mie.jp/material/files/group/7/0204shiyoushoR081125.zip>) |
 | 岐阜県 | [建委第57号](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4820/20261111_keni57_05koukoku.pdf>) | 岐阜県海津市 | 2026-11-11 | 2026-11-26 | の提出が妥当でない業務(積算事務、現場技術事務、広報用の映画作成や航空写真撮影等)及び用地調査業務, における、戸籍・住民票等、土地境界確認書、第6章から第12章は対象外とする | [特記仕様書 (PDF形式、528.32KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4820/20261111_keni57_03tokkisiyou.pdf>) / [位置図 (PDF形式、136.83KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4820/20261111_keni57_04itizu.pdf>) / [仕様書 (エクセル形式、32.33KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4820/20261111_keni57_01siyousho.xlsx>) |
 | 三重県 | [令和8年度 木曽岬町文化資料館屋根外壁改修工事](<https://www.town.kisosaki.lg.jp/cmsfiles/contents/0000003/3218/90-koukoku.pdf>) | 三重県木曾岬町 | 2026-11-10 | 原文を確認 | 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部 (令和5年版))に従い撮影すること | [一般競争入札参加説明書 (PDF形式、166.75KB)](<https://www.town.kisosaki.lg.jp/cmsfiles/contents/0000003/3218/90-setumeisho.pdf>) / [特記仕様書 (PDF形式、2.48MB)](<https://www.town.kisosaki.lg.jp/cmsfiles/contents/0000003/3218/90-zumen.tokkisiyousho.pdf>) / [位置図 (PDF形式、815.97KB)](<https://www.town.kisosaki.lg.jp/cmsfiles/contents/0000003/3218/90-ichizu.pdf>) |
+| 三重県 | [入札公告（11月6日 2/3）医療センターナースコール更新工事](<https://www.city.kameyama.mie.jp/shisei/2026101900016/file_contents/file_2026116591643_1.pdf>) | 三重県亀山市 | 2026-11-06 | 2026-11-30 | 付27台浴室用引き輪4台IPカメラ取付パネルセット 13台見守カメラ 動画映像・プレ録画4台マスター作成セットアップ費 2か所ハンディーナース主装置 1台ナースコールイン 2回線ターフェース 2枚基地局用インター 4回線用フェース 2枚管理基地局1台一般基地局5台電気設備工事 細目別内訳 9ナースコール設備 誘導支援設… | [07-1 設計書\[PDF：119KB\]](<https://www.city.kameyama.mie.jp/shisei/2026101900016/file_contents/file_20261143154143_1.pdf>) / [07-2 設計書\[XLSX：44.8KB\]](<https://www.city.kameyama.mie.jp/shisei/2026101900016/file_contents/file_20261143154156_1.xlsx>) / [08 特記仕様書\[PDF：294KB\]](<https://www.city.kameyama.mie.jp/shisei/2026101900016/file_contents/file_20261143154223_1.pdf>) / [10 図面\[PDF：3.28MB\]](<https://www.city.kameyama.mie.jp/shisei/2026101900016/file_contents/file_20261143154239_1.pdf>) |
 | 岐阜県 | [令和８年度 下恵土地内下水道管渠更生（その２）工事](<https://www.city.kani.lg.jp/secure/30554/1-96koukoku.pdf>) | 岐阜県可児市 | 2026-11-04 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 2717KB)](<https://www.city.kani.lg.jp/secure/30554/1-96-1siyousyo.pdf>) |
 | 岐阜県 | [令和８年度 下恵土地内下水道管渠更生（その１）工事](<https://www.city.kani.lg.jp/secure/30553/1-95koukoku.pdf>) | 岐阜県可児市 | 2026-11-04 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 2661KB)](<https://www.city.kani.lg.jp/secure/30553/1-95-1siyousyo.pdf>) |
 | 岐阜県 | [令和8年度 可児市内区画線設置工事](<https://www.city.kani.lg.jp/secure/30552/1-94koukou.pdf>) | 岐阜県可児市 | 2026-11-04 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 8240KB)](<https://www.city.kani.lg.jp/secure/30552/1-94siyousyo.pdf>) |
@@ -115,6 +116,5 @@
 | 静岡県 | [R08-36\_SEKKEIZU 【PDF:36MB】](<https://www.city.gotemba.lg.jp/bid/kanri/assets/uploads/2026/08/R08-36_SEKKEIZU.pdf>) | 静岡県御殿場市 | 2026-08-19 | 原文を確認 | ※ 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部(令和5年版)) レンを発散しない又は発散が極めて少ない材料で、設計図書に規定する「ホルムアルデヒドの放散量」の区分 「県産木材」とは「静岡県産材証明制度要綱」第2条に掲げるものをいう | — |
 | 三重県 | [マイナンバーカード等交付関連業務従事者派遣業務に係る条件付一般競争入札](<https://www.city.kuwana.lg.jp/documents/13369/1.pdf>) | 三重県桑名市 | 2026-08-17 | 2026-08-27 | ド等に関する各種手続きの申請受付4 マイナンバーカード等の申請のための写真撮影および写真印刷5 申請不備があった申請者への電話連絡による確認及び再申請依頼6 マイナンバーカード等の交付7 マイナンバーカード等の電子証明書の発行(更新業務を含む)8 マイナンバーカード等の券面記載事項の変更9 マイナンバーカード等の暗証番… | [仕様書（PDF：337KB）](<https://www.city.kuwana.lg.jp/documents/13369/2.pdf>) / [配属予定人員表（エクセル：13KB）](<https://www.city.kuwana.lg.jp/documents/13369/5.xlsx>) |
 | 岐阜県 | [08都市第55号城山公園（金竜ヶ丘）公衆便所改築工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08tosi55.pdf>) | 岐阜県高山市 | 2026-08-17 | 2026-09-01 | 時及び工事中B,工事完成時工事写真完成時-全景及び屋内外の主要をカラー撮影及びCADデータ実施すること | [08tosi55 （zip 4.0MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08tosi55.zip>) |
-| 岐阜県 | [08こ政第55号久々野保育園遊戯室エアコン設置工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08kosei55.pdf>) | 岐阜県高山市 | 2026-08-17 | 2026-09-01 | 時及び工事中B,工事完成時工事写真完成時-全景及び屋内外の主要をカラー撮影及びCADデータ実施すること | [08kosei55 （zip 1.0MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08kosei55.zip>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)
