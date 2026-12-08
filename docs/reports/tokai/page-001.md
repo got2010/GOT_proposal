@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-07T12:00+09:00（収集時点）
+最終更新：2026-12-08T16:24+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：岐阜県 静岡県 愛知県 三重県
 
-**133件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**134件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 2
 
@@ -19,6 +19,7 @@
 | 岐阜県 | [令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告](<https://www.pref.gifu.lg.jp/uploaded/life/516685_2972474_misc.pdf>) | 岐阜県 | 2026-09-09 | 2026-09-18 | 令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告 | — |
 | 岐阜県 | [令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告](<https://www.pref.gifu.lg.jp/uploaded/life/516416_2970143_misc.pdf>) | 岐阜県 | 2026-09-07 | 2026-09-18 | 令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告 | — |
 | 静岡県 | [R8年度熱海市・三島市・函南町航空写真共同撮影業務委託](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-kokoku.pdf>) | 静岡県熱海市 | 2026-08-13 | 原文を確認 | R8年度熱海市・三島市・函南町航空写真共同撮影業務委託 | [設計書 （PDF 228.3KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-sekkei1.pdf>) / [仕様書 （PDF 319.9KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou1.pdf>) / [仕様書別添1 （PDF 490.6KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou2.pdf>) / [仕様書別添2 （PDF 563.5KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou3.pdf>) / [仕様書別添3 （PDF 5.6MB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou4.pdf>) |
+| 静岡県 | [（PDF：1,935KB）](<https://www.city.hamamatsu.shizuoka.jp/documents/14770/koukoku607.pdf>) | 静岡県浜松市 | 2026-12-07 | 2026-12-18 | ・写真撮影時には、以下の事項を明記した用紙(受注者側で用意)を使用すること | — |
 | 静岡県 | [令和8年度静岡県食肉センター完成式典実施業務の入札公告について](<https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/871/02nyusatusetumei.pdf>) | 静岡県 | 2026-11-24 | 2026-11-26 | エ 記録の作成・提出開式から閉式までの記録を映像や写真等により作成、提出すること | [仕様書 （PDF 103.4KB）](<https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/871/04siyousyo.pdf>) / [仕様書別紙（会場図） （PDF 2.1MB）](<https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/871/04-1bessi_kaijouzu.pdf>) / [設計書（金抜き） （Excel 30.0KB）](<https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/871/06sekkeisyo.xls>) |
 | 岐阜県 | [令和8年度 若葉台地内舗装修繕工事](<https://www.city.kani.lg.jp/secure/30598/1-102koukoku.pdf>) | 岐阜県可児市 | 2026-11-18 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 1637KB)](<https://www.city.kani.lg.jp/secure/30598/1-102siyousyo.pdf>) |
 | 岐阜県 | [1) 契約第491号 （ゼロ債務）（補）青年の家 講堂空調機設置（空調）工事](<https://www.city.ogaki.lg.jp/cmsfiles/contents/0000071/71260/491gou_shiyoushotou.zip>) | 岐阜県大垣市 | 2026-11-16 | 2026-12-15 | ●☆工事写真撮影ガイドブック・機械設備工事編(最新版) 中間階の定義は、地下階、1階を除く各階で上層階に該当しないものとする | [契約第491号 公告文](<https://www.city.ogaki.lg.jp/cmsfiles/contents/0000071/71260/491gou_koukokubun.pdf>) |
@@ -115,6 +116,5 @@
 | 静岡県 | [令和8年度 磐田駅、豊田町駅、御厨駅南北自由通路等特別清掃業務委託 入札](<https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/016/787/01_koukokubun2.pdf>) | 静岡県磐田市 | 2026-08-20 | 2026-08-25 | なお、写真は撮影日がわかるようにすること4. 作業過程において、甲の所有の器物等の損傷又は汚損した場合には、乙の負担において原形復旧すること作 業 日 時ポンプ等機器の操作は市担当が行うデッキブラシ・高圧洗浄機等で藻類を除去摘 要デッキブラシ・高圧洗浄機等で藻類を除去(滞留桝内を全排水した後に、桝内の清掃、完了後機器を… | [仕様書 （PDF 3.9MB）](<https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/016/787/02_shiyousyo.pdf>) |
 | 静岡県 | [R08-36\_SEKKEIZU 【PDF:36MB】](<https://www.city.gotemba.lg.jp/bid/kanri/assets/uploads/2026/08/R08-36_SEKKEIZU.pdf>) | 静岡県御殿場市 | 2026-08-19 | 原文を確認 | ※ 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部(令和5年版)) レンを発散しない又は発散が極めて少ない材料で、設計図書に規定する「ホルムアルデヒドの放散量」の区分 「県産木材」とは「静岡県産材証明制度要綱」第2条に掲げるものをいう | — |
 | 三重県 | [マイナンバーカード等交付関連業務従事者派遣業務に係る条件付一般競争入札](<https://www.city.kuwana.lg.jp/documents/13369/1.pdf>) | 三重県桑名市 | 2026-08-17 | 2026-08-27 | ド等に関する各種手続きの申請受付4 マイナンバーカード等の申請のための写真撮影および写真印刷5 申請不備があった申請者への電話連絡による確認及び再申請依頼6 マイナンバーカード等の交付7 マイナンバーカード等の電子証明書の発行(更新業務を含む)8 マイナンバーカード等の券面記載事項の変更9 マイナンバーカード等の暗証番… | [仕様書（PDF：337KB）](<https://www.city.kuwana.lg.jp/documents/13369/2.pdf>) / [配属予定人員表（エクセル：13KB）](<https://www.city.kuwana.lg.jp/documents/13369/5.xlsx>) |
-| 岐阜県 | [08都市第55号城山公園（金竜ヶ丘）公衆便所改築工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08tosi55.pdf>) | 岐阜県高山市 | 2026-08-17 | 2026-09-01 | 時及び工事中B,工事完成時工事写真完成時-全景及び屋内外の主要をカラー撮影及びCADデータ実施すること | [08tosi55 （zip 4.0MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08tosi55.zip>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

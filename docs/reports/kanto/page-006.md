@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-07T12:00+09:00（収集時点）
+最終更新：2026-12-08T16:24+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**618件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**621件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 6 / 7
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 東京都 | [入札公告「東北サイバーセキュリティシンポジウム2026運営等業務」に係る一般競争入札](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/nyusatsu20260807.html>) | 独立行政法人情報処理推進機構 | 2026-08-07 | 2026-08-25 | 2 会場各所において準備から撤収に至る過程の記録として写真撮影を行うこと | [入札説明書(PDF:957 KB)](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/rcu1hd000001ajgp-att/nyusatsu20260807.pdf>) |
+| 千葉県 | [令和8年度千葉県企業局コンプライアンス特別研修業務委託の企画提案募集について](<https://www.pref.chiba.lg.jp/suidou/souki/nyuu-kei/buppin-itaku/nyuusatsukoukoku/r8kgkonpurakensyu-puropo.html>) | 千葉県 | 2026-08-07 | 2026-09-01 | 実施することとし、集合形式による研修の実施回数やオンデマンド形式による研修動画の配信場所などは、以下のとおりとする | [企画提案仕様書（PDF：185.8KB）](<https://www.pref.chiba.lg.jp/suidou/souki/nyuu-kei/buppin-itaku/nyuusatsukoukoku/documents/5kikakuteiannsiyousyo.pdf>) |
+| 東京都 | [【再公募】江戸川区小岩アーバンプラザ舞台操作業務委託事業者選定プロポーザルの実施](<https://www.city.edogawa.tokyo.jp/documents/73193/koiwaurbanplaza_jisshiyoko.pdf>) | 東京都江戸川区 | 2026-08-06 | 2026-09-02 | 4 写真撮影は機器、配線のみ可とします | [令和8年度江戸川区小岩アーバンプラザ舞台操作業務委託仕様書（案）（PDF：236KB）](<https://www.city.edogawa.tokyo.jp/documents/73193/r8_koiwaurbanplaza_shiyosho.pdf>) |
 | 茨城県 | [(RE-07719)JT-60発電機棟他屋内消火配管補修工事【掲載期間:2026-8-6～2026-8-31】](<https://www.qst.go.jp/uploaded/attachment/52685.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-08-06 | 2026-09-30 | デジタルカメラで撮影する場合は、国土交通省が定めた「営繕工事写真撮影要領」有効画素数100~300万画素数程度の仕様とする | [仕様書 \[PDFファイル／1.21MB\]](<https://www.qst.go.jp/uploaded/attachment/52686.pdf>) |
 | 神奈川県 | [360度フィードバック業務及び管理職向け研修業務](<https://www.nedo.go.jp/content/800059519.pdf>) | 国立研究開発法人新エネルギー・産業技術総合開発機構 | 2026-08-06 | 2026-09-04 | フォロー及び実施までの間の見返しの観点で、受注者は事前説明会の録画及び編集後の事前説明会動画の使用を許諾すること | [仕様書（967KB）](<https://www.nedo.go.jp/content/800059520.pdf>) |
 | 茨城県 | [【電子入札】【電子契約】蒸気ドラム等の解体撤去作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00590.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-08-06 | 2026-10-06 | 4.6 写真等の管理受注者は、作業の必要上写真、ビデオ映像等の撮影を行う場合には、次の事項を厳守すること | — |
@@ -113,8 +116,5 @@
 | 茨城県 | [【電子入札】【電子契約】消防設備定期点検](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00407.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-07-16 | 2026-09-07 | て、部品の取外し及び取付けを伴う作業がある場合には、分解前に当該箇所の写真を撮影し、点検後の部品の取付けの際に当該写真を確認し、取付けることを記載すること | — |
 | 千葉県 | [「令和８年度千葉県在住外国人向け生活ルール等理解促進事業（動画活用）」企画提案の募集について](<https://www.pref.chiba.lg.jp/kokusai/nyuu-kei/buppin-itaku/nyuusatsukoukoku/gaikokujin-douga2026.html>) | 千葉県 | 2026-07-16 | 2026-08-03 | として、日本で生活する上で必要な生活ルールやマナーを分かりやすく伝える動画を制作する | [仕様書（PDF：226.9KB）](<https://www.pref.chiba.lg.jp/kokusai/nyuu-kei/buppin-itaku/nyuusatsukoukoku/documents/siyousyo.pdf>) |
 | 東京都 | [百人町地域交流館・百人町児童館 指定管理者募集](<https://www.city.shinjuku.lg.jp/content/000461292.pdf>) | 東京都新宿区 | 2026-07-15 | 2026-07-27 | 内容&gt;3 廃止 別紙1年 月 日報告事由発生日 年 月 日台数 撮影装置 台、映像装置 台、記録装置 台取扱責任者又は指定取扱責任者氏名緊急時連絡先(電話 - - )取扱者、指定取扱者又は運用事務取扱者氏名緊急時連絡先(電話 - - )氏名緊急時連絡先(電話 - - )氏名緊急時連絡先(電話 - - )備考画像保管延長… | [新宿区障害児等巡回指導実施要領 \[PDF形式：159KB\] （新規ウィンドウ表示）](<https://www.city.shinjuku.lg.jp/content/000458202.pdf>) / [子ども家庭部子ども総合センター防犯カメラの設置及び運用に関する実施要領 \[PDF形式：222KB\] （新規ウィンドウ表示）](<https://www.city.shinjuku.lg.jp/content/000238609.pdf>) |
-| 埼玉県 | [「草加市病児・病後児保育事業業務委託」の公募型プロポーザルに参加する業者を募集します](<https://www.city.soka.saitama.jp/cont/s1307/010/010/020/050/1_koukoku.pdf>) | 埼玉県草加市 | 2026-07-15 | 2026-09-15 | 5 施設の写真及び動画の撮影は原則可能とします | [2\_草加市病児・病後児保育事業業務委託 仕様書.pdf（PDF：287KB）](<https://www.city.soka.saitama.jp/cont/s1307/010/010/020/050/2_shiyousyo.pdf>) / [4\_草加市病児・病後児保育事業業務委託 募集要領.pdf（PDF：317KB）](<https://www.city.soka.saitama.jp/cont/s1307/010/010/020/050/4_bosyuuyouryou.pdf>) |
-| 群馬県 | [水沼地区有害鳥獣（ニホンジカ）の誘引捕獲委託事業（R7当初明許）](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/20260715-0223-02.html>) | 林野庁関東森林管理局群馬森林管理署 | 2026-07-15 | 2026-12-18 | (2) 捕獲個体の記録写真受託者は、以下の項目を踏まえ、記録写真を撮影すること | [入札公告(PDF : 879KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-1.pdf>) / [入札説明書(PDF : 1,290KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-2.pdf>) / [共通仕様書(PDF : 1,005KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-4.pdf>) / [特記仕様書(PDF : 464KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-5.pdf>) / [実施箇所位置図(PDF : 3,627KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-6.pdf>) |
-| 群馬県 | [倉渕・細野地区有害鳥獣（二ホンジカ）の誘引捕獲委託事業（R7当初明許）](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/20260715-0223-01.html>) | 林野庁関東森林管理局群馬森林管理署 | 2026-07-15 | 2026-12-18 | (2) 捕獲個体の記録写真受託者は、以下の項目を踏まえ、記録写真を撮影すること | [入札公告(PDF : 881KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-10.pdf>) / [入札説明書(PDF : 1,294KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-1.pdf>) / [共通仕様書(PDF : 1,005KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-3.pdf>) / [特記仕様書(PDF : 223KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-4.pdf>) / [実施箇所位置図(PDF : 1,139KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-5.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-005.md) ｜ [次の100件](page-007.md)

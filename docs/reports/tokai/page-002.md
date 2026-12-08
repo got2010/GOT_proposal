@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-07T12:00+09:00（収集時点）
+最終更新：2026-12-08T16:24+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：岐阜県 静岡県 愛知県 三重県
 
-**133件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**134件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 2
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 岐阜県 | [08都市第55号城山公園（金竜ヶ丘）公衆便所改築工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08tosi55.pdf>) | 岐阜県高山市 | 2026-08-17 | 2026-09-01 | 時及び工事中B,工事完成時工事写真完成時-全景及び屋内外の主要をカラー撮影及びCADデータ実施すること | [08tosi55 （zip 4.0MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08tosi55.zip>) |
 | 岐阜県 | [08こ政第55号久々野保育園遊戯室エアコン設置工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08kosei55.pdf>) | 岐阜県高山市 | 2026-08-17 | 2026-09-01 | 時及び工事中B,工事完成時工事写真完成時-全景及び屋内外の主要をカラー撮影及びCADデータ実施すること | [08kosei55 （zip 1.0MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08kosei55.zip>) |
 | 岐阜県 | [下水委第16号](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4537/20260812_gesuii16_06koukoku.pdf>) | 岐阜県海津市 | 2026-08-12 | 2026-08-27 | の提出が妥当でない業務(積算事務、現場技術事務、広報用の映画作成や航空写真撮影等)及び用地調査業務, における、戸籍・住民票等、土地境界確認書、第6章から第12章は対象外とする | [特記仕様書 (PDF形式、310.69KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4537/20260812_gesuii16_03tokki.pdf>) / [位置図 (PDF形式、1.23MB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4537/20260812_gesuii16_04itizu01.pdf>) / [耐震補強対策位置図 (PDF形式、5.28MB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4537/20260812_gesuii16_05itizu02.pdf>) / [仕様書 (エクセル形式、86.25KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4537/20260812_gesuii16_01siyousho.xlsx>) |
 | 愛知県 | [2026～2028 年度課題別「上水道無収水量管理対策（漏水防止対策）（A）」に係る研修委託契約（一般競争入札（総合評価落札方式））（113KB）](<https://www.jica.go.jp/about/announce/domestic/02/11/__icsFiles/afieldfile/2026/08/07/attachment.pdf>) | 独立行政法人国際協力機構JICA中部 | 2026-08-07 | 2027-03-05 | 来日前にオンデマンド教材を使用した自己学習を実施するため、30分程度の動画教材を作成する | [1（601KB）](<https://www.jica.go.jp/about/announce/domestic/02/11/__icsFiles/afieldfile/2026/08/07/attachment1_1.pdf>) / [2（142KB）](<https://www.jica.go.jp/about/announce/domestic/02/11/__icsFiles/afieldfile/2026/08/07/attachment2.pdf>) / [3（75KB）](<https://www.jica.go.jp/about/announce/domestic/02/11/__icsFiles/afieldfile/2026/08/07/attachment3.pdf>) |

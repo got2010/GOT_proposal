@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-07T12:00+09:00（収集時点）
+最終更新：2026-12-08T16:24+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：青森県 岩手県 宮城県 秋田県 山形県 福島県
 
-**330件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**333件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 4
 
@@ -23,6 +23,9 @@
 | 秋田県 | [【東北地整 秋田】秋田河川国道事務所管内航空写真撮影業務](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-08-17 | 2026-09-16 | 【東北地整 秋田】秋田河川国道事務所管内航空写真撮影業務 | — |
 | 岩手県 | [【東北地整 北上川ダム統管】北上川ダム統管航空写真撮影業務](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-07-21 | 原文を確認 | 【東北地整 北上川ダム統管】北上川ダム統管航空写真撮影業務 | — |
 | 岩手県 | [龍泉洞洞内解説映像コンテンツ制作業務にかかる公募型プロポーザルの実施について](<https://www.town.iwaizumi.lg.jp/docs/2026071400011/file_contents/00.pdf>) | 岩手県岩泉町 | 2026-07-17 | 2026-09-04 | 龍泉洞洞内解説映像コンテンツ制作業務にかかる公募型プロポーザルの実施について | — |
+| 山形県 | [12月7日公告（土木一式A）格付指定型一般競争入札の公告について 工事名：寿橋線寿橋道路改良工事](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20261207koukoku1.files/20261207koukoku1-1.pdf>) | 山形県鶴岡市 | 2026-12-07 | 原文を確認 | III 緊急巡回にあたっては、写真撮影をし、日時及びその状況を記録しておくものとする | [閲覧図書 （PDF：3,533KB）](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20261207koukoku1.files/20261207koukoku1-2.pdf>) |
+| 宮城県 | [入札公告（令和8年度 水単請−13 寺屋敷前地区老朽管更新工事)](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31761.pdf>) | 宮城県白石市 | 2026-12-07 | 2026-12-21 | (監督員)における「現場臨場の削減による効率的な時間の活用」を目指し、動画撮影用のカメラ(ウェアラブルカメラ等)とWeb 会議システム等を介して「段階確認」、「材料確認」と「立会」の遠隔臨場を実施できるものとする | [【仕様書】令和8年度 水単請−13 寺屋敷前地区老朽管更新工事 \[PDFファイル／2.88MB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31762.pdf>) |
+| 宮城県 | [【入札公告】栗原市役所本庁舎屋根・外壁改修工事調査設計業務（PDF：273KB）](<https://www.kuriharacity.jp/w004/030/010/200/2026koukou/1207ken/1207koukoku3.pdf?1241151>) | 宮城県栗原市 | 2026-12-07 | 原文を確認 | (ウ)赤外線装置法による外壁等の赤外線の画像撮影を行うものは、(一社)日本非破壊調査協会が認定する「TTレベル1技術者」以上の資格又は(一社)日本赤外線劣化診断技術普及協会が認定する「ステップ1」以上の資格を有すること | — |
 | 宮城県 | [令８−依・単 旅客ターミナル施設補修工事](<https://www.city.shiogama.miyagi.jp/uploaded/life/59940_155128_misc.pdf>) | 宮城県塩竃市 | 2026-12-02 | 2026-12-21 | ・フリーアルバム・ 箇所 枚 (台紙寸法323×270程度)・営繕工事写真撮影要領により、完成届に添付する完成写真とは別に次のものを原本(電子媒体)とともに監督職員に提出する | [設計書一式 \[その他のファイル／5.34MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/59940_155137_misc.zip>) |
 | 宮城県 | [令８−依・単 清掃工場改修工事](<https://www.city.shiogama.miyagi.jp/uploaded/life/59941_155184_misc.pdf>) | 宮城県塩竃市 | 2026-12-02 | 2026-12-21 | (5) 工事写真受注者は、工事全般にわたって工事写真を撮影し、工事完了後速やかに、写真帳及びその電子データを発注者に提出すること | [設計書一式 \[その他のファイル／4.88MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/59941_155140_misc.zip>) / [契約書（案） \[Wordファイル／56KB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/59941_155142_misc.docx>) |
 | 秋田県 | [林道等除排雪作業建設機械等チャーター単価契約（盛岡地区外）](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/morioka/attach/attach/261202.html>) | 林野庁東北森林管理局 | 2026-12-02 | 2026-12-16 | 時に表示板等に日時、作業内容等を 記載の上、使用機械と作業場所が入った写真を撮影すること | [入札公告](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/morioka/attach/attach/./attach/pdf/261202-1.pdf>) / [2.入札説明書](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/morioka/attach/attach/./attach/pdf/261202-3.pdf>) / [6-1.除排雪作業仕様書外](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/morioka/attach/attach/./attach/pdf/261202-7.pdf>) / [6-2.様式-1 運転実施計画書、様式-2 運転時間確認書](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/morioka/attach/attach/./attach/xls/261202-1.xlsx>) / [7.位置図](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/morioka/attach/attach/./attach/pdf/261202-8.pdf>) |
@@ -113,8 +116,5 @@
 | 青森県 | [8627.zip](<https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/8627.zip>) | 青森県南部町 | 2026-10-16 | 2026-11-05 | 小黒板情報の電子的記入受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | — |
 | 青森県 | [8626.zip](<https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/8626.zip>) | 青森県南部町 | 2026-10-16 | 2026-11-05 | 小黒板情報の電子的記入受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | — |
 | 宮城県 | [令和９～１１年度 やすらぎパークとみや施設総合管理業務](<https://www.tomiya-city.miyagi.jp/uploads/pdf/4724257cde794f481ca8cd70518b68e8009eb5e9.pdf>) | 宮城県富谷市 | 2026-10-14 | 原文を確認 | 15.完成写真 ・ 作成しない ※ 作成する 宮城県建築工事写真撮影要領により,完成届に添付する完成写真とは※カラー・白黒※Lサイズ・2L・六切り※宮城県写真撮影箇所数撮影要領の完成写真程度・ 箇所 枚 (台紙寸法323×270程度)・フリーアルバムポケット式程度※工事用アルバムA4版提出様式 部 数※1部・ 部 保険… | [仕様書](<https://www.tomiya-city.miyagi.jp/uploads/pdf/7cbefde31b035926048c177d82aeebafecfb7469.pdf>) |
-| 宮城県 | [入札公告（令和8年度 松くい虫被害木伐倒業務（不伐の森））](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31272.pdf>) | 宮城県白石市 | 2026-10-14 | 2026-10-28 | 項(1) 事業地の全景及び部分、その他必要箇所を事業着手前と完了直後に写真撮影し、その写真を明確にするため、次の事項を記入した小黒板を写し込むようにする | [【仕様書】令和8年度 松くい虫被害木伐倒業務（不伐の森） \[PDFファイル／494KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31265.pdf>) / [【入札参加資格承認申請ほか】令和8年度 松くい虫被害木伐倒業務（不伐の森） \[PDFファイル／78KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31266.pdf>) / [【入札参加資格承認申請ほか】令和8年度 松くい虫被害木伐倒業務（不伐の森） \[Wordファイル／16KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31267.docx>) |
-| 宮城県 | [入札公告（令和8年度 松くい虫防除第2号総合補助金樹幹注入事業）](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31256.pdf>) | 宮城県白石市 | 2026-10-14 | 2026-10-28 | 6 施工写真は次のとおり撮影し、アルバム等に整理すること | [【仕様書】令和8年度 松くい虫防除第2号総合補助金樹幹注入事業 \[PDFファイル／522KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31262.pdf>) / [【入札参加資格承認申請ほか】令和8年度 松くい虫防除第2号総合補助金樹幹注入事業 \[PDFファイル／79KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31259.pdf>) / [【入札参加資格承認申請ほか】令和8年度 松くい虫防除第2号総合補助金樹幹注入事業 \[Wordファイル／29KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31260.docx>) |
-| 宮城県 | [入札公告（令和8年度 松くい虫被害木伐倒業務（若林公園））](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31268.pdf>) | 宮城県白石市 | 2026-10-14 | 2026-10-28 | 項(1) 事業地の全景及び部分、その他必要箇所を事業着手前と完了直後に写真撮影し、その写真を明確にするため、次の事項を記入した小黒板を写し込むようにする | [【仕様書】令和8年度 松くい虫被害木伐倒業務（若林公園） \[PDFファイル／789KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31269.pdf>) / [【入札参加資格承認申請ほか】令和8年度 松くい虫被害木伐倒業務（若林公園） \[PDFファイル／79KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31270.pdf>) / [【入札参加資格承認申請ほか】令和8年度 松くい虫被害木伐倒業務（若林公園） \[Wordファイル／16KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31271.docx>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

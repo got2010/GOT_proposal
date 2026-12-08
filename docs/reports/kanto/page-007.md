@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-07T12:00+09:00（収集時点）
+最終更新：2026-12-08T16:24+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**618件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**621件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 7 / 7
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 埼玉県 | [「草加市病児・病後児保育事業業務委託」の公募型プロポーザルに参加する業者を募集します](<https://www.city.soka.saitama.jp/cont/s1307/010/010/020/050/1_koukoku.pdf>) | 埼玉県草加市 | 2026-07-15 | 2026-09-15 | 5 施設の写真及び動画の撮影は原則可能とします | [2\_草加市病児・病後児保育事業業務委託 仕様書.pdf（PDF：287KB）](<https://www.city.soka.saitama.jp/cont/s1307/010/010/020/050/2_shiyousyo.pdf>) / [4\_草加市病児・病後児保育事業業務委託 募集要領.pdf（PDF：317KB）](<https://www.city.soka.saitama.jp/cont/s1307/010/010/020/050/4_bosyuuyouryou.pdf>) |
+| 群馬県 | [水沼地区有害鳥獣（ニホンジカ）の誘引捕獲委託事業（R7当初明許）](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/20260715-0223-02.html>) | 林野庁関東森林管理局群馬森林管理署 | 2026-07-15 | 2026-12-18 | (2) 捕獲個体の記録写真受託者は、以下の項目を踏まえ、記録写真を撮影すること | [入札公告(PDF : 879KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-1.pdf>) / [入札説明書(PDF : 1,290KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-2.pdf>) / [共通仕様書(PDF : 1,005KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-4.pdf>) / [特記仕様書(PDF : 464KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-5.pdf>) / [実施箇所位置図(PDF : 3,627KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-6.pdf>) |
+| 群馬県 | [倉渕・細野地区有害鳥獣（二ホンジカ）の誘引捕獲委託事業（R7当初明許）](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/20260715-0223-01.html>) | 林野庁関東森林管理局群馬森林管理署 | 2026-07-15 | 2026-12-18 | (2) 捕獲個体の記録写真受託者は、以下の項目を踏まえ、記録写真を撮影すること | [入札公告(PDF : 881KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-10.pdf>) / [入札説明書(PDF : 1,294KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-1.pdf>) / [共通仕様書(PDF : 1,005KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-3.pdf>) / [特記仕様書(PDF : 223KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-4.pdf>) / [実施箇所位置図(PDF : 1,139KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-5.pdf>) |
 | 茨城県 | [【電子入札】【電子契約】放射性物質分析・研究施設別棟の内装設備の製作](<https://keiyaku.jaea.go.jp/compe/02/pdf/0812C00332.pdf>) | 国立研究開発法人日本原子力研究開発機構福島 | 2026-07-15 | 原文を確認 | 性物質\](第1種)e.診療放射線技師f.エックス線作業主任者,γ線透過写真撮影作業主任者(2)・大学,専修学校等の原子力専門課程を卒業した者(3)・放射線防護に関する特定の研修を終了した者a.(原子力機構(旧原研))旧:放射線管理コース放射線防護基礎コース(旧:放射線防護基礎課程)b.(放医研)放射線防護課程c.(原電… | — |
 | 茨城県 | [【電子入札】【電子契約】換気設備用計装機器の自主検査](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C00917.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-07-15 | 2026-09-11 | 6 写真を撮影し、作業報告書に添付すること | — |
 | 埼玉県 | [（仮称）汚泥再生処理センター整備事業の総合評価一般競争入札の公告について](<https://www.city.kumagaya.lg.jp/about/soshiki/kankyo/kankyosuishin/kasyouodeisaisei/odeikoukoku.files/nyusatsukokoku.pdf>) | 埼玉県熊谷市 | 2026-07-14 | 2026-10-20 | 第7 工事写真の撮影受注者は、本工事全般にわたって、工事工程に従って段階的に土木建築工事、機械設備工事等についての工事写真を撮影編集し、本市の要求に応じていつでも閲覧できるように整備すること | [入札説明書（PDF：286KB）](<https://www.city.kumagaya.lg.jp/about/soshiki/kankyo/kankyosuishin/kasyouodeisaisei/odeikoukoku.files/nyusatsusetsumeisyo.pdf>) / [要求水準書（PDF：637KB）](<https://www.city.kumagaya.lg.jp/about/soshiki/kankyo/kankyosuishin/kasyouodeisaisei/odeikoukoku.files/yokyusuijunsyo.pdf>) / [落札者決定基準書（PDF：332KB）](<https://www.city.kumagaya.lg.jp/about/soshiki/kankyo/kankyosuishin/kasyouodeisaisei/odeikoukoku.files/rakusatsusyaketteikijunsyo.pdf>) / [様式集1から4（エクセル：146KB）](<https://www.city.kumagaya.lg.jp/about/soshiki/kankyo/kankyosuishin/kasyouodeisaisei/odeikoukoku.files/yoshikisyu1kara4.xlsx>) / [様式集5（ワード：19KB）](<https://www.city.kumagaya.lg.jp/about/soshiki/kankyo/kankyosuishin/kasyouodeisaisei/odeikoukoku.files/yoshikisyu5.docx>) |
