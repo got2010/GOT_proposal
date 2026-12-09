@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-08T16:24+09:00（収集時点）
+最終更新：2026-12-09T15:20+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**621件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**622件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 7 / 7
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 東京都 | [百人町地域交流館・百人町児童館 指定管理者募集](<https://www.city.shinjuku.lg.jp/content/000461292.pdf>) | 東京都新宿区 | 2026-07-15 | 2026-07-27 | 内容&gt;3 廃止 別紙1年 月 日報告事由発生日 年 月 日台数 撮影装置 台、映像装置 台、記録装置 台取扱責任者又は指定取扱責任者氏名緊急時連絡先(電話 - - )取扱者、指定取扱者又は運用事務取扱者氏名緊急時連絡先(電話 - - )氏名緊急時連絡先(電話 - - )氏名緊急時連絡先(電話 - - )備考画像保管延長… | [新宿区障害児等巡回指導実施要領 \[PDF形式：159KB\] （新規ウィンドウ表示）](<https://www.city.shinjuku.lg.jp/content/000458202.pdf>) / [子ども家庭部子ども総合センター防犯カメラの設置及び運用に関する実施要領 \[PDF形式：222KB\] （新規ウィンドウ表示）](<https://www.city.shinjuku.lg.jp/content/000238609.pdf>) |
 | 埼玉県 | [「草加市病児・病後児保育事業業務委託」の公募型プロポーザルに参加する業者を募集します](<https://www.city.soka.saitama.jp/cont/s1307/010/010/020/050/1_koukoku.pdf>) | 埼玉県草加市 | 2026-07-15 | 2026-09-15 | 5 施設の写真及び動画の撮影は原則可能とします | [2\_草加市病児・病後児保育事業業務委託 仕様書.pdf（PDF：287KB）](<https://www.city.soka.saitama.jp/cont/s1307/010/010/020/050/2_shiyousyo.pdf>) / [4\_草加市病児・病後児保育事業業務委託 募集要領.pdf（PDF：317KB）](<https://www.city.soka.saitama.jp/cont/s1307/010/010/020/050/4_bosyuuyouryou.pdf>) |
 | 群馬県 | [水沼地区有害鳥獣（ニホンジカ）の誘引捕獲委託事業（R7当初明許）](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/20260715-0223-02.html>) | 林野庁関東森林管理局群馬森林管理署 | 2026-07-15 | 2026-12-18 | (2) 捕獲個体の記録写真受託者は、以下の項目を踏まえ、記録写真を撮影すること | [入札公告(PDF : 879KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-1.pdf>) / [入札説明書(PDF : 1,290KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-2.pdf>) / [共通仕様書(PDF : 1,005KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-4.pdf>) / [特記仕様書(PDF : 464KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-5.pdf>) / [実施箇所位置図(PDF : 3,627KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-6.pdf>) |
 | 群馬県 | [倉渕・細野地区有害鳥獣（二ホンジカ）の誘引捕獲委託事業（R7当初明許）](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/20260715-0223-01.html>) | 林野庁関東森林管理局群馬森林管理署 | 2026-07-15 | 2026-12-18 | (2) 捕獲個体の記録写真受託者は、以下の項目を踏まえ、記録写真を撮影すること | [入札公告(PDF : 881KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-10.pdf>) / [入札説明書(PDF : 1,294KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-1.pdf>) / [共通仕様書(PDF : 1,005KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-3.pdf>) / [特記仕様書(PDF : 223KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-4.pdf>) / [実施箇所位置図(PDF : 1,139KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-5.pdf>) |

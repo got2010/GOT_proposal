@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-08T16:24+09:00（収集時点）
+最終更新：2026-12-09T15:20+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：徳島県 香川県 愛媛県 高知県
 
-**182件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**183件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 2
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 高知県 | [(農第08036号)松葉谷ため池堤体補強工事【R8.08.19公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/sekisanngigi_noudai08036.pdf>) | 高知県香南市 | 2026-09-08 | 原文を確認 | の処理数量を重さ(「t」)の単位とする場合 等のスケールをあてデジタル写真撮影をする | [入札公告 (PDFファイル: 218.2KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_noudai08036.pdf>) / [金抜き設計書 (PDFファイル: 5.6MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_nou08036.pdf>) / [公表単価一覧表 (PDFファイル: 39.4KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kouhyoutanka_nou08036.pdf>) / [位置図 (PDFファイル: 389.2KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_nou08036.pdf>) / [図面 (PDFファイル: 1.4MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/zumen_nou08036.pdf>) |
 | 香川県 | [香川県立ミュージアム収蔵品のデジタル撮影に係る美術作品取扱作業等業務の公募について](<https://www.pref.kagawa.lg.jp/documents/63302/01_koukoku_toriatsukai.pdf>) | 香川県 | 2026-09-04 | 2026-09-15 | ブサイト等において収蔵品の効果的な情報発信に活用するために行うデジタル撮影業務に際し、大型・重量美術作品の取扱等を行う | [仕様書（PDF：426KB）](<https://www.pref.kagawa.lg.jp/documents/63302/02_shiyousyo_toriatsukai.pdf>) |
 | 高知県 | [(上水第08028号)大谷地区下水道事業に伴う配水管布設替工事【9月2日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_jyousui08028.pdf>) | 高知県香南市 | 2026-09-02 | 2026-09-24 | ト交付番号も記載 荷姿、運搬車のナンバーが写るよう運搬車後面のデジタル写真撮影をする | [金抜き設計書 (PDFファイル: 416.4KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_jyousui08028.pdf>) / [公表単価一覧表 (PDFファイル: 22.4KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/koukoku_jyousui08028.pdf>) / [位置図 (PDFファイル: 3.8MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_jyousui08028.pdf>) / [図面 (PDFファイル: 3.8MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/zumen_jyousui08028.pdf>) |
 | 高知県 | [(上水第08046号)香我美町山南地区配水管更新工事(2−2工区)【9月2日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_jyousi08046.pdf>) | 高知県香南市 | 2026-09-02 | 2026-09-24 | ト交付番号も記載 荷姿、運搬車のナンバーが写るよう運搬車後面のデジタル写真撮影をする | [金抜き設計書 (PDFファイル: 406.1KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_jyousui08046.pdf>) / [公表単価一覧表 (PDFファイル: 31.8KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kouhyoutanka_jyousui08046.pdf>) / [位置図 (PDFファイル: 625.6KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_jyousui08046.pdf>) / [図面 (PDFファイル: 625.6KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/zumen_jyousui08046.pdf>) |

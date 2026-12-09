@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-08T16:24+09:00（収集時点）
+最終更新：2026-12-09T15:20+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
 
-**288件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**291件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -28,6 +28,9 @@
 | 兵庫県 | [宝塚市広報番組制作業務委託に係る公募型プロポーザル](<https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/057/657/boshuyoko.pdf>) | 兵庫県宝塚市 | 2026-08-05 | 原文を確認 | 宝塚市広報番組制作業務委託に係る公募型プロポーザル | [業務仕様書 （PDF 345.9 KB）](<https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/057/657/2_gyomusiyosho.pdf>) / [資料2\_秘密保持等に関する特記仕様書 （PDF 196.0 KB）](<https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/057/657/2_himituhojitounikansurutoltukisiyousho.pdf>) |
 | 京都府 | [令和8年度きょうとプレコン推進事業（幼児期から中学生等を対象とした教育プログラムに係るデザイン・動画作成事業）](<https://www.pref.kyoto.jp/kosodate/news/2026/purecon-sougouhyoka.html>) | 京都府 | 2026-08-03 | 2027-03-31 | 令和8年度きょうとプレコン推進事業(幼児期から中学生等を対象とした教育プログラムに係るデザイン・動画作成事業) | [総合評価競争入札公告（PDF：264KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/01_koukoku.pdf>) / [入札説明書（PDF：228KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/02_nyuusatusetumeisyo_1.pdf>) / [(別紙1)業務委託仕様書（PDF：267KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/03_siyousyo.pdf>) / [(別紙2)企画提案書作成要領（PDF：137KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/03_sakuseiyouryou.pdf>) / [落札者決定基準（PDF：52KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/15_ketteikizyunn.pdf>) |
 | 京都府 | [令和８年度京都市美術館所蔵品撮影業務](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/432372.htm>) | 京都府京都市 | 2026-07-27 | 原文を確認 | 令和8年度京都市美術館所蔵品撮影業務 | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./432372_12_07241115.pdf>) |
+| 大阪府 | [郵送期限：12月21日門真市立上野口小学校土壌汚染状況調査業務委託](<https://www.city.kadoma.osaka.jp/material/files/group/81/kaminogutiyouryou.pdf>) | 大阪府門真市 | 2026-12-08 | 原文を確認 | なお、当該状況を写真撮影等で記録しておくこと | [(イ)仕様書 (PDFファイル: 711.8KB)](<https://www.city.kadoma.osaka.jp/material/files/group/81/kaminogutisiyousyo.pdf>) / [(シ)内封筒貼付書 (PDFファイル: 114.7KB)](<https://www.city.kadoma.osaka.jp/material/files/group/81/kaminogutiutihuutou.pdf>) |
+| 大阪府 | [郵送期限：12月21日門真市立大和田小学校土壌汚染状況調査業務委託](<https://www.city.kadoma.osaka.jp/material/files/group/81/oowadayouryou.pdf>) | 大阪府門真市 | 2026-12-08 | 原文を確認 | なお、当該状況を写真撮影等で記録しておくこと | [(イ)仕様書 (PDFファイル: 623.5KB)](<https://www.city.kadoma.osaka.jp/material/files/group/81/oowadasiyousyo.pdf>) / [(シ)内封筒貼付票 (PDFファイル: 114.4KB)](<https://www.city.kadoma.osaka.jp/material/files/group/81/oowadautihuutou.pdf>) |
+| 大阪府 | [見積提出期限：12月24日 旧門真市立歴史資料館物品移送業務委託](<https://www.city.kadoma.osaka.jp/material/files/group/50/R8_kyusiryokanisou_youryou.pdf>) | 大阪府門真市 | 2026-12-08 | 2026-12-24 | (イ) 現地確認の際の写真撮影、動画撮影は可とします | [仕様書 (PDFファイル: 516.9KB)](<https://www.city.kadoma.osaka.jp/material/files/group/50/R8_kyusiryokanisou_siyousyo.pdf>) / [仕様書 別紙1 移送対象物品リスト (PDFファイル: 92.3KB)](<https://www.city.kadoma.osaka.jp/material/files/group/50/R8_kyusiryokanisou_siyousyo_bessi1.pdf>) / [仕様書 別紙2 搬出元及び搬入先フロア図 (PDFファイル: 416.3KB)](<https://www.city.kadoma.osaka.jp/material/files/group/50/R8_kyusiryokanisou_siyousyo_bessi2.pdf>) / [仕様書 別紙3 搬出元経路及び移送対象物品の写真 (PDFファイル: 1.2MB)](<https://www.city.kadoma.osaka.jp/material/files/group/50/R8_kyusiryokanisou_siyousyo_bessi3.pdf>) |
 | 京都府 | [令和８年度南部クリーンセンター植栽管理委託](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/463853.htm>) | 京都府京都市 | 2026-12-07 | 原文を確認 | (6)各作業の状況については、その作業前後及び作業中の写真撮影をし、完了時に1部提出するものとする | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./463853_12_12011405.pdf>) |
 | 兵庫県 | [標体修繕（第４回）](<https://www.kaiho.mlit.go.jp/05kanku/nyusatsu/nyusatsuitem/08i135_HP.zip>) | 海上保安庁第五管区海上保安本部 | 2026-12-07 | 2027-01-05 | 負者は、上記の他に、製造等前と製造等完成後の写真が比較できるように全景写真を撮影し、監督職員に提出しなければならない | — |
 | 京都府 | [令和8年度由良川流域樋門・樋管設備点検業務にかかる一般競争入札の実施について](<https://www.city.fukuchiyama.lg.jp/uploaded/attachment/57454.pdf>) | 京都府福知山市 | 2026-12-04 | 2026-12-22 | 案)」に基づいて行うものとするが、不具合箇所等については、小黒板抜きの写真も撮影するものとする | [【道河第105号】書類一式 \[その他のファイル／478KB\]](<https://www.city.fukuchiyama.lg.jp/uploaded/attachment/57453.zip>) |
@@ -113,8 +116,5 @@
 | 兵庫県 | [【制限付一般競争入札】明石市立松が丘保育所、松陰保育所防犯設備ほか設置修繕（10月22日発注）](<https://www.city.akashi.lg.jp/documents/40536/20261021095809.pdf>) | 兵庫県明石市 | 2026-10-22 | 原文を確認 | 繕着手前に敷地内外(敷地内の既存建物、近接建物、道路等の構造物など)の写真撮影を行い、修繕完成時に現状復旧が行われているか確認すること | [仕様書（PDF：310KB）](<https://www.city.akashi.lg.jp/documents/40536/20261021100134.pdf>) / [特記仕様書（PDF：177KB）](<https://www.city.akashi.lg.jp/documents/40536/20261021100152.pdf>) |
 | 京都府 | [令和8年度 都市公園等遊具点検・修繕業務委託の入札者公募](<https://www.town.seika.kyoto.jp/material/files/group/17/01koukoku.pdf>) | 京都府精華町 | 2026-10-22 | 原文を確認 | 種 別 工 種写真管理項目撮影項目 撮影頻度着手前 着手前 全景 1枚/公園調査点検 劣化・基準判定 施設前 施設全景及びB、C、D判定箇所安全管理 安全管理 各種保安施設の設置状況1枚/各種類(業務内容)第4条 本業務の主任技術者は(一社)日本公園施設業協会認定の公園施設製品安全管理士の資格を有する者(以下「安全管理… | [3全体位置図 (PDFファイル: 1.1MB)](<https://www.town.seika.kyoto.jp/material/files/group/17/03itizu.pdf>) / [4点検総括表 (PDFファイル: 115.0KB)](<https://www.town.seika.kyoto.jp/material/files/group/17/4soukatu.pdf>) / [5概略図 (PDFファイル: 750.9KB)](<https://www.town.seika.kyoto.jp/material/files/group/17/5gairyakuzu.pdf>) / [6修繕箇所一覧表 (PDFファイル: 43.4KB)](<https://www.town.seika.kyoto.jp/material/files/group/17/6itiran.pdf>) / [7特記仕様書 (PDFファイル: 135.7KB)](<https://www.town.seika.kyoto.jp/material/files/group/17/7tokki.pdf>) |
 | 和歌山県 | [令和８年度 第６１号〜２ 交通流監視用カメラ更新等工事(県単)](<https://www.police.pref.wakayama.lg.jp/nyusatu/si-261021-61-2.pdf>) | 国家公安委員会（警察庁）和歌山県警察 | 2026-10-21 | 原文を確認 | 新設に関しては、撮影された映像をNTT回線を介して交通管制センターに送信できるようにLANケーブルの配線工事、必要機器の取付工事を行う | — |
-| 和歌山県 | [令和８年度 第６１号〜１ 交通流監視用カメラ更新等(機器製作)工事(県単)](<https://www.police.pref.wakayama.lg.jp/nyusatu/si-261021-61-1.pdf>) | 国家公安委員会（警察庁）和歌山県警察 | 2026-10-21 | 2026-10-29 | 新設、更新に係る機器製作を行うとともに、設置されたネットワークカメラで撮影した映像をNTT回線を介し、交通管制センターに送信できるよう必要な改修・設定を行う | — |
-| 兵庫県 | [【制限付一般競争入札】明石市立江井島中学校武道場床改修修繕（10月20日発注）](<https://www.city.akashi.lg.jp/documents/40522/2026-nonoyuka-3-011_koukoku.pdf>) | 兵庫県明石市 | 2026-10-20 | 原文を確認 | 場着手前に敷地内外(敷地内の既存建物、近接建物、道路等の構造物など)の写真撮影を行い、完成時に現状復旧が行われているか確認すること | [仕様書一式（PDF：567KB）](<https://www.city.akashi.lg.jp/documents/40522/2026-nonoyuka-21~22_siyousho.pdf>) |
-| 京都府 | [マイナンバーカードオンライン申請補助端末等機器賃貸借（令和９年１月〜令和１１年１２月）](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/451940.htm>) | 京都府京都市 | 2026-10-20 | 2026-11-02 | ード交付申請書を所持せず申請書IDが判明しない市民に対しても申請用の顔写真撮影ができるように、カメラアプリケーションのインストールを予定しており、後掲イ「マイナ・アシスト2専用アプリケーション」以外のアプリケーションもインストールできること | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./451940_12_10151415.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)
