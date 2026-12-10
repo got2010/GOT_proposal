@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-09T15:20+09:00（収集時点）
+最終更新：2026-12-10T19:08+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：沖縄県
 
-**86件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**87件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 1
 
@@ -17,6 +17,7 @@
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
 | 沖縄県 | [浄水場見学者用動画作成業務委託の一般競争入札](<https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/041/625/r8_18_01.pdf>) | 沖縄県 | 2026-10-09 | 2026-10-21 | 浄水場見学者用動画作成業務委託の一般競争入札 | [入札説明書 （PDF 138.8KB）](<https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/041/625/r8_18_03.pdf>) |
+| 沖縄県 | [充電保管庫電源ステーション交換修繕業務に係る制限付き一般競争入札に関する公告](<https://www.city.urasoe.lg.jp/doc/2026120100039/file_contents/kokou273.pdf>) | 沖縄県浦添市 | 2026-12-09 | 原文を確認 | (3) 写真撮影は必要最小限とし、児童生徒が特定される撮影は避ける(不可避の場合は学校の指示に従う) | [仕様書\[PDF：324KB\]](<https://www.city.urasoe.lg.jp/doc/2026120100039/file_contents/shiyousyo.pdf>) |
 | 沖縄県 | [残波岬灯台機器改良改修工事](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji74/kouji74teisei.pdf>) | 海上保安庁第十一管区海上保安本部 | 2026-12-08 | 2026-12-23 | (b) 工事完成後に視認できない箇所については、工事の進捗につれて写真撮影を行う | [公告及び入札説明書（訂正）](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji74/kouji74koukoku_teisei.pdf>) / [公告及び入札説明書](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji74/kouji74koukoku.pdf>) / [仕様書](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji74/kouji74siyousyo.pdf>) |
 | 沖縄県 | [残波岬灯台機器改良改修工事](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji74/kouji74koukoku.pdf>) | 海上保安庁第十一管区海上保安本部 | 2026-12-03 | 2026-12-23 | (b) 工事完成後に視認できない箇所については、工事の進捗につれて写真撮影を行う | [仕様書](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji74/kouji74siyousyo.pdf>) |
 | 沖縄県 | [自動設計製図装置購入契約](<https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/042/263/koukoku121.zip>) | 沖縄県 | 2026-12-01 | 2026-12-16 | ルチ表示・リモート発表・マーキング・キーボードロック/ブラックアウト・動画配信・マイク音声配信 スキャナー/デジカメ共有インターネット禁止機能/URL配信機能アクティブディレクトリ対応 生徒名表示・マイフォルダ・アカウントメーカー・生徒フォルダ自動作成・ファルダ管理簡単操作メニュー環境復元機能付き,(学習用ソフトウェア… | — |

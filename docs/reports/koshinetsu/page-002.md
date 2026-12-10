@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-09T15:20+09:00（収集時点）
+最終更新：2026-12-10T19:08+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**225件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**228件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 3
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 長野県 | [（8.9.29公告）令和8年度 千曲市立戸倉保育園改築事業 機械設備工事(PDFファイル:331.4KB)](<https://www.city.chikuma.lg.jp/material/files/group/11/081027-01.pdf>) | 長野県千曲市 | 2026-09-29 | 原文を確認 | 、処分状況の写真(中間処理にあっては、中間処理状況の写真)及び日報工事写真撮影要領 ・着手前及び完成後の撮影部位は、同方向同位置とする | [図面等(PDFファイル:16MB)](<https://www.city.chikuma.lg.jp/material/files/group/11/081027-03.pdf>) |
+| 山梨県 | [令和8年10月9日一般競争入札予定（韮崎大村美術館既存空調設備更新工事）](<https://www.city.nirasaki.lg.jp/material/files/group/1/koukoku914.docx>) | 山梨県韮崎市 | 2026-09-28 | 2026-10-09 | また、処分施設への搬入時、運搬車両(ステッカー等)を写真撮影し、運搬経路図と共に監督員に提出すること | [現場説明書(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/gennbasetumisyo914.pdf>) / [設計書(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/sekkyosyo914.pdf>) / [設計書(Excel)](<https://www.city.nirasaki.lg.jp/material/files/group/1/sekkeisyo914.xlsx>) / [特記仕様書(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/tokkisiyousho914.pdf>) / [図面(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/zummen914.pdf>) |
+| 新潟県 | [4(556)室谷水道施設 浄水場電気設備等更新工事](<https://www.town.aga.niigata.jp/material/files/group/3/08-556.xls>) | 新潟県阿賀町 | 2026-09-28 | 2026-10-05 | 設機械を使用する場 合、現場代理人は施工現場において使用する建設機械の写真撮影を行い、監督職員に 提出するものとする | [4(556)設計図書 (PDFファイル: 3.9MB)](<https://www.town.aga.niigata.jp/material/files/group/3/0801008-556.pdf>) |
 | 新潟県 | [3(561)綱木水道施設配水管布設第19次工事](<https://www.town.aga.niigata.jp/material/files/group/3/08-561.xls>) | 新潟県阿賀町 | 2026-09-28 | 2026-10-05 | 設機械を使用する場 合、現場代理人は施工現場において使用する建設機械の写真撮影を行い、監督職員に 提出するものとする | [3(561)設計図書 (PDFファイル: 10.6MB)](<https://www.town.aga.niigata.jp/material/files/group/3/0801008-561.pdf>) |
 | 新潟県 | [2(545)津川水道施設 伊勢宮橋橋梁添架配水管撤去工事](<https://www.town.aga.niigata.jp/material/files/group/3/08-545.xls>) | 新潟県阿賀町 | 2026-09-28 | 2026-10-05 | 設機械を使用する場 合、現場代理人は施工現場において使用する建設機械の写真撮影を行い、監督職員に 提出するものとする | [2(545)設計図書 (PDFファイル: 5.3MB)](<https://www.town.aga.niigata.jp/material/files/group/3/0801008-545.pdf>) |
 | 長野県 | [10月15日開札（一般競争）（公共）第4処理区（太子町）その2工事](<https://www.city.suzaka.nagano.jp/material/files/group/4/260928koukoku123.zip>) | 長野県須坂市 | 2026-09-28 | 2026-10-15 | また、工事着手前に破損している構造物に関しては状況写真を撮影すること | — |
@@ -113,8 +116,5 @@
 | 長野県 | [01\_20260731\_354\_koukoku.pdf](<https://www.city.nagano.nagano.jp/documents/24849/01_20260731_354_koukoku.pdf>) | 長野県長野市 | 2026-07-31 | 2026-08-28 | 注者は、C工程・RD工程の外業作業時において、作業状況が確認できる状況写真を撮影し、提出するものとする | [仕様書（PDF：340KB）](<https://www.city.nagano.nagano.jp/documents/24849/03_20260731_354_siyousyo.pdf>) / [位置図（PDF：1,692KB）](<https://www.city.nagano.nagano.jp/documents/24849/04_20260731_354_ichizu.pdf>) |
 | 長野県 | [（8.7.30公告）令和8年度 勤労者体育センター内壁等改修工事(PDFファイル:292.6KB)](<https://www.city.chikuma.lg.jp/material/files/group/11/080818-17.pdf>) | 長野県千曲市 | 2026-07-30 | 原文を確認 | 分状況の写真(中間処理にあっては、中間処理状況の写真)及び日報28工事写真撮影要領 ・着手前及び完成後の撮影部位は、同方向同位置とする | [図面等(PDFファイル:2.9MB)](<https://www.city.chikuma.lg.jp/material/files/group/11/080818-19.pdf>) |
 | 新潟県 | [1(431)町道新谷古岐線消雪パイプ更新工事](<https://www.town.aga.niigata.jp/material/files/group/3/08-431.xls>) | 新潟県阿賀町 | 2026-07-28 | 2026-08-03 | 設機械を使用する場合、現場代理人は施工現場において使用 する建設機械の写真撮影を行い、監督職員に提出するものとする | [1(431)設計図書 (PDFファイル: 6.0MB)](<https://www.town.aga.niigata.jp/material/files/group/3/0800806-431.pdf>) |
-| 長野県 | [1 上田古戦場公園多目的グラウンド クラブハウス建設工事](<https://www.city.ueda.nagano.jp/uploaded/attachment/84138.pdf>) | 長野県上田市 | 2026-07-28 | 2026-09-03 | 日誌へ記載するほか、点検内容等を別書面に記録し、実施状況の写真を撮影すること | [設計書 \[PDFファイル／791KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/84141.pdf>) / [設計図 \[PDFファイル／12.82MB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/84143.pdf>) |
-| 長野県 | [令和8年度 西春近南保育園屋根改修工事 実施設計業務委託【建築コンサルタント（一級・二級建築士2名以下）（市内本店）（一抜け方式2番）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_11_koukoku.files/11_1_koukoku_nisiharuminami_yane.pdf>) | 長野県伊那市 | 2026-07-28 | 2026-08-18 | (エ) 透視図作成(CG 着色パース、A3 判、外観〇面、内観〇面) (オ) 簡易な透視図作成(計画段階の確認用及び色決め用程度) (カ) 石綿含有調査 2箇所(分析:試料採取及び定性分析 6 物質) (キ) 窓枠シーリング材 PCB 含有検査(試料採取及び分析)〇箇所 (ク) 照明器具安定器、変圧器・コンデンサー P… | [特記仕様書（PDF：197KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_11_koukoku.files/11_3_siyou_nisiharuminami_yane.pdf>) / [業務委託に関する参考資料（PDF：70KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_11_koukoku.files/11_4_siryou_nisiharuminami_yane.pdf>) / [位置図（PDF：695KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_11_koukoku.files/11_5_itizu_nisiharuminami_yane.pdf>) / [図面（PDF：23,067KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_11_koukoku.files/11_6_zumen_nisiharuminami_yane.pdf>) |
-| 長野県 | [令和8年度 伊那東小学校ほか 空調設備設置工事 実施設計業務委託【建築コンサルタント（一級・二級建築士2名以上）（市内本店）（一抜け方式1番）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_10_koukoku.files/10_1_koukoku_inahigasi_kuutyou.pdf>) | 長野県伊那市 | 2026-07-28 | 2026-08-18 | (エ) 透視図作成(CG 着色パース、A3 判、外観〇面、内観〇面) (オ) 簡易な透視図作成(計画段階の確認用及び色決め用程度) (カ) 石綿分析(試料採取及び定性分析 6 物質)調査・報告書作成(外壁・天井) 8箇所程度 (キ) 窓枠シーリング PCB 含有検査(試料採取及び分析)〇箇所 (3) 業務の実施 ア 一… | [特記仕様書（PDF：266KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_10_koukoku.files/10_3_tokki_inahigasi_kuutyou.pdf>) / [業務委託に関する参考資料（PDF：85KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_10_koukoku.files/10_4_siryou_inahigasi_kuutyou.pdf>) / [位置図（PDF：1,544KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_10_koukoku.files/10_5_itizu_inahigasi_kuutyou.pdf>) / [図面（PDF：321KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_10_koukoku.files/10_6_zumen_inahigasi_kuutyou.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

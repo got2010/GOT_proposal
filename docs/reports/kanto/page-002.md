@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-09T15:20+09:00（収集時点）
+最終更新：2026-12-10T19:08+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**622件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**623件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 7
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 千葉県 | [佐原児童クラブ整備事業基本設計業務委託に係る公募型プロポーザルの実施について](<https://www.city.katori.lg.jp/government/keiyaku/proposal/#cms6BD47>) | 千葉県香取市 | 2026-11-18 | 2027-03-19 | 機械設備積算□透視図作成〔種類( )〕□模型製作〔縮尺( )〕□模型の写真撮影〔カットの枚数( )〕□計画通知、確認申請手続き業務(手数料の納付は含まない)□関係法令等に基づく各種申請手続き業務(標識看板の作成、設置報告書等の届出)□防災計画評定又は防災性能評定に関する申請手続き業務□建築物省エネルギー関係計算書の作成… | [公告文（PDF：102KB）](<https://www.city.katori.lg.jp/government/keiyaku/proposal/sawarajidoclub.files/00koukoku.pdf>) / [実施要領（PDF：265KB）](<https://www.city.katori.lg.jp/government/keiyaku/proposal/sawarajidoclub.files/02jissiyouryou.pdf>) / [建築設計業務委託特記仕様書（PDF：405KB）](<https://www.city.katori.lg.jp/government/keiyaku/proposal/sawarajidoclub.files/03tokkishiyousho.pdf>) |
 | 東京都 | [杉並区文化芸術・交流自治体情報紙デザイン制作・編集業務公募型プロポーザル](<https://www.city.suginami.tokyo.jp/documents/30159/zisshiyouryoupdf.pdf>) | 東京都杉並区 | 2026-11-17 | 2026-12-11 | (2) 取材・撮影及び原稿作成1 編集会議で決定した特集記事(1面インタビュー)について、取材内容を検討し、プロのカメラマン、インタビュアー、ライターを手配し、取材、撮影、原稿作成を行うこと | — |
 | 茨城県 | [【電子入札】【電子契約】金属燃料試験用グローブボックス及び試験装置の改造](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01247.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-11-17 | 2026-11-17 | ただし、コピーや写真撮影等の行為は禁止する | — |
 | 千葉県 | [08.11.17\_%E5%85%A5%E6%9C%AD%E5%85%AC%E5%91%8A%2B%E4%BB%95%E6%A7%98%E6%9B%B8%EF%BC%88R8%E5%AD%A6%E4%BD%8D%E8%A8%98%E6%8E%88%E4%B8%8E%E5%BC%8F%E9%81%8B%E5%96%B6%E6%A5%AD%E5%8B%99%EF%BC%89.pdf](<https://www.ouj.ac.jp/about/procurement/general/assets/pdf/nyusatu_r8/08.11.17_%E5%85%A5%E6%9C%AD%E5%85%AC%E5%91%8A%2B%E4%BB%95%E6%A7%98%E6%9B%B8%EF%BC%88R8%E5%AD%A6%E4%BD%8D%E8%A8%98%E6%8E%88%E4%B8%8E%E5%BC%8F%E9%81%8B%E5%96%B6%E6%A5%AD%E5%8B%99%EF%BC%89.pdf>) | 放送大学学園 | 2026-11-17 | 原文を確認 | 放送番組制作も踏まえ、番組制作スタッフ等関係者も交えたリハーサル進行を行うこと | — |
@@ -115,6 +116,5 @@
 | 千葉県 | [松契一般第257号 幸谷排水区雨水枝線工事(R7-1工区)に伴う家屋事後調査業務委託（PDF：353KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016itaku.files/257.pdf>) | 千葉県松戸市 | 2026-10-16 | 2026-10-16 | 家屋等の亀裂の状態、及び傾斜の程度等を工事着手前に測定器具等で調査し、写真撮影、スケッチ等をする | [松契一般第257号 設計図書（PDF：2,113KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016itaku.files/257s.pdf>) |
 | 千葉県 | [松契一般第256号 松戸第8処理分区汚水枝線工事(R7-1工区)他2件に伴う家屋事後調査業務委託（PDF：352KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016itaku.files/256.pdf>) | 千葉県松戸市 | 2026-10-16 | 2026-10-16 | 家屋等の亀裂の状態、及び傾斜の程度等を工事着手前に測定器具等で調査し、写真撮影、スケッチ等をする | [松契一般第256号 設計図書（PDF：1,502KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016itaku.files/256s.pdf>) |
 | 千葉県 | [船橋ふるさと応援寄附金管理等業務委託に関するプロポーザルの実施について](<https://www.city.funabashi.lg.jp/jigyou/nyusatsu/001/p150593_d/fil/zissiyoryo.pdf>) | 千葉県船橋市 | 2026-10-16 | 2026-12-22 | 必要に応じて受託者が返礼品提供事業者への取材や返礼品等の撮影、画像加工を行うこと | [仕様書（ＰＤＦ形式406キロバイト）](<https://www.city.funabashi.lg.jp/jigyou/nyusatsu/001/p150593_d/fil/shiyosyo.pdf>) |
-| 東京都 | [令和８年度龍ヶ岡地区城ノ内四丁目宅地整備工事に伴う建物等事前調査業務 （令和8年10月15日）](<https://www.ur-net.go.jp/orders/toshin/pdf/order_44279_2.pdf>) | 独立行政法人都市再生機構東日本都市再生本部 | 2026-10-15 | 2026-11-20 | に記録したもの ) ・・・一式なお、1)で定める成果物(写真集)に係る写真の撮影については、地盤変動影響調査算定要領(平成 26 年3月 12 日中央用地対策連絡協議会理事会申し合わせ)第10 条に基づき行うものとする | — |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

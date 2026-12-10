@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-09T15:20+09:00（収集時点）
+最終更新：2026-12-10T19:08+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：岐阜県 静岡県 愛知県 三重県
 
-**134件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**139件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 2
 
@@ -16,6 +16,11 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 岐阜県 | [08市建第25号市営久々野火葬場照明LED化改修工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/900/08siken25.pdf>) | 岐阜県高山市 | 2026-08-24 | 2026-09-08 | 本工事においては、「営繕工事写真撮影要領(令和5年改訂)」及び「デジタル工事写真の小黒板情報電子化について」による他、 本工事においては、「営繕工事写真撮影要領(令和5年改訂)」及び「デジタル工事写真の小黒板情報電子化について」による他、 本工事においては、「営繕工事写真撮影要領(令和5年改訂)」及び「デジタル工事写真… | [08siken25 （zip 3.3MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/900/08siken25.zip>) |
+| 岐阜県 | [08市ス第85号国府B＆G・清見B＆Gプール照明LED改修工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/900/08sisu85.pdf>) | 岐阜県高山市 | 2026-08-24 | 2026-09-08 | る場合、現場代理人は、施工現場において使用する建設機械の写真撮影を行い、 る場合、現場代理人は、施工現場において使用する建設機械の写真撮影を行い、 る場合、現場代理人は、施工現場において使用する建設機械の写真撮影を行い、 る場合、現場代理人は、施工現場において使用する建設機械の写真撮影を行い、 る場合、現場代理人は、施… | [08sisu85 （zip 2.7MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/900/08sisu85.zip>) |
+| 静岡県 | [令和8年度 磐田駅、豊田町駅、御厨駅南北自由通路等特別清掃業務委託 入札](<https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/016/787/01_koukokubun2.pdf>) | 静岡県磐田市 | 2026-08-20 | 2026-08-25 | なお、写真は撮影日がわかるようにすること4. 作業過程において、甲の所有の器物等の損傷又は汚損した場合には、乙の負担において原形復旧すること作 業 日 時ポンプ等機器の操作は市担当が行うデッキブラシ・高圧洗浄機等で藻類を除去摘 要デッキブラシ・高圧洗浄機等で藻類を除去(滞留桝内を全排水した後に、桝内の清掃、完了後機器を… | [仕様書 （PDF 3.9MB）](<https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/016/787/02_shiyousyo.pdf>) |
+| 静岡県 | [R08-36\_SEKKEIZU 【PDF:36MB】](<https://www.city.gotemba.lg.jp/bid/kanri/assets/uploads/2026/08/R08-36_SEKKEIZU.pdf>) | 静岡県御殿場市 | 2026-08-19 | 原文を確認 | ※ 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部(令和5年版)) レンを発散しない又は発散が極めて少ない材料で、設計図書に規定する「ホルムアルデヒドの放散量」の区分 「県産木材」とは「静岡県産材証明制度要綱」第2条に掲げるものをいう | — |
+| 三重県 | [マイナンバーカード等交付関連業務従事者派遣業務に係る条件付一般競争入札](<https://www.city.kuwana.lg.jp/documents/13369/1.pdf>) | 三重県桑名市 | 2026-08-17 | 2026-08-27 | ド等に関する各種手続きの申請受付4 マイナンバーカード等の申請のための写真撮影および写真印刷5 申請不備があった申請者への電話連絡による確認及び再申請依頼6 マイナンバーカード等の交付7 マイナンバーカード等の電子証明書の発行(更新業務を含む)8 マイナンバーカード等の券面記載事項の変更9 マイナンバーカード等の暗証番… | [仕様書（PDF：337KB）](<https://www.city.kuwana.lg.jp/documents/13369/2.pdf>) / [配属予定人員表（エクセル：13KB）](<https://www.city.kuwana.lg.jp/documents/13369/5.xlsx>) |
 | 岐阜県 | [08都市第55号城山公園（金竜ヶ丘）公衆便所改築工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08tosi55.pdf>) | 岐阜県高山市 | 2026-08-17 | 2026-09-01 | 時及び工事中B,工事完成時工事写真完成時-全景及び屋内外の主要をカラー撮影及びCADデータ実施すること | [08tosi55 （zip 4.0MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08tosi55.zip>) |
 | 岐阜県 | [08こ政第55号久々野保育園遊戯室エアコン設置工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08kosei55.pdf>) | 岐阜県高山市 | 2026-08-17 | 2026-09-01 | 時及び工事中B,工事完成時工事写真完成時-全景及び屋内外の主要をカラー撮影及びCADデータ実施すること | [08kosei55 （zip 1.0MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/882/08kosei55.zip>) |
 | 岐阜県 | [下水委第16号](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4537/20260812_gesuii16_06koukoku.pdf>) | 岐阜県海津市 | 2026-08-12 | 2026-08-27 | の提出が妥当でない業務(積算事務、現場技術事務、広報用の映画作成や航空写真撮影等)及び用地調査業務, における、戸籍・住民票等、土地境界確認書、第6章から第12章は対象外とする | [特記仕様書 (PDF形式、310.69KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4537/20260812_gesuii16_03tokki.pdf>) / [位置図 (PDF形式、1.23MB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4537/20260812_gesuii16_04itizu01.pdf>) / [耐震補強対策位置図 (PDF形式、5.28MB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4537/20260812_gesuii16_05itizu02.pdf>) / [仕様書 (エクセル形式、86.25KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4537/20260812_gesuii16_01siyousho.xlsx>) |

@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-09T15:20+09:00（収集時点）
+最終更新：2026-12-10T19:08+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**622件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**623件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 6 / 7
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 茨城県 | [【電子入札】【電子契約】GA-8Bグローブボックス負圧調整バルブの整備作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C03145.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-08-07 | 2026-10-08 | 、(16)を除く項目について、作業記録の観点から原子力機構と適宜協議し写真撮影を行い、作業報告書に添付するものとする | — |
 | 茨城県 | [【電子入札】【電子契約】新型キャスク運搬等作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00619.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-08-07 | 2026-09-18 | て、部品の取外し及び取付けを伴う作業がある場合には、分解前に当該箇所の写真を撮影し、点検後の部品の取付けの際に当該写真を確認し、取付けることを記載すること | — |
 | 東京都 | [入札公告「東北サイバーセキュリティシンポジウム2026運営等業務」に係る一般競争入札](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/nyusatsu20260807.html>) | 独立行政法人情報処理推進機構 | 2026-08-07 | 2026-08-25 | 2 会場各所において準備から撤収に至る過程の記録として写真撮影を行うこと | [入札説明書(PDF:957 KB)](<https://www.ipa.go.jp/choutatsu/nyusatsu/2026/rcu1hd000001ajgp-att/nyusatsu20260807.pdf>) |
 | 千葉県 | [令和8年度千葉県企業局コンプライアンス特別研修業務委託の企画提案募集について](<https://www.pref.chiba.lg.jp/suidou/souki/nyuu-kei/buppin-itaku/nyuusatsukoukoku/r8kgkonpurakensyu-puropo.html>) | 千葉県 | 2026-08-07 | 2026-09-01 | 実施することとし、集合形式による研修の実施回数やオンデマンド形式による研修動画の配信場所などは、以下のとおりとする | [企画提案仕様書（PDF：185.8KB）](<https://www.pref.chiba.lg.jp/suidou/souki/nyuu-kei/buppin-itaku/nyuusatsukoukoku/documents/5kikakuteiannsiyousyo.pdf>) |
@@ -115,6 +116,5 @@
 | 埼玉県 | [【7月16日公告】狭山市立中央中学校外2校体育館空調設備等整備工事](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607163.files/8-17_18_koukoku.pdf>) | 埼玉県狭山市 | 2026-07-16 | 原文を確認 | 質等の測定(6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を とし、露出部分に使用する場合は耐紫外線性能を有するものとする | [入札説明書（PDF・81KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607163.files/8-18-1_nyuusatusetumeisyo.pdf>) / [図面（PDF・8,201KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607163.files/8-18-2_zumen.pdf>) / [協定書（ワード・18KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607163.files/JV_kyoteisyo.docx>) / [委任状（ワード・18KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607163.files/JV_ininjou.docx>) / [参考様式：内訳書（建設工事）（ワード・19KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607163.files/uchiwakekouji_202512.docx>) |
 | 茨城県 | [（RE-07252）ITERブランケット第一壁冷却配管蓋の予備溶接試験【掲載期間：2026-07-16～2026-08-05】](<https://www.qst.go.jp/uploaded/attachment/52378.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-07-16 | 2027-02-26 | (f) 溶接したサンプルの外観観察を実施し、写真撮影を行う | [仕様書 \[PDFファイル／4.4MB\]](<https://www.qst.go.jp/uploaded/attachment/52390.pdf>) |
 | 茨城県 | [【電子入札】【電子契約】消防設備定期点検](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00407.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-07-16 | 2026-09-07 | て、部品の取外し及び取付けを伴う作業がある場合には、分解前に当該箇所の写真を撮影し、点検後の部品の取付けの際に当該写真を確認し、取付けることを記載すること | — |
-| 千葉県 | [「令和８年度千葉県在住外国人向け生活ルール等理解促進事業（動画活用）」企画提案の募集について](<https://www.pref.chiba.lg.jp/kokusai/nyuu-kei/buppin-itaku/nyuusatsukoukoku/gaikokujin-douga2026.html>) | 千葉県 | 2026-07-16 | 2026-08-03 | として、日本で生活する上で必要な生活ルールやマナーを分かりやすく伝える動画を制作する | [仕様書（PDF：226.9KB）](<https://www.pref.chiba.lg.jp/kokusai/nyuu-kei/buppin-itaku/nyuusatsukoukoku/documents/siyousyo.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-005.md) ｜ [次の100件](page-007.md)

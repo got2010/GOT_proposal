@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-09T15:20+09:00（収集時点）
+最終更新：2026-12-10T19:08+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：岐阜県 静岡県 愛知県 三重県
 
-**134件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**139件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 2
 
@@ -19,6 +19,11 @@
 | 岐阜県 | [令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告](<https://www.pref.gifu.lg.jp/uploaded/life/516685_2972474_misc.pdf>) | 岐阜県 | 2026-09-09 | 2026-09-18 | 令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告 | — |
 | 岐阜県 | [令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告](<https://www.pref.gifu.lg.jp/uploaded/life/516416_2970143_misc.pdf>) | 岐阜県 | 2026-09-07 | 2026-09-18 | 令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告 | — |
 | 静岡県 | [R8年度熱海市・三島市・函南町航空写真共同撮影業務委託](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-kokoku.pdf>) | 静岡県熱海市 | 2026-08-13 | 原文を確認 | R8年度熱海市・三島市・函南町航空写真共同撮影業務委託 | [設計書 （PDF 228.3KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-sekkei1.pdf>) / [仕様書 （PDF 319.9KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou1.pdf>) / [仕様書別添1 （PDF 490.6KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou2.pdf>) / [仕様書別添2 （PDF 563.5KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou3.pdf>) / [仕様書別添3 （PDF 5.6MB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou4.pdf>) |
+| 岐阜県 | [令和８年度 市道108号線他2路線舗装修繕工事](<https://www.city.kani.lg.jp/secure/30649/1-115koukoku.pdf>) | 岐阜県可児市 | 2026-12-09 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 1705KB)](<https://www.city.kani.lg.jp/secure/30649/1-115siyousyo.pdf>) |
+| 岐阜県 | [令和8年度 市道3107号線舗装修繕工事](<https://www.city.kani.lg.jp/secure/30648/1-114koukoku.pdf>) | 岐阜県可児市 | 2026-12-09 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 1165KB)](<https://www.city.kani.lg.jp/secure/30648/1-114siyousyo.pdf>) |
+| 岐阜県 | [中区配水場送水ポンプ吸込側仕切弁更新工事](<https://www.city.kani.lg.jp/secure/30647/1-113suidoukoukoku.pdf>) | 岐阜県可児市 | 2026-12-09 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 2185KB)](<https://www.city.kani.lg.jp/secure/30647/1-113siyousyo.pdf>) |
+| 岐阜県 | [令和８年度 市道3129号線舗装修繕工事](<https://www.city.kani.lg.jp/secure/30646/1-110koukoku.pdf>) | 岐阜県可児市 | 2026-12-09 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 1642KB)](<https://www.city.kani.lg.jp/secure/30646/1-110siyousyo.pdf>) |
+| 岐阜県 | [令和８年度 久々利川落差工補修工事](<https://www.city.kani.lg.jp/secure/30645/1-109koukoku.pdf>) | 岐阜県可児市 | 2026-12-09 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 1233KB)](<https://www.city.kani.lg.jp/secure/30645/1-109siyousyo.pdf>) |
 | 静岡県 | [（PDF：1,935KB）](<https://www.city.hamamatsu.shizuoka.jp/documents/14770/koukoku607.pdf>) | 静岡県浜松市 | 2026-12-07 | 2026-12-18 | ・写真撮影時には、以下の事項を明記した用紙(受注者側で用意)を使用すること | — |
 | 静岡県 | [令和8年度静岡県食肉センター完成式典実施業務の入札公告について](<https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/871/02nyusatusetumei.pdf>) | 静岡県 | 2026-11-24 | 2026-11-26 | エ 記録の作成・提出開式から閉式までの記録を映像や写真等により作成、提出すること | [仕様書 （PDF 103.4KB）](<https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/871/04siyousyo.pdf>) / [仕様書別紙（会場図） （PDF 2.1MB）](<https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/871/04-1bessi_kaijouzu.pdf>) / [設計書（金抜き） （Excel 30.0KB）](<https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/086/871/06sekkeisyo.xls>) |
 | 岐阜県 | [令和8年度 若葉台地内舗装修繕工事](<https://www.city.kani.lg.jp/secure/30598/1-102koukoku.pdf>) | 岐阜県可児市 | 2026-11-18 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 1637KB)](<https://www.city.kani.lg.jp/secure/30598/1-102siyousyo.pdf>) |
@@ -111,10 +116,5 @@
 | 岐阜県 | [令和８年度 第二尻毛橋補修工事](<https://www.city.kani.lg.jp/secure/30401/1-72koukoku.pdf>) | 岐阜県可児市 | 2026-08-26 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 3239KB)](<https://www.city.kani.lg.jp/secure/30401/1-72siyousyo.pdf>) |
 | 岐阜県 | [令和８年度 第二大脇橋補修工事](<https://www.city.kani.lg.jp/secure/30400/1-71koukoku.pdf>) | 岐阜県可児市 | 2026-08-26 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 1483KB)](<https://www.city.kani.lg.jp/secure/30400/1-71siyousyo.pdf>) |
 | 静岡県 | [令和8年度 磐田市可燃ごみ組成調査業務委託](<https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/012/778/1_1koukoku.pdf>) | 静岡県磐田市 | 2026-08-24 | 2026-09-02 | (エ) 細目ごとに、ごみの内容が判別できる写真を撮影するものとする | [仕様書 （PDF 197.5KB）](<https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/012/778/siyousyo8.24.pdf>) |
-| 岐阜県 | [08市建第25号市営久々野火葬場照明LED化改修工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/900/08siken25.pdf>) | 岐阜県高山市 | 2026-08-24 | 2026-09-08 | 本工事においては、「営繕工事写真撮影要領(令和5年改訂)」及び「デジタル工事写真の小黒板情報電子化について」による他、 本工事においては、「営繕工事写真撮影要領(令和5年改訂)」及び「デジタル工事写真の小黒板情報電子化について」による他、 本工事においては、「営繕工事写真撮影要領(令和5年改訂)」及び「デジタル工事写真… | [08siken25 （zip 3.3MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/900/08siken25.zip>) |
-| 岐阜県 | [08市ス第85号国府B＆G・清見B＆Gプール照明LED改修工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/900/08sisu85.pdf>) | 岐阜県高山市 | 2026-08-24 | 2026-09-08 | る場合、現場代理人は、施工現場において使用する建設機械の写真撮影を行い、 る場合、現場代理人は、施工現場において使用する建設機械の写真撮影を行い、 る場合、現場代理人は、施工現場において使用する建設機械の写真撮影を行い、 る場合、現場代理人は、施工現場において使用する建設機械の写真撮影を行い、 る場合、現場代理人は、施… | [08sisu85 （zip 2.7MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/900/08sisu85.zip>) |
-| 静岡県 | [令和8年度 磐田駅、豊田町駅、御厨駅南北自由通路等特別清掃業務委託 入札](<https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/016/787/01_koukokubun2.pdf>) | 静岡県磐田市 | 2026-08-20 | 2026-08-25 | なお、写真は撮影日がわかるようにすること4. 作業過程において、甲の所有の器物等の損傷又は汚損した場合には、乙の負担において原形復旧すること作 業 日 時ポンプ等機器の操作は市担当が行うデッキブラシ・高圧洗浄機等で藻類を除去摘 要デッキブラシ・高圧洗浄機等で藻類を除去(滞留桝内を全排水した後に、桝内の清掃、完了後機器を… | [仕様書 （PDF 3.9MB）](<https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/016/787/02_shiyousyo.pdf>) |
-| 静岡県 | [R08-36\_SEKKEIZU 【PDF:36MB】](<https://www.city.gotemba.lg.jp/bid/kanri/assets/uploads/2026/08/R08-36_SEKKEIZU.pdf>) | 静岡県御殿場市 | 2026-08-19 | 原文を確認 | ※ 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部(令和5年版)) レンを発散しない又は発散が極めて少ない材料で、設計図書に規定する「ホルムアルデヒドの放散量」の区分 「県産木材」とは「静岡県産材証明制度要綱」第2条に掲げるものをいう | — |
-| 三重県 | [マイナンバーカード等交付関連業務従事者派遣業務に係る条件付一般競争入札](<https://www.city.kuwana.lg.jp/documents/13369/1.pdf>) | 三重県桑名市 | 2026-08-17 | 2026-08-27 | ド等に関する各種手続きの申請受付4 マイナンバーカード等の申請のための写真撮影および写真印刷5 申請不備があった申請者への電話連絡による確認及び再申請依頼6 マイナンバーカード等の交付7 マイナンバーカード等の電子証明書の発行(更新業務を含む)8 マイナンバーカード等の券面記載事項の変更9 マイナンバーカード等の暗証番… | [仕様書（PDF：337KB）](<https://www.city.kuwana.lg.jp/documents/13369/2.pdf>) / [配属予定人員表（エクセル：13KB）](<https://www.city.kuwana.lg.jp/documents/13369/5.xlsx>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

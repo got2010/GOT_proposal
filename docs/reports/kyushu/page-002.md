@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-09T15:20+09:00（収集時点）
+最終更新：2026-12-10T19:08+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県
 
-**233件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**234件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 3
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 大分県 | [令和8年度森林保全再生整備に係る有害鳥獣捕獲等事業（大分北部流域後野地域）](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/oitaseibu/attach/pdf/20260928_yuugai_1-1.pdf>) | 林野庁九州森林管理局大分西部森林管理署 | 2026-09-28 | 2026-11-05 | (2) 捕獲個体の記録写真受託者は、以下の項目を踏まえ、記録写真を撮影すること | [入札説明書(PDF : 325KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/oitaseibu/attach/pdf/20260928_yuugai_1-2.pdf>) / [共通仕様書(PDF : 396KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/oitaseibu/attach/pdf/20260928_yuugai_1-5.pdf>) / [特記仕様書(PDF : 277KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/oitaseibu/attach/pdf/20260928_yuugai_1-6.pdf>) / [特記別添1，2(PDF : 58KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/oitaseibu/attach/pdf/20260928_yuugai_1-12.pdf>) / [電子入札案件の紙入札方式での参加について(PDF : 53KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/oitaseibu/attach/pdf/20260928_yuugai_1-9.pdf>) |
 | 鹿児島県 | [令和8年度シカ等による森林被害緊急対策事業（北薩流域【出水地区】）](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/hokusatu/attach/pdf/20260928_yuugai_01-1.pdf>) | 林野庁九州森林管理局北薩森林管理署 | 2026-09-28 | 2026-10-26 | (2) 捕獲個体の記録写真受託者は、以下の項目を踏まえ、記録写真を撮影すること | [1.入札説明書(PDF : 313KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/hokusatu/attach/pdf/20260928_yuugai_01-2.pdf>) / [4.共通仕様書(PDF : 369KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/hokusatu/attach/pdf/20260928_yuugai_01-5.pdf>) / [5.特記仕様書(PDF : 538KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/hokusatu/attach/pdf/20260928_yuugai_01-6.pdf>) / [12.別添1 捕獲状況集計表(PDF : 170KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/hokusatu/attach/pdf/20260928_yuugai_01-13.pdf>) / [15.別添1 捕獲状況集計表(EXCEL : 61KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/hokusatu/attach/xls/20260928_yuugai_01-1.xlsx>) |
 | 熊本県 | [【入札関係】船場町遺跡第4次調査区に係る掘削等業務委託に係る一般競争入札について](<https://www.city.kumamoto.jp/kiji00373003/3_73003_518335_up_u0p60swi.pdf>) | 熊本県熊本市 | 2026-09-25 | 原文を確認 | 管理 調査補助員:約47人日程度 発掘作業員:約600人日程度2 空中写真撮影 1式(本業務の体制)第3条 本業務における発掘調査の管理・運営体制は以下のとおりとする | [仕様書（PDF：196.7キロバイト）](<https://www.city.kumamoto.jp/kiji00373003/3_73003_518336_up_v80zea4e.pdf>) |
 | 熊本県 | [【入札関係】産業道路バス社会実験効果検証等業務委託](<https://www.city.kumamoto.jp/kiji00373031/3_73031_518612_up_yypv7k0i.pdf>) | 熊本県熊本市 | 2026-09-25 | 原文を確認 | 回バス利用状況調査(主要停留所定点)実験中単 9 号1 回バス停周辺ビデオ撮影単 10 号1 式計熊本市8産業道路バス社会実験効果検証等業務委託【 第 4 号 明細書 】所要時間・定時性・車両運用データ整理 1 式 当り名 称 ・ 規 格 数 量 単位 単 価 金 額 明細単価番号 基 準GPS・運行ログ等の収集・整形… | [02 金抜設計書（PDF：367.5キロバイト）](<https://www.city.kumamoto.jp/kiji00373031/3_73031_518630_up_dwnu3p6o.pdf>) / [03 仕様書（PDF：555.3キロバイト）](<https://www.city.kumamoto.jp/kiji00373031/3_73031_518613_up_4vl8y08i.pdf>) / [04 交通量調査位置図（PDF：1.38メガバイト）](<https://www.city.kumamoto.jp/kiji00373031/3_73031_518544_up_acdx8qks.pdf>) |
@@ -115,6 +116,5 @@
 | 福岡県 | [入札公告「多禮柚ノ木地区急傾斜地崩壊対策工事（3工区）」](<https://www.city.munakata.lg.jp/kiji00310276/3_10276_16538_up_8rz1njtm.zip>) | 福岡県宗像市 | 2026-07-31 | 2026-09-08 | ・ 使用する道路や側溝、その他工事の影響を受ける恐れがあるものは写真撮影等により事前調査を実施すること | — |
 | 福岡県 | [入札公告「神湊漁港第3号物揚場耐震耐津波対策工事」](<https://www.city.munakata.lg.jp/kiji00310275/3_10275_16539_up_01wkly5z.zip>) | 福岡県宗像市 | 2026-07-31 | 2026-09-08 | ・使用する道路や側溝、その他工事の影響を受ける恐れがあるものは写真撮影等により事前調査を実施すること | — |
 | 福岡県 | [入札公告「中山川河川災害復旧工事」](<https://www.city.munakata.lg.jp/kiji00310274/3_10274_up_cwngi8w5.zip>) | 福岡県宗像市 | 2026-07-31 | 2026-09-08 | ・ 使用する道路や側溝、その他工事の影響を受ける恐れがあるものは写真撮影等により事前調査を実施すること | — |
-| 福岡県 | [【令和8年8月25日17時申込締切】「公正採用選考人権啓発推進員研修及び人権を考える企業のつどい」業務委託（公募型プロポーザル）](<https://www.city.kitakyushu.lg.jp/files/001153325.pdf>) | 福岡県北九州市 | 2026-07-31 | 2026-08-31 | とする)イ 企画意図・コンセプト(上記提案と併せた記載・提出も可)ウ 編集方針エ 研修動画を配信するサイトの作成・運営方法(アンケート集計も含む)オ 本事業における貴社のスタッフ体制及び撮影方法カ これまでの貴社の活動実績キ 事業費の内訳(見積書)※1-(5)予算上限額の範囲内であること(4)企画上の留意点ア できるだ… | [02\_仕様書（PDF形式：192KB）](<https://www.city.kitakyushu.lg.jp/files/001153326.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

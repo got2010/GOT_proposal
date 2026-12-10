@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-09T15:20+09:00（収集時点）
+最終更新：2026-12-10T19:08+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：青森県 岩手県 宮城県 秋田県 山形県 福島県
 
-**333件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**334件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 4
 
@@ -23,6 +23,7 @@
 | 秋田県 | [【東北地整 秋田】秋田河川国道事務所管内航空写真撮影業務](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-08-17 | 2026-09-16 | 【東北地整 秋田】秋田河川国道事務所管内航空写真撮影業務 | — |
 | 岩手県 | [【東北地整 北上川ダム統管】北上川ダム統管航空写真撮影業務](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-07-21 | 原文を確認 | 【東北地整 北上川ダム統管】北上川ダム統管航空写真撮影業務 | — |
 | 岩手県 | [龍泉洞洞内解説映像コンテンツ制作業務にかかる公募型プロポーザルの実施について](<https://www.town.iwaizumi.lg.jp/docs/2026071400011/file_contents/00.pdf>) | 岩手県岩泉町 | 2026-07-17 | 2026-09-04 | 龍泉洞洞内解説映像コンテンツ制作業務にかかる公募型プロポーザルの実施について | — |
+| 青森県 | [国有林野産物公売及び造林事業請負(横沢第二地区機械地拵・植付)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/261209.html>) | 林野庁東北森林管理局三八上北森林管理署 | 2026-12-09 | 2027-01-22 | 出来形管理基準(b) 出来形図面(3) 実行記録写真 (a) 実行記録写真の撮影要領(b) 実行記録写真の撮影と整理4.管理の実施(1) 現場代理人は、作業の実施の都度、その結果を記録するとともに、その結果に基づいて適切な実行管理を行わなければならない | [入札公告(PDF : 621KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/261209-1.pdf>) / [入札説明書(PDF : 718KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/261209-2.pdf>) / [東北森林管理局競争契約入札心得等(PDF : 607KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/261209-3.pdf>) / [図面(PDF : 2,795KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/261209-6.pdf>) / [森林作業道及び集材路・土場作設特記仕様書(PDF : 3,919KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/261209-8.pdf>) |
 | 山形県 | [12月7日公告（土木一式A）格付指定型一般競争入札の公告について 工事名：寿橋線寿橋道路改良工事](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20261207koukoku1.files/20261207koukoku1-1.pdf>) | 山形県鶴岡市 | 2026-12-07 | 原文を確認 | III 緊急巡回にあたっては、写真撮影をし、日時及びその状況を記録しておくものとする | [閲覧図書 （PDF：3,533KB）](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20261207koukoku1.files/20261207koukoku1-2.pdf>) |
 | 宮城県 | [入札公告（令和8年度 水単請−13 寺屋敷前地区老朽管更新工事)](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31761.pdf>) | 宮城県白石市 | 2026-12-07 | 2026-12-21 | (監督員)における「現場臨場の削減による効率的な時間の活用」を目指し、動画撮影用のカメラ(ウェアラブルカメラ等)とWeb 会議システム等を介して「段階確認」、「材料確認」と「立会」の遠隔臨場を実施できるものとする | [【仕様書】令和8年度 水単請−13 寺屋敷前地区老朽管更新工事 \[PDFファイル／2.88MB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31762.pdf>) |
 | 宮城県 | [【入札公告】栗原市役所本庁舎屋根・外壁改修工事調査設計業務（PDF：273KB）](<https://www.kuriharacity.jp/w004/030/010/200/2026koukou/1207ken/1207koukoku3.pdf?1241151>) | 宮城県栗原市 | 2026-12-07 | 原文を確認 | (ウ)赤外線装置法による外壁等の赤外線の画像撮影を行うものは、(一社)日本非破壊調査協会が認定する「TTレベル1技術者」以上の資格又は(一社)日本赤外線劣化診断技術普及協会が認定する「ステップ1」以上の資格を有すること | — |
@@ -115,6 +116,5 @@
 | 青森県 | [8625.zip](<https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/8625.zip>) | 青森県南部町 | 2026-10-16 | 2026-11-05 | 小黒板情報の電子的記入受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | — |
 | 青森県 | [8627.zip](<https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/8627.zip>) | 青森県南部町 | 2026-10-16 | 2026-11-05 | 小黒板情報の電子的記入受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | — |
 | 青森県 | [8626.zip](<https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/8626.zip>) | 青森県南部町 | 2026-10-16 | 2026-11-05 | 小黒板情報の電子的記入受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | — |
-| 宮城県 | [令和９～１１年度 やすらぎパークとみや施設総合管理業務](<https://www.tomiya-city.miyagi.jp/uploads/pdf/4724257cde794f481ca8cd70518b68e8009eb5e9.pdf>) | 宮城県富谷市 | 2026-10-14 | 原文を確認 | 15.完成写真 ・ 作成しない ※ 作成する 宮城県建築工事写真撮影要領により,完成届に添付する完成写真とは※カラー・白黒※Lサイズ・2L・六切り※宮城県写真撮影箇所数撮影要領の完成写真程度・ 箇所 枚 (台紙寸法323×270程度)・フリーアルバムポケット式程度※工事用アルバムA4版提出様式 部 数※1部・ 部 保険… | [仕様書](<https://www.tomiya-city.miyagi.jp/uploads/pdf/7cbefde31b035926048c177d82aeebafecfb7469.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

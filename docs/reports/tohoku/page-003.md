@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-09T15:20+09:00（収集時点）
+最終更新：2026-12-10T19:08+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：青森県 岩手県 宮城県 秋田県 山形県 福島県
 
-**333件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**334件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 3 / 4
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 岩手県 | [令和8年9月1日公告 令和8年度大沼山市有林保育間伐作業業務委託に係る一般競争入札の実施について（林政課）](<https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/058/681/011.pdf>) | 岩手県盛岡市 | 2026-09-01 | 2026-09-14 | (現地写真の撮影及び提出)第4条 受注者は、作業の施行地ごとの現地写真を別紙「写真撮影基準」に基づき撮影し、作業完了後速やかに提出する | [02-1 仕様書 （PDF 155.9 KB）](<https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/058/681/02-1.pdf>) / [06 公正な職務の執行に係る特記仕様書 （PDF 87.3 KB）](<https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/058/681/06.pdf>) |
 | 岩手県 | [令和8年9月1日公告 令和8年度大沼山市有林保育間伐作業業務委託に係る一般競争入札の実施について（林政課）](<https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/058/681/01.pdf>) | 岩手県盛岡市 | 2026-09-01 | 2026-09-14 | (現地写真の撮影及び提出)第4条 受注者は、作業の施行地ごとの現地写真を別紙「写真撮影基準」に基づき撮影し、作業完了後速やかに提出する | [02-1 仕様書 （PDF 155.9 KB）](<https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/058/681/02-1.pdf>) / [06 公正な職務の執行に係る特記仕様書 （PDF 87.3 KB）](<https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/058/681/06.pdf>) |
 | 福島県 | [令和8年度しんち魅力発信・プロモーションツール制作事業業務委託公募型プロポーザルの実施について](<https://www.shinchi-town.jp/uploaded/attachment/9977.pdf>) | 福島県新地町 | 2026-09-01 | 原文を確認 | 作1 仕様:A4サイズ、両面カラー、4,000部2 記載内容及び要件【取材及び撮影】:チラシの質を高めるため、必要に応じて現地(新地町内)の取材および撮影を適宜行うこと | [業務委託仕様書 \[PDFファイル／167KB\]](<https://www.shinchi-town.jp/uploaded/attachment/9976.pdf>) |
 | 福島県 | [白河布引山演習場周辺道路改修等事業 令和8・9・10年度債務負担行為 上新田中久保線歩道整備工事（第3工区）](<https://www.vill.nishigo.fukushima.jp/material/files/group/3/nyuusatukoukoku20260831koukoku28.pdf>) | 福島県西郷村 | 2026-08-31 | 2026-09-14 | )品質管理工種及び種別 試験項目及び試験方法 規格値 試験基準等☐3)写真管理工 種 撮影項目 撮影頻度 提出頻度☐ 10 コンクリートの圧縮強度試験「共通仕様書 土木工事編II」の「品質管理基準及び規格値」における「1セメント・コンクリート」によるもののほか、下記の構造物に使用するセメント・コンクリートの圧縮強度試験… | [02\_ 設計図書等閲覧資料 (圧縮ファイル: 8.7MB)](<https://www.vill.nishigo.fukushima.jp/material/files/group/3/seltukeitoshotoueturannshiryou20261013kokukoku28.zip>) |
@@ -115,6 +116,5 @@
 | 秋田県 | [造林事業請負（杉沢地区、地拵・植付）](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yonesiroseibu/zourin_20260722.html>) | 林野庁東北森林管理局米代西部森林管理署 | 2026-07-22 | 2026-08-05 | 出来形管理基準(b) 出来形図面(3) 実行記録写真 (a) 実行記録写真の撮影要領(b) 実行記録写真の撮影と整理4.管理の実施(1) 現場代理人は、作業の実施の都度、その結果を記録するとともに、その結果に基づいて適切な実行管理を行わなければならない | [入札公告(PDF : 237KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yonesiroseibu/./attach/pdf/zourin_20260722-1.pdf>) / [入札説明書(PDF : 471KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yonesiroseibu/./attach/pdf/zourin_20260722-2.pdf>) / [競争参加資格確認申請書及び技術提案書作成要領(PDF : 3,456KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yonesiroseibu/./attach/pdf/zourin_20260722-3.pdf>) / [造林事業請負標準仕様書(PDF : 593KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yonesiroseibu/./attach/pdf/zourin_20260722-4.pdf>) / [入札説明資料(PDF : 458KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yonesiroseibu/./attach/pdf/zourin_20260722-5.pdf>) |
 | 山形県 | [7月21公告（電気AB）格付指定型一般競争入札の公告について 工事名：八久和線トンネル照明設備ボーリング接地工事](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20260721koukokou1.files/20260721koukoku1-1.pdf>) | 山形県鶴岡市 | 2026-07-21 | 原文を確認 | (3) 緊急巡回にあたっては、写真撮影をし、日時及びその状況を記録しておくものとする | [閲覧図書 （PDF：3,852KB）](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20260721koukokou1.files/20260721koukoku1-2.pdf>) |
 | 青森県 | [造林事業請負（横沢地区）外2](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/260721.html>) | 林野庁東北森林管理局三八上北森林管理署 | 2026-07-21 | 2026-08-04 | 出来形管理基準(b) 出来形図面(3) 実行記録写真 (a) 実行記録写真の撮影要領(b) 実行記録写真の撮影と整理4.管理の実施(1) 現場代理人は、作業の実施の都度、その結果を記録するとともに、その結果に基づいて適切な実行管理を行わなければならない | [入札公告(PDF : 176KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/260721-1.pdf>) / [入札説明書(PDF : 202KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/260721-2.pdf>) / [競争参加資格確認申請書及び技術提案書作成要領(PDF : 3,118KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/260721-3.pdf>) / [造林事業請負標準仕様書等(PDF : 2,407KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/260721-4.pdf>) / [紙入札方式参加承諾願(PDF : 42KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/260721-5.pdf>) |
-| 秋田県 | [大アザミ沢治山工事](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/akita/20260721oazamisawa.html>) | 林野庁東北森林管理局秋田森林管理署 | 2026-07-21 | 2026-09-01 | 小黒板情報の電子的記入受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | [入札公告(PDF : 337KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/akita/./attach/pdf/20260721oazamisawa-1.pdf>) / [1.入札説明書(PDF : 539KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/akita/./attach/pdf/20260721oazamisawa-2.pdf>) / [3.特記仕様書(PDF : 3,011KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/akita/./attach/pdf/20260721oazamisawa-4.pdf>) / [4.現場説明書(PDF : 417KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/akita/./attach/pdf/20260721oazamisawa-5.pdf>) / [6.数量計算書(PDF : 488KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/akita/./attach/pdf/20260721oazamisawa-7.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-002.md) ｜ [次の100件](page-004.md)

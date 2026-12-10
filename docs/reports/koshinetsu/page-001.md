@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-09T15:20+09:00（収集時点）
+最終更新：2026-12-10T19:08+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**225件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**228件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 新潟県 | [令和８年度 民有林造林事業（衛生伐） 伐倒駆除・くん蒸業務委託（その８）（PDF：293KB）](<https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/253_koukoku_2026.pdf>) | 新潟県胎内市 | 2026-12-09 | 原文を確認 | )を伐根に再設置し、写真を撮影し記録整備すること | [設計図書（PDF：3,263KB）](<https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/253_sekkeitosyo_2026.pdf>) |
+| 新潟県 | [令和８年度 民有林造林事業（衛生伐） 伐倒駆除・くん蒸業務委託（その７）（PDF：293KB）](<https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/252_koukoku_2026.pdf>) | 新潟県胎内市 | 2026-12-09 | 原文を確認 | )を伐根に再設置し、写真を撮影し記録整備すること | [設計図書（PDF：6,582KB）](<https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/252_sekkeitosyo_2026.pdf>) |
+| 新潟県 | [令和８年度 市単森林病害虫等防除事業 伐倒駆除・くん蒸業務委託（その５）（PDF：293KB）](<https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/251_koukoku_2026.pdf>) | 新潟県胎内市 | 2026-12-09 | 原文を確認 | )を伐根に再設置し、写真を撮影し記録整備すること | [設計図書（PDF：4,596KB）](<https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/251_sekkeitosyo_2026.pdf>) |
 | 長野県 | [（8.12.4公告）令和8年度 千曲市旧米清建築情報図面化業務委託(PDFファイル:301.8KB)](<https://www.city.chikuma.lg.jp/material/files/group/11/081215-01.pdf>) | 長野県千曲市 | 2026-12-04 | 原文を確認 | (d)写真の著作権の権利等について 受注者は写真の撮影を再委託する場合は、次の事項を条件とすること | [仕様書等(PDFファイル:2MB)](<https://www.city.chikuma.lg.jp/material/files/group/11/081215-03.pdf>) |
 | 山梨県 | [令和９年度山梨県離職者等再就職訓練事業業務委託（知識等習得・ｅラーニングコース）に係る一般競争入札について（就業支援センター）](<https://www.pref.yamanashi.jp/documents/128796/01-1_koukoku_chishiki.pdf>) | 山梨県 | 2026-12-02 | 2026-12-25 | L/CSS/JavaScriptの基本 48ボタン・バナー作成、商品の写真撮影・修整 24Webサイト制作の実践演習 36各検定試験対策、模擬問題等 42360※訓練時間については目安です | [01-2\_一般競争入札公告（eラーニング）（PDF：90KB）](<https://www.pref.yamanashi.jp/documents/128796/01-2_koukoku_e.pdf>) / [02\_一般競争入札説明書（PDF：164KB）](<https://www.pref.yamanashi.jp/documents/128796/02_setumei.pdf>) / [02-10\_チェックリスト（PDF：158KB）](<https://www.pref.yamanashi.jp/documents/128796/02-10_checklist.pdf>) / [03-1\_委託訓練業務概要及び仕様書（ビジネスパソコン科、Web制作基礎科）（PDF：195KB）](<https://www.pref.yamanashi.jp/documents/128796/03-1_shiyou_business_web.pdf>) / [03-2\_委託訓練業務概要及び仕様書（介護職員実務者研修科1・2、介護職員初任者研修科1・2）（PDF：196KB）](<https://www.pref.yamanashi.jp/documents/128796/03-2_shiyou_kaigojitumu12_kaigoshonin12.pdf>) |
 | 山梨県 | [峡南高等技術専門校 令和9年度離職者等再就職訓練事業（知識等習得コース）に係る一般競争入札の実施について](<https://www.pref.yamanashi.jp/documents/128771/01koukoku-r9.pdf>) | 山梨県 | 2026-12-02 | 2026-12-15 | 動画・音楽配信 | [02一般競争入札説明書（PDF：256KB）](<https://www.pref.yamanashi.jp/documents/128771/02setumeisyo-r9.pdf>) / [02-1（別添2）令和9年度委託職業訓練実施計画（PDF：96KB）](<https://www.pref.yamanashi.jp/documents/128771/02-1betten2jissikeikaku-r9.pdf>) / [02-4（別紙1）DXリテラシー標準の項目の一覧（PDF：637KB）](<https://www.pref.yamanashi.jp/documents/128771/02-4bessi1-r9.pdf>) / [03-1業務概要及び仕様書（パソコン初級科1）（PDF：273KB）](<https://www.pref.yamanashi.jp/documents/128771/03-1siyousyo-syokyuu1-r9.pdf>) / [03-2業務概要及び仕様書（パソコン初級科2（託児サービス付き））（PDF：320KB）](<https://www.pref.yamanashi.jp/documents/128771/03-2siyousyo-syokyuu2-r9.pdf>) |
@@ -113,8 +116,5 @@
 | 長野県 | [社会資本整備総合交付金事業 東御中央公園北側トイレ改修第１期工事(掲載日:令和8年10月2日)](<https://www.city.tomi.nagano.jp/file/186292.pdf>) | 長野県東御市 | 2026-10-02 | 2026-10-16 | 火上主要な間仕切りを貫通する場合の施工状況について、貫通個所の両面から写真撮影し、工事写真として提出する | [電子入札案件に紙入札により参加する場合の注意事項(pdf 129 kb)](<https://www.city.tomi.nagano.jp/file/183935.pdf>) / [01【金抜設計書】社会資本整備総合交付金事業 東御中央公園北側トイレ改修第１期工事(pdf 391 kb)](<https://www.city.tomi.nagano.jp/file/186290.pdf>) / [02【実施設計図】社会資本整備総合交付金事業 東御中央公園北側トイレ改修第１期工事(pdf 10,876 kb)](<https://www.city.tomi.nagano.jp/file/186291.pdf>) |
 | 長野県 | [東御市防災倉庫新築工事(掲載日:令和8年9月18日)](<https://www.city.tomi.nagano.jp/file/186303.pdf>) | 長野県東御市 | 2026-09-30 | 2026-10-08 | 般 共 通 事 項建設工事公衆災害防止対策要綱 (令和元年)営繕工事写真撮影要領 (令和5年)建築工事標準詳細図 (令和7年)建築工事安全施工技術指針 (令和7年)公共建築改修工事標準仕様書(建築工事編) (令和4年度版)建築物解体工事共通仕様書 (令和4年)公共建築木造工事標準仕様書 (令和4年)デジタル工事写真の小… | [53\_【入札公告】東御市防災倉庫新築工事(pdf 135 kb)](<https://www.city.tomi.nagano.jp/file/186152.pdf>) / [電子入札案件に紙入札により参加する場合の注意事項(pdf 129 kb)](<https://www.city.tomi.nagano.jp/file/183935.pdf>) / [01【案内図】東御市防災倉庫新築工事(pdf 348 kb)](<https://www.city.tomi.nagano.jp/file/186147.pdf>) / [02【金抜設計書】東御市防災倉庫新築工事\_訂正後(pdf 192 kb)](<https://www.city.tomi.nagano.jp/file/186302.pdf>) / [02【金抜設計書】東御市防災倉庫新築工事(xlsx 270 kb)](<https://www.city.tomi.nagano.jp/file/186149.xlsx>) |
 | 長野県 | [令和7年度 一般道路改良工事 市道 日影下川手1号線【土木一式工事Ｂ・Ｃ級（市内本店）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080929_1_koukoku.files/1_1_koukoku_hikagesimokawate1.pdf>) | 長野県伊那市 | 2026-09-29 | 2026-10-13 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [特記仕様書（PDF：158KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080929_1_koukoku.files/1_4_tokki_hikagesimokawate1.pdf>) / [工程表（PDF：24KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080929_1_koukoku.files/1_5_koutei_hikagesimokawate1.pdf>) / [位置図（PDF：7,589KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080929_1_koukoku.files/1_6_itizu_hikagesimokawate1.pdf>) / [図面（PDF：552KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080929_1_koukoku.files/1_7_zumen_hikagesimokawate1.pdf>) |
-| 長野県 | [（8.9.29公告）令和8年度 千曲市立戸倉保育園改築事業 機械設備工事(PDFファイル:331.4KB)](<https://www.city.chikuma.lg.jp/material/files/group/11/081027-01.pdf>) | 長野県千曲市 | 2026-09-29 | 原文を確認 | 、処分状況の写真(中間処理にあっては、中間処理状況の写真)及び日報工事写真撮影要領 ・着手前及び完成後の撮影部位は、同方向同位置とする | [図面等(PDFファイル:16MB)](<https://www.city.chikuma.lg.jp/material/files/group/11/081027-03.pdf>) |
-| 山梨県 | [令和8年10月9日一般競争入札予定（韮崎大村美術館既存空調設備更新工事）](<https://www.city.nirasaki.lg.jp/material/files/group/1/koukoku914.docx>) | 山梨県韮崎市 | 2026-09-28 | 2026-10-09 | また、処分施設への搬入時、運搬車両(ステッカー等)を写真撮影し、運搬経路図と共に監督員に提出すること | [現場説明書(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/gennbasetumisyo914.pdf>) / [設計書(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/sekkyosyo914.pdf>) / [設計書(Excel)](<https://www.city.nirasaki.lg.jp/material/files/group/1/sekkeisyo914.xlsx>) / [特記仕様書(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/tokkisiyousho914.pdf>) / [図面(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/zummen914.pdf>) |
-| 新潟県 | [4(556)室谷水道施設 浄水場電気設備等更新工事](<https://www.town.aga.niigata.jp/material/files/group/3/08-556.xls>) | 新潟県阿賀町 | 2026-09-28 | 2026-10-05 | 設機械を使用する場 合、現場代理人は施工現場において使用する建設機械の写真撮影を行い、監督職員に 提出するものとする | [4(556)設計図書 (PDFファイル: 3.9MB)](<https://www.town.aga.niigata.jp/material/files/group/3/0801008-556.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

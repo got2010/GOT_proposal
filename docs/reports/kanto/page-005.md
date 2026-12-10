@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-09T15:20+09:00（収集時点）
+最終更新：2026-12-10T19:08+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**622件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**623件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 5 / 7
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 東京都 | [国立赤城青少年交流の家 電気設備改修工事（Ⅰ期）](<https://www.niye.go.jp/wp-content/uploads/2026/09/20260904_%E8%B5%A4%E5%9F%8E%E9%9B%BB%E6%B0%97i01.pdf>) | 独立行政法人国立青少年教育振興機構 | 2026-09-04 | 2027-09-25 | なお、本項に規定していない事項は「工事写真撮影要領(文部科学省大臣官房文教施設企画・防災部参事官)」に準ずる | [入札説明書（PDF/2MB）](<https://www.niye.go.jp/wp-content/uploads/2026/09/20260904_%E8%B5%A4%E5%9F%8E%E9%9B%BB%E6%B0%97i02.pdf>) / [設計図書（PDF/14MB）](<https://www.niye.go.jp/wp-content/uploads/2026/09/20260904_%E8%B5%A4%E5%9F%8E%E9%9B%BB%E6%B0%9703.pdf>) |
 | 東京都 | [国立淡路青少年交流の家 建築改修工事（Ⅰ期）](<https://www.niye.go.jp/wp-content/uploads/2026/09/20260904_%E6%B7%A1%E8%B7%AF%E5%BB%BA%E7%AF%8901.pdf>) | 独立行政法人国立青少年教育振興機構 | 2026-09-04 | 2026-10-14 | なお、本項に規定していない事項は「工事写真撮影要領(文部科学省大臣官房文教施設企画・防災部参事官)」に準ずる | [入札説明書（PDF/2MB）](<https://www.niye.go.jp/wp-content/uploads/2026/09/20260904_%E6%B7%A1%E8%B7%AF%E5%BB%BA%E7%AF%8902.pdf>) / [設計図書（PDF/28MB）](<https://www.niye.go.jp/wp-content/uploads/2026/09/20260904_%E6%B7%A1%E8%B7%AF%E5%BB%BA%E7%AF%8903.pdf>) |
 | 東京都 | [国立淡路青少年交流の家 機械設備改修工事（Ⅰ期）](<https://www.niye.go.jp/wp-content/uploads/2026/09/20260904_%E6%B7%A1%E8%B7%AF%E6%A9%9F%E6%A2%B001.pdf>) | 独立行政法人国立青少年教育振興機構 | 2026-09-04 | 2027-10-09 | なお、本項に規定していない事項は「工事写真撮影要領(文部科学省大臣官房文教施設企画・防災部参事官)」に準ずる | [入札説明書（PDF/2MB）](<https://www.niye.go.jp/wp-content/uploads/2026/09/20260904_%E6%B7%A1%E8%B7%AF%E6%A9%9F%E6%A2%B002.pdf>) / [設計図書（PDF/9MB）](<https://www.niye.go.jp/wp-content/uploads/2026/09/20260904_%E6%B7%A1%E8%B7%AF%E6%A9%9F%E6%A2%B003.pdf>) |
 | 東京都 | [国立淡路青少年交流の家 電気設備改修工事（Ⅰ期）](<https://www.niye.go.jp/wp-content/uploads/2026/09/20260904_%E6%B7%A1%E8%B7%AF%E9%9B%BB%E6%B0%9701.pdf>) | 独立行政法人国立青少年教育振興機構 | 2026-09-04 | 2027-09-25 | なお、本項に規定していない事項は「工事写真撮影要領(文部科学省大臣官房文教施設企画・防災部参事官)」に準ずる | [入札説明書（PDF/2MB）](<https://www.niye.go.jp/wp-content/uploads/2026/09/20260904_%E6%B7%A1%E8%B7%AF%E9%9B%BB%E6%B0%9702.pdf>) / [設計図書（PDF/6MB）](<https://www.niye.go.jp/wp-content/uploads/2026/09/20260904_%E6%B7%A1%E8%B7%AF%E9%9B%BB%E6%B0%9703.pdf>) |
@@ -115,6 +116,5 @@
 | 茨城県 | [(RE-08782)JT-60制御棟空調設置工事【掲載期間:2026-8-7～2026-8-31】](<https://www.qst.go.jp/uploaded/attachment/52747.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-08-07 | 2026-09-28 | デジタルカメラで撮影する場合は、国土交通省が定めた「営繕工事写真撮影要領」有効画素数100~300万画素数程度の仕様とする | [仕様書 \[PDFファイル／408KB\]](<https://www.qst.go.jp/uploaded/attachment/52748.pdf>) |
 | 群馬県 | [水沼地区有害鳥獣（ニホンジカ）の誘引捕獲委託事業（R7当初明許）](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/20260807-0223-02.html>) | 林野庁関東森林管理局群馬森林管理署 | 2026-08-07 | 2027-01-29 | (2) 捕獲個体の記録写真受託者は、以下の項目を踏まえ、記録写真を撮影すること | [入札公告(PDF : 886KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260807-0223-02-1.pdf>) / [入札説明書(PDF : 1,290KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260807-0223-02-2.pdf>) / [共通仕様書(PDF : 1,005KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-4.pdf>) / [特記仕様書(PDF : 464KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260807-0223-02-4.pdf>) / [実施箇所位置図(PDF : 3,627KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-02-6.pdf>) |
 | 群馬県 | [倉渕・細野地区有害鳥獣（二ホンジカ）の誘引捕獲委託事業（R7当初明許）](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/20260807-0223-01.html>) | 林野庁関東森林管理局群馬森林管理署 | 2026-08-07 | 2027-01-29 | (2) 捕獲個体の記録写真受託者は、以下の項目を踏まえ、記録写真を撮影すること | [入札公告(PDF : 889KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260807-0223-01-1.pdf>) / [入札説明書(PDF : 1,293KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260807-0223-01-2.pdf>) / [共通仕様書(PDF : 1,005KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-3.pdf>) / [特記仕様書(PDF : 461KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260807-0223-01-5.pdf>) / [実施箇所位置図(PDF : 1,139KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/gunma/attach/pdf/20260715-0223-01-5.pdf>) |
-| 茨城県 | [【電子入札】【電子契約】GA-8Bグローブボックス負圧調整バルブの整備作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C03145.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-08-07 | 2026-10-08 | 、(16)を除く項目について、作業記録の観点から原子力機構と適宜協議し写真撮影を行い、作業報告書に添付するものとする | — |
 
 [この地域の目次](README.md) ｜ [前の100件](page-004.md) ｜ [次の100件](page-006.md)
