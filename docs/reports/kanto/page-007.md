@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-10T19:08+09:00（収集時点）
+最終更新：2026-12-11T20:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**623件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**628件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 7 / 7
 
@@ -16,6 +16,11 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 埼玉県 | [【7月16日公告】狭山市本庁舎低層棟北側汚水管等改修工事](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607161.files/8-19_koukoku.pdf>) | 埼玉県狭山市 | 2026-07-16 | 原文を確認 | (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を 行う | [入札説明書（PDF・125KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607161.files/8-19-1_nyuusatusetumeisyo.pdf>) / [図面一式（PDF・5,593KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607161.files/8-19-2_zumenissiki.pdf>) / [参考様式：内訳書（建設工事）（ワード・19KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607161.files/uchiwakekouji_202512.docx>) / [様式一式（工事・単体企業用）（ワード・105KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607161.files/kouhosyayousikitantai.doc>) |
+| 埼玉県 | [【7月16日公告】狭山市立山王中学校外3校体育館空調設備等整備工事](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607162.files/8-17_18_koukoku.pdf>) | 埼玉県狭山市 | 2026-07-16 | 原文を確認 | 質等の測定(6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を とし、露出部分に使用する場合は耐紫外線性能を有するものとする | [入札説明書（PDF・124KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607162.files/8-17-1_nyuusatusetumeisyo.pdf>) / [図面（PDF・11,154KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607162.files/8-17-2_zumen.pdf>) / [協定書（ワード・18KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607162.files/JV_kyoteisyo.docx>) / [委任状（ワード・18KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607162.files/JV_ininjou.docx>) / [参考様式：内訳書（建設工事）（ワード・19KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607162.files/uchiwakekouji_202512.docx>) |
+| 埼玉県 | [【7月16日公告】狭山市立中央中学校外2校体育館空調設備等整備工事](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607163.files/8-17_18_koukoku.pdf>) | 埼玉県狭山市 | 2026-07-16 | 原文を確認 | 質等の測定(6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を とし、露出部分に使用する場合は耐紫外線性能を有するものとする | [入札説明書（PDF・81KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607163.files/8-18-1_nyuusatusetumeisyo.pdf>) / [図面（PDF・8,201KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607163.files/8-18-2_zumen.pdf>) / [協定書（ワード・18KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607163.files/JV_kyoteisyo.docx>) / [委任状（ワード・18KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607163.files/JV_ininjou.docx>) / [参考様式：内訳書（建設工事）（ワード・19KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607163.files/uchiwakekouji_202512.docx>) |
+| 茨城県 | [（RE-07252）ITERブランケット第一壁冷却配管蓋の予備溶接試験【掲載期間：2026-07-16～2026-08-05】](<https://www.qst.go.jp/uploaded/attachment/52378.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-07-16 | 2027-02-26 | (f) 溶接したサンプルの外観観察を実施し、写真撮影を行う | [仕様書 \[PDFファイル／4.4MB\]](<https://www.qst.go.jp/uploaded/attachment/52390.pdf>) |
+| 茨城県 | [【電子入札】【電子契約】消防設備定期点検](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00407.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-07-16 | 2026-09-07 | て、部品の取外し及び取付けを伴う作業がある場合には、分解前に当該箇所の写真を撮影し、点検後の部品の取付けの際に当該写真を確認し、取付けることを記載すること | — |
 | 千葉県 | [「令和８年度千葉県在住外国人向け生活ルール等理解促進事業（動画活用）」企画提案の募集について](<https://www.pref.chiba.lg.jp/kokusai/nyuu-kei/buppin-itaku/nyuusatsukoukoku/gaikokujin-douga2026.html>) | 千葉県 | 2026-07-16 | 2026-08-03 | として、日本で生活する上で必要な生活ルールやマナーを分かりやすく伝える動画を制作する | [仕様書（PDF：226.9KB）](<https://www.pref.chiba.lg.jp/kokusai/nyuu-kei/buppin-itaku/nyuusatsukoukoku/documents/siyousyo.pdf>) |
 | 東京都 | [百人町地域交流館・百人町児童館 指定管理者募集](<https://www.city.shinjuku.lg.jp/content/000461292.pdf>) | 東京都新宿区 | 2026-07-15 | 2026-07-27 | 内容&gt;3 廃止 別紙1年 月 日報告事由発生日 年 月 日台数 撮影装置 台、映像装置 台、記録装置 台取扱責任者又は指定取扱責任者氏名緊急時連絡先(電話 - - )取扱者、指定取扱者又は運用事務取扱者氏名緊急時連絡先(電話 - - )氏名緊急時連絡先(電話 - - )氏名緊急時連絡先(電話 - - )備考画像保管延長… | [新宿区障害児等巡回指導実施要領 \[PDF形式：159KB\] （新規ウィンドウ表示）](<https://www.city.shinjuku.lg.jp/content/000458202.pdf>) / [子ども家庭部子ども総合センター防犯カメラの設置及び運用に関する実施要領 \[PDF形式：222KB\] （新規ウィンドウ表示）](<https://www.city.shinjuku.lg.jp/content/000238609.pdf>) |
 | 埼玉県 | [「草加市病児・病後児保育事業業務委託」の公募型プロポーザルに参加する業者を募集します](<https://www.city.soka.saitama.jp/cont/s1307/010/010/020/050/1_koukoku.pdf>) | 埼玉県草加市 | 2026-07-15 | 2026-09-15 | 5 施設の写真及び動画の撮影は原則可能とします | [2\_草加市病児・病後児保育事業業務委託 仕様書.pdf（PDF：287KB）](<https://www.city.soka.saitama.jp/cont/s1307/010/010/020/050/2_shiyousyo.pdf>) / [4\_草加市病児・病後児保育事業業務委託 募集要領.pdf（PDF：317KB）](<https://www.city.soka.saitama.jp/cont/s1307/010/010/020/050/4_bosyuuyouryou.pdf>) |

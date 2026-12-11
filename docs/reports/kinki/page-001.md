@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-10T19:08+09:00（収集時点）
+最終更新：2026-12-11T20:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
 
-**292件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**293件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 京都府 | [令和8年度動画編集用コンピュータ及び周辺機器賃貸借（京都市元町小学校他 計236校及び学校事務支援室）](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/465487.htm>) | 京都府京都市 | 2026-12-10 | 2026-12-23 | 令和8年度動画編集用コンピュータ及び周辺機器賃貸借(京都市元町小学校他 計236校及び学校事務支援室) | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./465487_12_12070939.pdf>) |
 | 奈良県 | [分庁舎自動証明写真撮影機設置運営業務](<https://www.city.kashihara.nara.jp/material/files/group/20/5083001217.pdf>) | 奈良県橿原市 | 2026-11-27 | 2026-12-10 | 分庁舎自動証明写真撮影機設置運営業務 | — |
 | 京都府 | [令和8年度動画編集用コンピュータ及び周辺機器賃貸借（京都市元町小学校他 計236校及び学校事務支援室）](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/460748.htm>) | 京都府京都市 | 2026-11-19 | 原文を確認 | 令和8年度動画編集用コンピュータ及び周辺機器賃貸借(京都市元町小学校他 計236校及び学校事務支援室) | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./460748_12_11171703.pdf>) |
 | 京都府 | [令和８年度京都御苑映像制作等企画業務](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 環境省 | 2026-10-09 | 原文を確認 | 令和8年度京都御苑映像制作等企画業務 | — |
@@ -115,6 +116,5 @@
 | 奈良県 | [河川改修工事（稲渕地内）](<https://www.asukamura.jp/files/nyusatsu_joho/261026/08-122-01.pdf>) | 奈良県明日香村 | 2026-10-26 | 原文を確認 | 4 工事写真 共通仕様書1-1-1-26-8 - ○ 1 ○ ○・工事写真の撮影にあたっては、写真管理基準(案)を適用する | [特記仕様書](<https://www.asukamura.jp/files/nyusatsu_joho/261026/08-122-02.pdf>) / [数量計算書](<https://www.asukamura.jp/files/nyusatsu_joho/261026/08-122-04.pdf>) / [図面](<https://www.asukamura.jp/files/nyusatsu_joho/261026/08-122-05.pdf>) / [工事関係書類一覧表](<https://www.asukamura.jp/files/nyusatsu_joho/261026/08-122-08.pdf>) / [位置図](<https://www.asukamura.jp/files/nyusatsu_joho/261026/08-122-09.pdf>) |
 | 大阪府 | [大冠浄水場取水13号ポンプ更新工事​](<https://www.city.takatsuki.osaka.jp/uploaded/attachment/71387.pdf>) | 大阪府高槻市 | 2026-10-23 | 原文を確認 | 事写真本工事において、主たる作業内容(工場製作含む)がわかるような工程写真を撮影 プリントは、カラーでサービス判とし、印画紙に焼き付けまたは専用紙で提出するものとする | [設計図書 （その他のファイル：1.66MB）](<https://www.city.takatsuki.osaka.jp/uploaded/attachment/71386.zip>) |
 | 兵庫県 | [【制限付一般競争入札】明石市立松が丘保育所、松陰保育所防犯設備ほか設置修繕（10月22日発注）](<https://www.city.akashi.lg.jp/documents/40536/20261021095809.pdf>) | 兵庫県明石市 | 2026-10-22 | 原文を確認 | 繕着手前に敷地内外(敷地内の既存建物、近接建物、道路等の構造物など)の写真撮影を行い、修繕完成時に現状復旧が行われているか確認すること | [仕様書（PDF：310KB）](<https://www.city.akashi.lg.jp/documents/40536/20261021100134.pdf>) / [特記仕様書（PDF：177KB）](<https://www.city.akashi.lg.jp/documents/40536/20261021100152.pdf>) |
-| 京都府 | [令和8年度 都市公園等遊具点検・修繕業務委託の入札者公募](<https://www.town.seika.kyoto.jp/material/files/group/17/01koukoku.pdf>) | 京都府精華町 | 2026-10-22 | 原文を確認 | 種 別 工 種写真管理項目撮影項目 撮影頻度着手前 着手前 全景 1枚/公園調査点検 劣化・基準判定 施設前 施設全景及びB、C、D判定箇所安全管理 安全管理 各種保安施設の設置状況1枚/各種類(業務内容)第4条 本業務の主任技術者は(一社)日本公園施設業協会認定の公園施設製品安全管理士の資格を有する者(以下「安全管理… | [3全体位置図 (PDFファイル: 1.1MB)](<https://www.town.seika.kyoto.jp/material/files/group/17/03itizu.pdf>) / [4点検総括表 (PDFファイル: 115.0KB)](<https://www.town.seika.kyoto.jp/material/files/group/17/4soukatu.pdf>) / [5概略図 (PDFファイル: 750.9KB)](<https://www.town.seika.kyoto.jp/material/files/group/17/5gairyakuzu.pdf>) / [6修繕箇所一覧表 (PDFファイル: 43.4KB)](<https://www.town.seika.kyoto.jp/material/files/group/17/6itiran.pdf>) / [7特記仕様書 (PDFファイル: 135.7KB)](<https://www.town.seika.kyoto.jp/material/files/group/17/7tokki.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

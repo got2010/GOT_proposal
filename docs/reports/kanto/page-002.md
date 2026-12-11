@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-10T19:08+09:00（収集時点）
+最終更新：2026-12-11T20:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**623件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**628件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 7
 
@@ -16,6 +16,11 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 東京都 | [行船公園管理委託プロポーザルの実施](<https://www.city.edogawa.tokyo.jp/documents/75197/boshuyoko.pdf>) | 東京都江戸川区 | 2026-11-18 | 2027-01-08 | イ.清掃後の現場写真を毎月一回撮影し、上記報告書に添付する | [行船公園管理委託仕様書（PDF：1,057KB）](<https://www.city.edogawa.tokyo.jp/documents/75197/shiyosho.pdf>) |
+| 栃木県 | [仕様書](<https://jsite.mhlw.go.jp/tochigi-roudoukyoku/content/contents/002899391.pdf>) | 厚生労働省栃木労働局 | 2026-11-18 | 原文を確認 | 施工中・施工後)※処分する安定器がある場合は、撤去した安定器を全て必ず写真撮影すること | — |
+| 神奈川県 | [動的貫入試験の数値計算補助業務](<https://www.pari.go.jp/about/procurance/pdf/bid/ea6b82788275ea0e86afaab80315d1d186997d72.pdf>) | 国立研究開発法人海上・港湾・航空技術研究所港湾空港技術研究所 | 2026-11-18 | 2026-12-09 | 反力等)について図の作成(時刻歴図、変形図、色塗りコンター図等)および動画の作成を行い、整理する | [仕様書](<https://www.pari.go.jp/about/procurance/pdf/bid/07002fd474badd48c605ff0549ec93a7a8a3f6f4.pdf>) |
+| 茨城県 | [(RE-13783）軟X線計測用信号線の敷設【掲載期間：2026-11-18～2026-12-8】](<https://www.qst.go.jp/uploaded/attachment/54112.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-11-18 | 原文を確認 | (5) QSTは、立会現場の写真撮影の必要性を認める場合には、撮影できることとする | [仕様書 \[PDFファイル／753KB\]](<https://www.qst.go.jp/uploaded/attachment/54113.pdf>) |
+| 茨城県 | [【電子入札】【電子契約】レストハウス等の空調機更新作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C04454.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-11-18 | 2027-01-14 | OX燃料技術開発部内要領別添9-6大型特殊物品等の保管方法(別添)7 写真撮影に係る手続き等MOX燃料技術開発部敷地内外において静止画及び動画(以下、写真等)を撮影したい時は、JAEAが用意するカメラでJAEA立会者が撮影し、データをJAEAが確認後メール等で送信することを基本とするが、受注者において用意するカメラで撮… | — |
 | 千葉県 | [佐原児童クラブ整備事業基本設計業務委託に係る公募型プロポーザルの実施について](<https://www.city.katori.lg.jp/government/keiyaku/proposal/#cms6BD47>) | 千葉県香取市 | 2026-11-18 | 2027-03-19 | 機械設備積算□透視図作成〔種類( )〕□模型製作〔縮尺( )〕□模型の写真撮影〔カットの枚数( )〕□計画通知、確認申請手続き業務(手数料の納付は含まない)□関係法令等に基づく各種申請手続き業務(標識看板の作成、設置報告書等の届出)□防災計画評定又は防災性能評定に関する申請手続き業務□建築物省エネルギー関係計算書の作成… | [公告文（PDF：102KB）](<https://www.city.katori.lg.jp/government/keiyaku/proposal/sawarajidoclub.files/00koukoku.pdf>) / [実施要領（PDF：265KB）](<https://www.city.katori.lg.jp/government/keiyaku/proposal/sawarajidoclub.files/02jissiyouryou.pdf>) / [建築設計業務委託特記仕様書（PDF：405KB）](<https://www.city.katori.lg.jp/government/keiyaku/proposal/sawarajidoclub.files/03tokkishiyousho.pdf>) |
 | 東京都 | [杉並区文化芸術・交流自治体情報紙デザイン制作・編集業務公募型プロポーザル](<https://www.city.suginami.tokyo.jp/documents/30159/zisshiyouryoupdf.pdf>) | 東京都杉並区 | 2026-11-17 | 2026-12-11 | (2) 取材・撮影及び原稿作成1 編集会議で決定した特集記事(1面インタビュー)について、取材内容を検討し、プロのカメラマン、インタビュアー、ライターを手配し、取材、撮影、原稿作成を行うこと | — |
 | 茨城県 | [【電子入札】【電子契約】金属燃料試験用グローブボックス及び試験装置の改造](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01247.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-11-17 | 2026-11-17 | ただし、コピーや写真撮影等の行為は禁止する | — |
@@ -111,10 +116,5 @@
 | 茨城県 | [【電子入札】【電子契約】モックアップ試験棟Ａ他屋外受変電設備点検作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C04258.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-10-16 | 2026-11-27 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
 | 千葉県 | [松契一般第259号 市内一円安全施設工事（安全施設）（PDF：366KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/259.pdf>) | 千葉県松戸市 | 2026-10-16 | 2026-10-16 | また、現況の写真撮影、測量等の記録をした後に施工すること | [松契一般第259号 設計図書（PDF：3,598KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/259s.pdf>) |
 | 千葉県 | [松契一般第255号 松戸第4処理分区汚水枝線布設替工事（R8-1工区）（PDF：367KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/255.pdf>) | 千葉県松戸市 | 2026-10-16 | 2026-10-16 | 写真管理 写真撮影内容は目的を満足しているか | [松契一般第255号 設計図書（PDF：3,569KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/255s.pdf>) |
-| 千葉県 | [松契一般第254号 松戸駅西口高架下自転車駐車場管理棟解体工事（PDF：146KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/254.pdf>) | 千葉県松戸市 | 2026-10-16 | 2026-10-16 | 理人以外の検査とする)【工事完了後速やかに】報告1■工事写真(建築工事写真撮影基準に準拠)■1工事記録写真■2完成写真【工事完了後速やかに】写真帳写真帳11建1.2.4電1.2.4機1.2.4代表者■完成図PDF,CADデータCDもしくはDVD2建1.7.2電1.7.2機1.7.2□電子納品電子媒体電子媒体納品書CDも… | [松契一般第254号 設計図書（PDF：2,795KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/254s.pdf>) |
-| 千葉県 | [松契一般第253号 南花島三丁目排水整備工事（PDF：369KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/253.pdf>) | 千葉県松戸市 | 2026-10-16 | 2026-10-16 | 写真管理 写真撮影内容は目的を満足しているか | [松契一般第253号 設計図書（PDF：3,148KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/253s.pdf>) |
-| 千葉県 | [松契一般第257号 幸谷排水区雨水枝線工事(R7-1工区)に伴う家屋事後調査業務委託（PDF：353KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016itaku.files/257.pdf>) | 千葉県松戸市 | 2026-10-16 | 2026-10-16 | 家屋等の亀裂の状態、及び傾斜の程度等を工事着手前に測定器具等で調査し、写真撮影、スケッチ等をする | [松契一般第257号 設計図書（PDF：2,113KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016itaku.files/257s.pdf>) |
-| 千葉県 | [松契一般第256号 松戸第8処理分区汚水枝線工事(R7-1工区)他2件に伴う家屋事後調査業務委託（PDF：352KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016itaku.files/256.pdf>) | 千葉県松戸市 | 2026-10-16 | 2026-10-16 | 家屋等の亀裂の状態、及び傾斜の程度等を工事着手前に測定器具等で調査し、写真撮影、スケッチ等をする | [松契一般第256号 設計図書（PDF：1,502KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016itaku.files/256s.pdf>) |
-| 千葉県 | [船橋ふるさと応援寄附金管理等業務委託に関するプロポーザルの実施について](<https://www.city.funabashi.lg.jp/jigyou/nyusatsu/001/p150593_d/fil/zissiyoryo.pdf>) | 千葉県船橋市 | 2026-10-16 | 2026-12-22 | 必要に応じて受託者が返礼品提供事業者への取材や返礼品等の撮影、画像加工を行うこと | [仕様書（ＰＤＦ形式406キロバイト）](<https://www.city.funabashi.lg.jp/jigyou/nyusatsu/001/p150593_d/fil/shiyosyo.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

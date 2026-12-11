@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-10T19:08+09:00（収集時点）
+最終更新：2026-12-11T20:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県
 
-**234件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**235件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -20,6 +20,7 @@
 | 宮崎県 | [令和8年度広報用航空写真撮影業務委託に係る一般競争入札について](<https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/chotatsu/20260916094125.html>) | 宮崎県 | 2026-09-16 | 原文を確認 | 令和8年度広報用航空写真撮影業務委託に係る一般競争入札について | [入札説明書（PDF：105KB）](<https://www.pref.miyazaki.lg.jp/documents/112559/112559_20260916104237-1.pdf>) / [仕様書（PDF：39KB）](<https://www.pref.miyazaki.lg.jp/documents/112559/112559_20260916104305-1.pdf>) |
 | 鹿児島県 | [「令和8年度鹿児島県国民保護共同実動・図上訓練の撮影・録画・配信業務」に係る一般競争入札について](<https://www.pref.kagoshima.jp/aj01/documents/130491_20260915111211-1.pdf>) | 鹿児島県 | 2026-09-15 | 原文を確認 | 「令和8年度鹿児島県国民保護共同実動・図上訓練の撮影・録画・配信業務」に係る一般競争入札について | [仕様書（PDF：106KB）](<https://www.pref.kagoshima.jp/aj01/documents/130491_20260915111312-1.pdf>) |
 | 佐賀県 | [令和8年度 嬉野市行政番組制作業務に係る公募型プロポーザルの実施について](<https://www.city.ureshino.lg.jp/var/rev0/0049/4695/12612295343.pdf>) | 佐賀県嬉野市 | 2026-09-01 | 原文を確認 | 令和8年度 嬉野市行政番組制作業務に係る公募型プロポーザルの実施について | [令和8年度 嬉野市行政番組制作業務 仕様書](<https://www.city.ureshino.lg.jp/var/rev0/0049/4696/12612292658.pdf>) / [仕様書別表1](<https://www.city.ureshino.lg.jp/var/rev0/0049/4697/12612294028.pdf>) / [令和8年度 嬉野市行政番組制作業務プロポーザル実施要領](<https://www.city.ureshino.lg.jp/var/rev0/0049/4698/12612292121.pdf>) / [（様式2）仕様書等に関する質問表](<https://www.city.ureshino.lg.jp/var/rev0/0049/4701/12612292320.doc>) |
+| 福岡県 | [令和９１０年度 九州支社事務所管理補助業務 （令和8年12月10日）](<https://www.ur-net.go.jp/orders/kyushu/pdf/order_44635_3.pdf>) | 独立行政法人都市再生機構九州支社 | 2026-12-10 | 2027-02-12 | ハ 当機構の許可なく写真撮影は行わないこと | — |
 | 大分県 | [一般競争入札「令和9年度 大分市職員募集広報物品制作業務委託」（人事課）](<https://www.city.oita.oita.jp/o005/documents/koukokubun.pdf>) | 大分県大分市 | 2026-12-09 | 2026-12-22 | (3)パンフレット掲載内容等の更新(職員の新規取材及び写真撮影等)本市が指定する職員2名に対する新規インタビュー及び誌面に使用するポートレート等の写真撮影(撮影1日間)を行うこと | [仕様書（PDF：152KB）](<https://www.city.oita.oita.jp/o005/documents/shiyousho.pdf>) |
 | 福岡県 | [【入札公告】（令和7年災）招池災害復旧工事（2工区）](<https://www.city.fukutsu.lg.jp/material/files/group/12/20270128_koubo_koukoku.pdf>) | 福岡県福津市 | 2026-12-08 | 2027-01-21 | )により写真撮影する | [【入札説明書】招池災害復旧工事（2工区） (PDFファイル: 493.4KB)](<https://www.city.fukutsu.lg.jp/material/files/group/12/20270128_koubo_setsumei.pdf>) / [設計書（招池災害復旧工事2工区） (PDFファイル: 757.7KB)](<https://www.city.fukutsu.lg.jp/material/files/group/12/20270128_koubo_sekkei.pdf>) / [設計書（招池災害復旧工事2工区） (Excelファイル: 386.0KB)](<https://www.city.fukutsu.lg.jp/material/files/group/12/20270128_koubo_sekkei.xls>) / [仕様書、特記仕様書 (PDFファイル: 303.8KB)](<https://www.city.fukutsu.lg.jp/material/files/group/12/20270128_koubo_shiyou.pdf>) / [位置図（招池災害復旧工事2工区） (PDFファイル: 628.9KB)](<https://www.city.fukutsu.lg.jp/material/files/group/12/20270128_koubo_ichizu.pdf>) |
 | 鹿児島県 | [寺迫観音ヶ池線法面改良工事](<http://www.city.ichikikushikino.lg.jp/zaisei2/documents/2r801207koukoku.pdf>) | 鹿児島県いちき串木野市 | 2026-12-07 | 2026-12-21 | 条 工事写真1 請負者は工事の進行とともに請負者の負担において次の記録写真を撮影し、工事完成後監督職員へ提出しなければならない | [位置図（PDF](<http://www.city.ichikikushikino.lg.jp/zaisei2/documents/1r81207doui3itizu.pdf>) / [図面（PDF](<http://www.city.ichikikushikino.lg.jp/zaisei2/documents/2r81207doui3zumen.pdf>) / [数量計算書（PDF](<http://www.city.ichikikushikino.lg.jp/zaisei2/documents/3r81207doui3suryo.pdf>) / [特記仕様書（PDF](<http://www.city.ichikikushikino.lg.jp/zaisei2/documents/4r81207doui3tokki-s.pdf>) / [工事内訳書（PDF](<http://www.city.ichikikushikino.lg.jp/zaisei2/documents/6r81207doui3uchiwake.pdf>) |
@@ -115,6 +116,5 @@
 | 熊本県 | [【入札関係】熊本市立保育園19施設防犯カメラシステム構築業務委託に係る一般競争入札について](<https://www.city.kumamoto.jp/kiji00373038/3_73038_518911_up_qwx3nk8b.pdf>) | 熊本県熊本市 | 2026-09-29 | 原文を確認 | ・記録映像の再生中も映像記録が可能であること | [02\_仕様書（PDF：905.9キロバイト）](<https://www.city.kumamoto.jp/kiji00373038/3_73038_518912_up_zxx7py1k.pdf>) |
 | 熊本県 | [【入札関係】令和8年度（2026年度）熊本市地下水位観測機器更新業務委託に係る一般競争入札について](<https://www.city.kumamoto.jp/kiji00372938/3_72938_517861_up_v78rz00p.pdf>) | 熊本県熊本市 | 2026-09-28 | 原文を確認 | (1)業務概要書(2)写真帳作業の着手前・作業中・作業完了後の状況写真を撮影し、説明書きを付した写真帳として提出すること | [3.位置図（PDF：2.03メガバイト）](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_nk138o17.pdf>) / [4.図面（PDF：1.55メガバイト）](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_khsu214a.pdf>) / [5.仕様書（PDF：1018.3キロバイト）](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_1q8mtjmu.pdf>) |
 | 熊本県 | [【公募型プロポーザル】熊本市おでかけICカード一斉更新関係業務委託について](<https://www.city.kumamoto.jp/kiji00372948/3_72948_518755_up_lxtwbuwx.pdf>) | 熊本県熊本市 | 2026-09-28 | 2026-11-04 | 市ホームページ、公式動画配信媒体、説明会、特設窓口及びデジタルサイネージ等で利用できる形式とすること | [02-1 基本仕様書（PDF：1.43メガバイト）](<https://www.city.kumamoto.jp/kiji00372948/3_72948_518754_up_k7n4ytzs.pdf>) / [02-2 基本仕様書別紙（PDF：322.4キロバイト）](<https://www.city.kumamoto.jp/kiji00372948/3_72948_518753_up_q3s2xeim.pdf>) |
-| 熊本県 | [【入札関係】令和8年度（2026年度）熊本市地下水位観測機器更新業務委託に係る一般競争入札について](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_0d1wu0lv.pdf>) | 熊本県熊本市 | 2026-09-28 | 原文を確認 | (1)業務概要書(2)写真帳作業の着手前・作業中・作業完了後の状況写真を撮影し、説明書きを付した写真帳として提出すること | [3.位置図（PDF：2.03メガバイト）](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_nk138o17.pdf>) / [4.図面（PDF：1.55メガバイト）](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_khsu214a.pdf>) / [5.仕様書（PDF：1018.3キロバイト）](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_1q8mtjmu.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

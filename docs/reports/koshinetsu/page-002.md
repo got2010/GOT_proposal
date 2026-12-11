@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-10T19:08+09:00（収集時点）
+最終更新：2026-12-11T20:19+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**228件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**229件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 3
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 長野県 | [令和7年度 一般道路改良工事 市道 日影下川手1号線【土木一式工事Ｂ・Ｃ級（市内本店）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080929_1_koukoku.files/1_1_koukoku_hikagesimokawate1.pdf>) | 長野県伊那市 | 2026-09-29 | 2026-10-13 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [特記仕様書（PDF：158KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080929_1_koukoku.files/1_4_tokki_hikagesimokawate1.pdf>) / [工程表（PDF：24KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080929_1_koukoku.files/1_5_koutei_hikagesimokawate1.pdf>) / [位置図（PDF：7,589KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080929_1_koukoku.files/1_6_itizu_hikagesimokawate1.pdf>) / [図面（PDF：552KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080929_1_koukoku.files/1_7_zumen_hikagesimokawate1.pdf>) |
 | 長野県 | [（8.9.29公告）令和8年度 千曲市立戸倉保育園改築事業 機械設備工事(PDFファイル:331.4KB)](<https://www.city.chikuma.lg.jp/material/files/group/11/081027-01.pdf>) | 長野県千曲市 | 2026-09-29 | 原文を確認 | 、処分状況の写真(中間処理にあっては、中間処理状況の写真)及び日報工事写真撮影要領 ・着手前及び完成後の撮影部位は、同方向同位置とする | [図面等(PDFファイル:16MB)](<https://www.city.chikuma.lg.jp/material/files/group/11/081027-03.pdf>) |
 | 山梨県 | [令和8年10月9日一般競争入札予定（韮崎大村美術館既存空調設備更新工事）](<https://www.city.nirasaki.lg.jp/material/files/group/1/koukoku914.docx>) | 山梨県韮崎市 | 2026-09-28 | 2026-10-09 | また、処分施設への搬入時、運搬車両(ステッカー等)を写真撮影し、運搬経路図と共に監督員に提出すること | [現場説明書(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/gennbasetumisyo914.pdf>) / [設計書(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/sekkyosyo914.pdf>) / [設計書(Excel)](<https://www.city.nirasaki.lg.jp/material/files/group/1/sekkeisyo914.xlsx>) / [特記仕様書(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/tokkisiyousho914.pdf>) / [図面(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/zummen914.pdf>) |
 | 新潟県 | [4(556)室谷水道施設 浄水場電気設備等更新工事](<https://www.town.aga.niigata.jp/material/files/group/3/08-556.xls>) | 新潟県阿賀町 | 2026-09-28 | 2026-10-05 | 設機械を使用する場 合、現場代理人は施工現場において使用する建設機械の写真撮影を行い、監督職員に 提出するものとする | [4(556)設計図書 (PDFファイル: 3.9MB)](<https://www.town.aga.niigata.jp/material/files/group/3/0801008-556.pdf>) |
@@ -115,6 +116,5 @@
 | 長野県 | [令和8年度 国補 軽井沢オープンドアスクール改修工事](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10158.pdf>) | 長野県軽井沢町 | 2026-07-31 | 2026-08-25 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [金抜設計書 \[PDFファイル／876KB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10213.pdf>) / [現場説明事項・施工条件明示事項 \[PDFファイル／785KB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10214.pdf>) / [図面等 \[PDFファイル／22.95MB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10216.pdf>) |
 | 長野県 | [01\_20260731\_354\_koukoku.pdf](<https://www.city.nagano.nagano.jp/documents/24849/01_20260731_354_koukoku.pdf>) | 長野県長野市 | 2026-07-31 | 2026-08-28 | 注者は、C工程・RD工程の外業作業時において、作業状況が確認できる状況写真を撮影し、提出するものとする | [仕様書（PDF：340KB）](<https://www.city.nagano.nagano.jp/documents/24849/03_20260731_354_siyousyo.pdf>) / [位置図（PDF：1,692KB）](<https://www.city.nagano.nagano.jp/documents/24849/04_20260731_354_ichizu.pdf>) |
 | 長野県 | [（8.7.30公告）令和8年度 勤労者体育センター内壁等改修工事(PDFファイル:292.6KB)](<https://www.city.chikuma.lg.jp/material/files/group/11/080818-17.pdf>) | 長野県千曲市 | 2026-07-30 | 原文を確認 | 分状況の写真(中間処理にあっては、中間処理状況の写真)及び日報28工事写真撮影要領 ・着手前及び完成後の撮影部位は、同方向同位置とする | [図面等(PDFファイル:2.9MB)](<https://www.city.chikuma.lg.jp/material/files/group/11/080818-19.pdf>) |
-| 新潟県 | [1(431)町道新谷古岐線消雪パイプ更新工事](<https://www.town.aga.niigata.jp/material/files/group/3/08-431.xls>) | 新潟県阿賀町 | 2026-07-28 | 2026-08-03 | 設機械を使用する場合、現場代理人は施工現場において使用 する建設機械の写真撮影を行い、監督職員に提出するものとする | [1(431)設計図書 (PDFファイル: 6.0MB)](<https://www.town.aga.niigata.jp/material/files/group/3/0800806-431.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)
