@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-11T20:19+09:00（収集時点）
+最終更新：2026-12-12T20:41+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**229件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**230件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 3 / 3
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 長野県 | [（8.7.30公告）令和8年度 勤労者体育センター内壁等改修工事(PDFファイル:292.6KB)](<https://www.city.chikuma.lg.jp/material/files/group/11/080818-17.pdf>) | 長野県千曲市 | 2026-07-30 | 原文を確認 | 分状況の写真(中間処理にあっては、中間処理状況の写真)及び日報28工事写真撮影要領 ・着手前及び完成後の撮影部位は、同方向同位置とする | [図面等(PDFファイル:2.9MB)](<https://www.city.chikuma.lg.jp/material/files/group/11/080818-19.pdf>) |
 | 新潟県 | [1(431)町道新谷古岐線消雪パイプ更新工事](<https://www.town.aga.niigata.jp/material/files/group/3/08-431.xls>) | 新潟県阿賀町 | 2026-07-28 | 2026-08-03 | 設機械を使用する場合、現場代理人は施工現場において使用 する建設機械の写真撮影を行い、監督職員に提出するものとする | [1(431)設計図書 (PDFファイル: 6.0MB)](<https://www.town.aga.niigata.jp/material/files/group/3/0800806-431.pdf>) |
 | 長野県 | [1 上田古戦場公園多目的グラウンド クラブハウス建設工事](<https://www.city.ueda.nagano.jp/uploaded/attachment/84138.pdf>) | 長野県上田市 | 2026-07-28 | 2026-09-03 | 日誌へ記載するほか、点検内容等を別書面に記録し、実施状況の写真を撮影すること | [設計書 \[PDFファイル／791KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/84141.pdf>) / [設計図 \[PDFファイル／12.82MB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/84143.pdf>) |
 | 長野県 | [令和8年度 西春近南保育園屋根改修工事 実施設計業務委託【建築コンサルタント（一級・二級建築士2名以下）（市内本店）（一抜け方式2番）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_11_koukoku.files/11_1_koukoku_nisiharuminami_yane.pdf>) | 長野県伊那市 | 2026-07-28 | 2026-08-18 | (エ) 透視図作成(CG 着色パース、A3 判、外観〇面、内観〇面) (オ) 簡易な透視図作成(計画段階の確認用及び色決め用程度) (カ) 石綿含有調査 2箇所(分析:試料採取及び定性分析 6 物質) (キ) 窓枠シーリング材 PCB 含有検査(試料採取及び分析)〇箇所 (ク) 照明器具安定器、変圧器・コンデンサー P… | [特記仕様書（PDF：197KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_11_koukoku.files/11_3_siyou_nisiharuminami_yane.pdf>) / [業務委託に関する参考資料（PDF：70KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_11_koukoku.files/11_4_siryou_nisiharuminami_yane.pdf>) / [位置図（PDF：695KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_11_koukoku.files/11_5_itizu_nisiharuminami_yane.pdf>) / [図面（PDF：23,067KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080728_11_koukoku.files/11_6_zumen_nisiharuminami_yane.pdf>) |

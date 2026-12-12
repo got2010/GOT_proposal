@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-11T20:19+09:00（収集時点）
+最終更新：2026-12-12T20:41+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
 
-**293件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**294件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 3
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 兵庫県 | [【制限付一般競争入札】明石市立松が丘保育所、松陰保育所防犯設備ほか設置修繕（10月22日発注）](<https://www.city.akashi.lg.jp/documents/40536/20261021095809.pdf>) | 兵庫県明石市 | 2026-10-22 | 原文を確認 | 繕着手前に敷地内外(敷地内の既存建物、近接建物、道路等の構造物など)の写真撮影を行い、修繕完成時に現状復旧が行われているか確認すること | [仕様書（PDF：310KB）](<https://www.city.akashi.lg.jp/documents/40536/20261021100134.pdf>) / [特記仕様書（PDF：177KB）](<https://www.city.akashi.lg.jp/documents/40536/20261021100152.pdf>) |
 | 京都府 | [令和8年度 都市公園等遊具点検・修繕業務委託の入札者公募](<https://www.town.seika.kyoto.jp/material/files/group/17/01koukoku.pdf>) | 京都府精華町 | 2026-10-22 | 原文を確認 | 種 別 工 種写真管理項目撮影項目 撮影頻度着手前 着手前 全景 1枚/公園調査点検 劣化・基準判定 施設前 施設全景及びB、C、D判定箇所安全管理 安全管理 各種保安施設の設置状況1枚/各種類(業務内容)第4条 本業務の主任技術者は(一社)日本公園施設業協会認定の公園施設製品安全管理士の資格を有する者(以下「安全管理… | [3全体位置図 (PDFファイル: 1.1MB)](<https://www.town.seika.kyoto.jp/material/files/group/17/03itizu.pdf>) / [4点検総括表 (PDFファイル: 115.0KB)](<https://www.town.seika.kyoto.jp/material/files/group/17/4soukatu.pdf>) / [5概略図 (PDFファイル: 750.9KB)](<https://www.town.seika.kyoto.jp/material/files/group/17/5gairyakuzu.pdf>) / [6修繕箇所一覧表 (PDFファイル: 43.4KB)](<https://www.town.seika.kyoto.jp/material/files/group/17/6itiran.pdf>) / [7特記仕様書 (PDFファイル: 135.7KB)](<https://www.town.seika.kyoto.jp/material/files/group/17/7tokki.pdf>) |
 | 和歌山県 | [令和８年度 第６１号〜２ 交通流監視用カメラ更新等工事(県単)](<https://www.police.pref.wakayama.lg.jp/nyusatu/si-261021-61-2.pdf>) | 国家公安委員会（警察庁）和歌山県警察 | 2026-10-21 | 原文を確認 | 新設に関しては、撮影された映像をNTT回線を介して交通管制センターに送信できるようにLANケーブルの配線工事、必要機器の取付工事を行う | — |
 | 和歌山県 | [令和８年度 第６１号〜１ 交通流監視用カメラ更新等(機器製作)工事(県単)](<https://www.police.pref.wakayama.lg.jp/nyusatu/si-261021-61-1.pdf>) | 国家公安委員会（警察庁）和歌山県警察 | 2026-10-21 | 2026-10-29 | 新設、更新に係る機器製作を行うとともに、設置されたネットワークカメラで撮影した映像をNTT回線を介し、交通管制センターに送信できるよう必要な改修・設定を行う | — |
@@ -115,6 +116,5 @@
 | 兵庫県 | [オートコールシステム利用サービスの提供](<https://www.police.pref.hyogo.lg.jp/chotatu/kou_data/2026/B26090701.pdf>) | 国家公安委員会（警察庁）兵庫県警察 | 2026-09-07 | 2026-09-07 | 秘密に属する物件三 一号又は二号に掲げるものを基に、乙が作成(複製及び写真撮影を含む | — |
 | 兵庫県 | [建築コース用パーソナルコンピュータシステム導入整備一式](<https://web.pref.hyogo.lg.jp/sr06/monodai/pc.html>) | 兵庫県 | 2026-09-07 | 2026-09-11 | 容の履行が行われていることを証明する上で、必要な場合には作業工程ごとの写真を明確に撮影し、この履行完了後に提出すること | [入札公告（PDF：231KB）](<https://web.pref.hyogo.lg.jp/sr06/monodai/documents/1nyusatsukoukoku.pdf>) / [仕様書（PDF：320KB）](<https://web.pref.hyogo.lg.jp/sr06/monodai/documents/2shiyousyo.pdf>) / [入札説明書（PDF：292KB）](<https://web.pref.hyogo.lg.jp/sr06/monodai/documents/3setsumeisyo.pdf>) |
 | 兵庫県 | [【制限付一般競争入札】明石市立明石養護学校屋内運動場屋上防水改修修繕（9月4日発注）](<https://www.city.akashi.lg.jp/documents/40376/2026-yougo-3-011_koukoku.pdf>) | 兵庫県明石市 | 2026-09-04 | 原文を確認 | 場着手前に敷地内外(敷地内の既存建物、近接建物、道路等の構造物など)の写真撮影を行い、完成時に現状復旧が行われているか確認すること | [仕様書一式（PDF：154KB）](<https://www.city.akashi.lg.jp/documents/40376/2026-yougo-21-22-siyousho.pdf>) |
-| 兵庫県 | [【制限付一般競争入札】明石市立大久保南小学校屋内運動場2階屋上防水改修修繕（9月4日発注）](<https://www.city.akashi.lg.jp/documents/40342/2026-minamisho-3-011_koukoku.pdf>) | 兵庫県明石市 | 2026-09-04 | 原文を確認 | 場着手前に敷地内外(敷地内の既存建物、近接建物、道路等の構造物など)の写真撮影を行い、完成時に現状復旧が行われているか確認すること | [仕様書一式（PDF：162KB）](<https://www.city.akashi.lg.jp/documents/40342/2026-minamisho-21-22-siyousho.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

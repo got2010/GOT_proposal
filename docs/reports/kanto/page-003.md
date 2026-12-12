@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-11T20:19+09:00（収集時点）
+最終更新：2026-12-12T20:41+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**628件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**634件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 3 / 7
 
@@ -16,6 +16,12 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 茨城県 | [(RE-9865)ITER水平ランチャーミラーモジュールの深穴加工試験【掲載期間:2026-10-16～2026-11-05】](<https://www.qst.go.jp/uploaded/attachment/53535.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-10-16 | 原文を確認 | (4)QSTが立会にあたり現場の写真撮影の必要性を認めた場合は、受注者の許可の下に、QSTが撮影できることとする | [仕様書 \[PDFファイル／1.91MB\]](<https://www.qst.go.jp/uploaded/attachment/53536.pdf>) |
+| 茨城県 | [（RE-10398）ITER水平ランチャー用CuCrZr-IG材の製作【掲載期間：2026-10-16～2026-11-05】](<https://www.qst.go.jp/uploaded/attachment/53574.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門那珂核融合研究所 | 2026-10-16 | 原文を確認 | 入法の促進.. 81.16 輸出入について.. 81.17 製造作業の記録映像について.. 81.18 特記事項.. 82. 技術仕様.92.1 品質計画書、製造検査計画書及び製造工程説明書.. 92.2 製作に関わる技術仕様.. 92.3 試験検査に関する事項.. 92.3.1 試験検査要領書.. 92.3.2 材料… | [仕様書 \[PDFファイル／2.44MB\]](<https://www.qst.go.jp/uploaded/attachment/53575.pdf>) |
+| 茨城県 | [【電子入札】【電子契約】光学顕微鏡の購入](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01426.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-10-16 | 原文を確認 | ただし、コピーや写真撮影等の行為は禁止する | — |
+| 茨城県 | [【電子入札】【電子契約】モックアップ試験棟Ａ他屋外受変電設備点検作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C04258.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-10-16 | 2026-11-27 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
+| 千葉県 | [松契一般第259号 市内一円安全施設工事（安全施設）（PDF：366KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/259.pdf>) | 千葉県松戸市 | 2026-10-16 | 2026-10-16 | また、現況の写真撮影、測量等の記録をした後に施工すること | [松契一般第259号 設計図書（PDF：3,598KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/259s.pdf>) |
+| 千葉県 | [松契一般第255号 松戸第4処理分区汚水枝線布設替工事（R8-1工区）（PDF：367KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/255.pdf>) | 千葉県松戸市 | 2026-10-16 | 2026-10-16 | 写真管理 写真撮影内容は目的を満足しているか | [松契一般第255号 設計図書（PDF：3,569KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/255s.pdf>) |
 | 千葉県 | [松契一般第254号 松戸駅西口高架下自転車駐車場管理棟解体工事（PDF：146KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/254.pdf>) | 千葉県松戸市 | 2026-10-16 | 2026-10-16 | 理人以外の検査とする)【工事完了後速やかに】報告1■工事写真(建築工事写真撮影基準に準拠)■1工事記録写真■2完成写真【工事完了後速やかに】写真帳写真帳11建1.2.4電1.2.4機1.2.4代表者■完成図PDF,CADデータCDもしくはDVD2建1.7.2電1.7.2機1.7.2□電子納品電子媒体電子媒体納品書CDも… | [松契一般第254号 設計図書（PDF：2,795KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/254s.pdf>) |
 | 千葉県 | [松契一般第253号 南花島三丁目排水整備工事（PDF：369KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/253.pdf>) | 千葉県松戸市 | 2026-10-16 | 2026-10-16 | 写真管理 写真撮影内容は目的を満足しているか | [松契一般第253号 設計図書（PDF：3,148KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016kouji.files/253s.pdf>) |
 | 千葉県 | [松契一般第257号 幸谷排水区雨水枝線工事(R7-1工区)に伴う家屋事後調査業務委託（PDF：353KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016itaku.files/257.pdf>) | 千葉県松戸市 | 2026-10-16 | 2026-10-16 | 家屋等の亀裂の状態、及び傾斜の程度等を工事着手前に測定器具等で調査し、写真撮影、スケッチ等をする | [松契一般第257号 設計図書（PDF：2,113KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1016itaku.files/257s.pdf>) |
@@ -110,11 +116,5 @@
 | 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（中山駅前ハイツ団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44059_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（神奈川地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19026KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44059_3.pdf>) / [仕様書\[18933KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44059_4.pdf>) |
 | 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（新山下ベイシティ団地他２団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44061_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（神奈川地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19150KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44061_3.pdf>) / [仕様書\[21486KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44061_4.pdf>) |
 | 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（横浜ヴェールタワー他４団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44062_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（神奈川地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19249KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44062_3.pdf>) / [仕様書\[21119KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44062_4.pdf>) |
-| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（井土ヶ谷東団地他１団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44063_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（神奈川地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19064KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44063_3.pdf>) / [仕様書\[19675KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44063_4.pdf>) |
-| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（蒔田団地他４団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44064_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（神奈川地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19209KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44064_3.pdf>) / [仕様書\[24181KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44064_4.pdf>) |
-| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（磯子三丁目団地他２団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44071_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（神奈川地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[18915KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44071_3.pdf>) / [仕様書\[21056KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44071_4.pdf>) |
-| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（金沢シーサイドタウン並木二丁目団地他２団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44072_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（神奈川地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[18966KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44072_3.pdf>) / [仕様書\[20533KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44072_4.pdf>) |
-| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（金沢文庫第一団地他１団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44073_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（神奈川地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[18874KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44073_3.pdf>) / [仕様書\[19207KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44073_4.pdf>) |
-| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（コンフォール横須賀本町団地他１団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44074_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（神奈川地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[18936KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44074_3.pdf>) / [仕様書\[20062KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44074_4.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-002.md) ｜ [次の100件](page-004.md)

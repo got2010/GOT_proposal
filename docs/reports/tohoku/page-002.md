@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-11T20:19+09:00（収集時点）
+最終更新：2026-12-12T20:41+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：青森県 岩手県 宮城県 秋田県 山形県 福島県
 
-**334件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**335件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 4
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 青森県 | [8626.zip](<https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/8626.zip>) | 青森県南部町 | 2026-10-16 | 2026-11-05 | 小黒板情報の電子的記入受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | — |
 | 宮城県 | [令和９～１１年度 やすらぎパークとみや施設総合管理業務](<https://www.tomiya-city.miyagi.jp/uploads/pdf/4724257cde794f481ca8cd70518b68e8009eb5e9.pdf>) | 宮城県富谷市 | 2026-10-14 | 原文を確認 | 15.完成写真 ・ 作成しない ※ 作成する 宮城県建築工事写真撮影要領により,完成届に添付する完成写真とは※カラー・白黒※Lサイズ・2L・六切り※宮城県写真撮影箇所数撮影要領の完成写真程度・ 箇所 枚 (台紙寸法323×270程度)・フリーアルバムポケット式程度※工事用アルバムA4版提出様式 部 数※1部・ 部 保険… | [仕様書](<https://www.tomiya-city.miyagi.jp/uploads/pdf/7cbefde31b035926048c177d82aeebafecfb7469.pdf>) |
 | 宮城県 | [入札公告（令和8年度 松くい虫被害木伐倒業務（不伐の森））](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31272.pdf>) | 宮城県白石市 | 2026-10-14 | 2026-10-28 | 項(1) 事業地の全景及び部分、その他必要箇所を事業着手前と完了直後に写真撮影し、その写真を明確にするため、次の事項を記入した小黒板を写し込むようにする | [【仕様書】令和8年度 松くい虫被害木伐倒業務（不伐の森） \[PDFファイル／494KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31265.pdf>) / [【入札参加資格承認申請ほか】令和8年度 松くい虫被害木伐倒業務（不伐の森） \[PDFファイル／78KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31266.pdf>) / [【入札参加資格承認申請ほか】令和8年度 松くい虫被害木伐倒業務（不伐の森） \[Wordファイル／16KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31267.docx>) |
 | 宮城県 | [入札公告（令和8年度 松くい虫防除第2号総合補助金樹幹注入事業）](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31256.pdf>) | 宮城県白石市 | 2026-10-14 | 2026-10-28 | 6 施工写真は次のとおり撮影し、アルバム等に整理すること | [【仕様書】令和8年度 松くい虫防除第2号総合補助金樹幹注入事業 \[PDFファイル／522KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31262.pdf>) / [【入札参加資格承認申請ほか】令和8年度 松くい虫防除第2号総合補助金樹幹注入事業 \[PDFファイル／79KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31259.pdf>) / [【入札参加資格承認申請ほか】令和8年度 松くい虫防除第2号総合補助金樹幹注入事業 \[Wordファイル／29KB\]](<https://www.city.shiroishi.miyagi.jp/uploaded/attachment/31260.docx>) |
@@ -115,6 +116,5 @@
 | 青森県 | [相内処理区管路施設調査業務](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8hi.k063.pdf>) | 青森県五所川原市 | 2026-09-02 | 2026-09-09 | 13.作業記録写真受注者は、次の各項に従って、巡視または調査記録写真を撮影し、作業完了時には、工種ごとで工程順に編集したものを、巡視または調査記録写真帳に整理し、完了届に添付して監督員に提出すること | [縦覧資料](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8hi.j063.zip>) |
 | 山形県 | [9月1公告（電気AB）格付指定型一般競争入札の公告について 工事名：赤川河川緑地照明灯整備工事](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20260901koukoku1.files/20260901koukoku1-1.pdf>) | 山形県鶴岡市 | 2026-09-01 | 原文を確認 | (3) 緊急巡回にあたっては、写真撮影をし、日時及びその状況を記録しておくものとする | [閲覧図書 （PDF：1,908KB）](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20260901koukoku1.files/20260901koukoku1-2.pdf>) |
 | 宮城県 | [令７−依・学環・交 小中学校ＬＥＤ化工事（月見ケ丘小学校、玉川中学校）](<https://www.city.shiogama.miyagi.jp/uploaded/life/58379_149025_misc.pdf>) | 宮城県塩竃市 | 2026-09-01 | 2026-09-03 | 物一式のとりこわし工事に適用とし,機器等の改修工事は適用外※ 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部監修 令和5年版) 及び工事写真撮影ガイドブック&lt;電気設備工事編&gt; (国土交通省大臣官房庁営繕部監修 令和5年版)(令和7年4月1日版)白焼縮小製本A3版二つ折りうち1部は設備課保管2部CD2枚(電子データ)… | [設計書一式 \[その他のファイル／2.07MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/58379_149023_misc.zip>) |
-| 宮城県 | [令８−防安・交 下水道管路耐震化に伴う基礎調査業務委託](<https://www.city.shiogama.miyagi.jp/uploaded/life/58381_149033_misc.pdf>) | 宮城県塩竃市 | 2026-09-01 | 2026-09-03 | 全天球カメラおよび全方位照射型照明を使用してマンホール内部の画像または映像を撮影し,点検を行うものである | [設計書一式 \[その他のファイル／10.14MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/58381_149031_misc.zip>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

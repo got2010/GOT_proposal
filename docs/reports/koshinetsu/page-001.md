@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-11T20:19+09:00（収集時点）
+最終更新：2026-12-12T20:41+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**229件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**230件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 新潟県 | [3(714)画像診断システム機器購入（鹿瀬診療所）](<https://www.town.aga.niigata.jp/material/files/group/3/08-714.xls>) | 新潟県阿賀町 | 2026-12-11 | 原文を確認 | # 1-3-8 既設の画像処理ユニットに保管された画像データ(一般撮影・内視鏡・超音波)の移行を行うこと | [3(714)設計図書 (PDFファイル: 163.3KB)](<https://www.town.aga.niigata.jp/material/files/group/3/0801217-714.pdf>) |
 | 新潟県 | [9時30分 松くい虫被害木伐倒駆除（くん蒸）業務委託（12月分） (圧縮ファイル: 2.6MB)](<https://www.town.seiro.niigata.jp/material/files/group/6/20261222_1.zip>) | 新潟県聖籠町 | 2026-12-10 | 2026-12-21 | )を伐根に再設置し、写真を撮影し記録整備すること | — |
 | 新潟県 | [令和８年度 民有林造林事業（衛生伐） 伐倒駆除・くん蒸業務委託（その８）（PDF：293KB）](<https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/253_koukoku_2026.pdf>) | 新潟県胎内市 | 2026-12-09 | 原文を確認 | )を伐根に再設置し、写真を撮影し記録整備すること | [設計図書（PDF：3,263KB）](<https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/253_sekkeitosyo_2026.pdf>) |
 | 新潟県 | [令和８年度 民有林造林事業（衛生伐） 伐倒駆除・くん蒸業務委託（その７）（PDF：293KB）](<https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/252_koukoku_2026.pdf>) | 新潟県胎内市 | 2026-12-09 | 原文を確認 | )を伐根に再設置し、写真を撮影し記録整備すること | [設計図書（PDF：6,582KB）](<https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/252_sekkeitosyo_2026.pdf>) |
@@ -115,6 +116,5 @@
 | 新潟県 | [1(585)津川湊町駐車場整備工事](<https://www.town.aga.niigata.jp/material/files/group/3/08-585.xls>) | 新潟県阿賀町 | 2026-10-05 | 2026-10-13 | 設機械を使用する場合、現場代理人は施工現場において使用 する建設機械の写真撮影を行い、監督職員に提出するものとする | [1(585)設計図書 (PDFファイル: 3.9MB)](<https://www.town.aga.niigata.jp/material/files/group/3/0801015-585.pdf>) |
 | 長野県 | [下八重原消火栓設置工事(掲載日:令和8年10月2日)](<https://www.city.tomi.nagano.jp/file/186300.pdf>) | 長野県東御市 | 2026-10-02 | 2026-10-16 | 事記録写真(1) 請負者は、工事着手に先立ち、「施行計画書 工事記録,写真撮影計画書」を作成し、係員に提出すること | [電子入札案件に紙入札により参加する場合の注意事項(pdf 129 kb)](<https://www.city.tomi.nagano.jp/file/183935.pdf>) / [02【特記仕様書】下八重原消火栓設置工事(pdf 176 kb)](<https://www.city.tomi.nagano.jp/file/186295.pdf>) / [04【図面】下八重原消火栓設置工事(pdf 30 kb)](<https://www.city.tomi.nagano.jp/file/186297.pdf>) / [05【公表単価一覧表】下八重原消火栓設置工事(pdf 40 kb)](<https://www.city.tomi.nagano.jp/file/186298.pdf>) / [06【金抜設計書】下八重原消火栓設置工事(pdf 121 kb)](<https://www.city.tomi.nagano.jp/file/186299.pdf>) |
 | 長野県 | [社会資本整備総合交付金事業 東御中央公園北側トイレ改修第１期工事(掲載日:令和8年10月2日)](<https://www.city.tomi.nagano.jp/file/186292.pdf>) | 長野県東御市 | 2026-10-02 | 2026-10-16 | 火上主要な間仕切りを貫通する場合の施工状況について、貫通個所の両面から写真撮影し、工事写真として提出する | [電子入札案件に紙入札により参加する場合の注意事項(pdf 129 kb)](<https://www.city.tomi.nagano.jp/file/183935.pdf>) / [01【金抜設計書】社会資本整備総合交付金事業 東御中央公園北側トイレ改修第１期工事(pdf 391 kb)](<https://www.city.tomi.nagano.jp/file/186290.pdf>) / [02【実施設計図】社会資本整備総合交付金事業 東御中央公園北側トイレ改修第１期工事(pdf 10,876 kb)](<https://www.city.tomi.nagano.jp/file/186291.pdf>) |
-| 長野県 | [東御市防災倉庫新築工事(掲載日:令和8年9月18日)](<https://www.city.tomi.nagano.jp/file/186303.pdf>) | 長野県東御市 | 2026-09-30 | 2026-10-08 | 般 共 通 事 項建設工事公衆災害防止対策要綱 (令和元年)営繕工事写真撮影要領 (令和5年)建築工事標準詳細図 (令和7年)建築工事安全施工技術指針 (令和7年)公共建築改修工事標準仕様書(建築工事編) (令和4年度版)建築物解体工事共通仕様書 (令和4年)公共建築木造工事標準仕様書 (令和4年)デジタル工事写真の小… | [53\_【入札公告】東御市防災倉庫新築工事(pdf 135 kb)](<https://www.city.tomi.nagano.jp/file/186152.pdf>) / [電子入札案件に紙入札により参加する場合の注意事項(pdf 129 kb)](<https://www.city.tomi.nagano.jp/file/183935.pdf>) / [01【案内図】東御市防災倉庫新築工事(pdf 348 kb)](<https://www.city.tomi.nagano.jp/file/186147.pdf>) / [02【金抜設計書】東御市防災倉庫新築工事\_訂正後(pdf 192 kb)](<https://www.city.tomi.nagano.jp/file/186302.pdf>) / [02【金抜設計書】東御市防災倉庫新築工事(xlsx 270 kb)](<https://www.city.tomi.nagano.jp/file/186149.xlsx>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

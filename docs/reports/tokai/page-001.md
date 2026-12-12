@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-11T20:19+09:00（収集時点）
+最終更新：2026-12-12T20:41+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：岐阜県 静岡県 愛知県 三重県
 
-**140件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**143件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 2
 
@@ -19,6 +19,9 @@
 | 岐阜県 | [令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告](<https://www.pref.gifu.lg.jp/uploaded/life/516685_2972474_misc.pdf>) | 岐阜県 | 2026-09-09 | 2026-09-18 | 令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告 | — |
 | 岐阜県 | [令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告](<https://www.pref.gifu.lg.jp/uploaded/life/516416_2970143_misc.pdf>) | 岐阜県 | 2026-09-07 | 2026-09-18 | 令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告 | — |
 | 静岡県 | [R8年度熱海市・三島市・函南町航空写真共同撮影業務委託](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-kokoku.pdf>) | 静岡県熱海市 | 2026-08-13 | 原文を確認 | R8年度熱海市・三島市・函南町航空写真共同撮影業務委託 | [設計書 （PDF 228.3KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-sekkei1.pdf>) / [仕様書 （PDF 319.9KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou1.pdf>) / [仕様書別添1 （PDF 490.6KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou2.pdf>) / [仕様書別添2 （PDF 563.5KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou3.pdf>) / [仕様書別添3 （PDF 5.6MB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou4.pdf>) |
+| 岐阜県 | [下水委第18号](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4837/20261211_gesuii18_06koukoku.pdf>) | 岐阜県海津市 | 2026-12-11 | 2026-12-17 | 12. 調査記録写真受注者は、次の各項に従って、調査記録写真を撮影し、調査完了時には、工種ごと工程順に編集したものを調査記録写真帳に整理し、報告書(第3章「3.報告書」による | [標準仕様書 (PDF形式、331.88KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4837/20261211_gesuii18_03hyoujunsiyou.pdf>) / [特記仕様書 (PDF形式、124.57KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4837/20261211_gesuii18_04tokkisiyou.pdf>) / [点検調査計画図 (PDF形式、3.14MB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4837/20261211_gesuii18_05keikakuzu.pdf>) / [仕様書 (エクセル形式、139.13KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4837/20261211_gesuii18_01siyousho.xlsx>) |
+| 岐阜県 | [建工第50号](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_kenkou50_06koukoku.pdf>) | 岐阜県海津市 | 2026-12-11 | 2026-12-23 | ち込み長の確認および品質管理のため、打ち込み開始から完了までを連続して動画撮影すること | [図面 (PDF形式、1003.77KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_kenkou50_05zumen.pdf>) / [位置図 (PDF形式、771.18KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_kenkou50_03itizu.pdf>) |
+| 岐阜県 | [市工第5号](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_sikou5_05koukoku.pdf>) | 岐阜県海津市 | 2026-12-11 | 2026-12-23 | 臣官房官庁営繕部監修 改訂(最新)版」 による ●19 工事写真(2)写真はカラーで撮影 | [仕様書 (PDF形式、430.79KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_sikou5_03siyousho.pdf>) / [図面 (PDF形式、292.47KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_sikou5_04zumen.pdf>) / [設計書 (エクセル形式、39.50KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_sikou5_01sekkeisho.xlsx>) |
 | 静岡県 | [令和8年度 磐田市配水池清掃点検業務委託 入札](<https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/015/952/R63001suidou_tenken/1210koukoku.pdf>) | 静岡県磐田市 | 2026-12-10 | 2026-12-16 | 2 写真撮影を必須とする項目A 資機材の消毒状況B 配水池内の清掃前、清掃中、清掃後の状態C 配水池内の底面、壁面、天井面及び内部付帯設備の劣化、損傷、異常D 作業の状況(着工前、安全対策・吸込み防止措置状況、消毒時、潜水作業状況、清掃前、清掃中、清掃後、排出水等)3 安全対策の状況4 映像記録清掃及び点検状況を水中動… | [仕様書 （PDF 4.9MB）](<https://www.city.iwata.shizuoka.jp/_res/projects/default_project/_page_/001/015/952/R63001suidou_tenken/1210siyousyo.pdf>) |
 | 岐阜県 | [令和８年度 市道108号線他2路線舗装修繕工事](<https://www.city.kani.lg.jp/secure/30649/1-115koukoku.pdf>) | 岐阜県可児市 | 2026-12-09 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 1705KB)](<https://www.city.kani.lg.jp/secure/30649/1-115siyousyo.pdf>) |
 | 岐阜県 | [令和8年度 市道3107号線舗装修繕工事](<https://www.city.kani.lg.jp/secure/30648/1-114koukoku.pdf>) | 岐阜県可児市 | 2026-12-09 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 1165KB)](<https://www.city.kani.lg.jp/secure/30648/1-114siyousyo.pdf>) |
@@ -113,8 +116,5 @@
 | 三重県 | [電気電子工学科棟照明器具改修工事](<https://www.suzuka-ct.ac.jp/uploads/2026/08/a5f9506d6be4d21d222be3b711122cae.pdf>) | 独立行政法人国立高等専門学校機構鈴鹿工業高等専門学校 | 2026-08-26 | 2026-09-11 | - 24 -なお,本項に規定していない事項は「工事写真撮影要領(文部科学省大臣官房文教施設企画・防災部参事官)」に準ずる | — |
 | 岐阜県 | [第２低区系基幹管路（第２低区配水場～長洞ポンプ場）舗装復旧工事](<https://www.city.kani.lg.jp/secure/30404/1-75koukoku.pdf>) | 岐阜県可児市 | 2026-08-26 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 1614KB)](<https://www.city.kani.lg.jp/secure/30404/1-75siyousyo.pdf>) |
 | 岐阜県 | [令和８年度 市道58号線舗装修繕工事](<https://www.city.kani.lg.jp/secure/30403/1-74koukoku.pdf>) | 岐阜県可児市 | 2026-08-26 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 2717KB)](<https://www.city.kani.lg.jp/secure/30403/1-74siyousyo.pdf>) |
-| 岐阜県 | [令和８年度 市道7023号線道路側溝改修工事](<https://www.city.kani.lg.jp/secure/30402/1-73koukoku.pdf>) | 岐阜県可児市 | 2026-08-26 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 1696KB)](<https://www.city.kani.lg.jp/secure/30402/1-73siyousyo.pdf>) |
-| 岐阜県 | [令和８年度 第二尻毛橋補修工事](<https://www.city.kani.lg.jp/secure/30401/1-72koukoku.pdf>) | 岐阜県可児市 | 2026-08-26 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 3239KB)](<https://www.city.kani.lg.jp/secure/30401/1-72siyousyo.pdf>) |
-| 岐阜県 | [令和８年度 第二大脇橋補修工事](<https://www.city.kani.lg.jp/secure/30400/1-71koukoku.pdf>) | 岐阜県可児市 | 2026-08-26 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 1483KB)](<https://www.city.kani.lg.jp/secure/30400/1-71siyousyo.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)
