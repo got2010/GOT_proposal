@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-14T18:49+09:00（収集時点）
+最終更新：2026-12-16T00:54+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**634件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**637件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 7
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 千葉県 | [松契一般第321号 松戸市立東部小学校エレベーター設置機械設備工事（PDF：370KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji1w.files/321.pdf>) | 千葉県松戸市 | 2026-11-20 | 2026-11-20 | 〇全空気方式●工事写真@ 国土交通省大臣官房官庁営繕部制定の「営繕工事写真撮影要領(令和5年版)」による | [松契一般第321号 設計図書（PDF：7,432KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji1w.files/321s.pdf>) |
+| 千葉県 | [松契一般第320号 二ツ木排水区雨水枝線工事(R8-1工区)（PDF：366KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji1w.files/320.pdf>) | 千葉県松戸市 | 2026-11-20 | 2026-11-20 | 写真管理 写真撮影内容は目的を満足しているか | [松契一般第320号 設計図書（PDF：3,096KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji1w.files/320s.PDF>) |
+| 千葉県 | [松契一般第319号 松戸市立東部小学校エレベーター設置電気設備工事（PDF：366KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji1w.files/319.pdf>) | 千葉県松戸市 | 2026-11-20 | 2026-11-20 | における2の(2)手すり 国土交通省大臣官房官庁営繕部制定の「営繕工事写真撮影要領(最新版)」及び官公署等への手続 ているものは、証明となる資料等の提出を省略することができる | [松契一般第319号 設計図書（PDF：7,780KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji1w.files/319s.pdf>) |
 | 千葉県 | [松契一般第322号 路面下空洞調査業務委託（PDF：354KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120sokuryou.files/322.pdf>) | 千葉県松戸市 | 2026-11-20 | 2026-11-20 | 、舗装種別、埋設物有無、埋設物の種類(5)位置図(異常位置・進行方向・写真撮影方向を記載したもの)(6)写真(前方・左方・右方の周囲状況を撮影したもの)(7)写真(異常箇所付近を撮影したものに、空洞規模を記載したもの)(8)オフセット図(異常箇所の位置について、引照点(構造物等)からのオフセット距離を記載したもの | [松契一般第322号 設計図書（PDF：4,885KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120sokuryou.files/322s.pdf>) |
 | 千葉県 | [松契一般第326号 新松戸中継ポンプ場耐水化工事（PDF：374KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji2w.files/326.pdf>) | 千葉県松戸市 | 2026-11-20 | 2026-11-20 | 3. 工事写真帳(1) 現地及び工場における写真を工程ごとに撮影すること | [松契一般第326号 設計図書（PDF：5,581KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji2w.files/326s.pdf>) |
 | 東京都 | [江東区男女共同参画等学習講座運営業務委託に係る公募型プロポーザルの実施について](<https://www.city.koto.lg.jp/055201/documents/01_jissiyouryo.pdf>) | 東京都江東区 | 2026-11-19 | 2027-01-18 | ウ 講座終了の挨拶エ 講座記録写真の撮影4 講座終了後ア 講師と次回の打合せ(必要に応じて実施)イ 受講者数の集計ウ アンケートその他区の指定する書類等の回収、集計エ 会場の片付け、原状回復、使用物品の点検・収納(11)実施報告の作成及び報告受託者は、講座等の実施結果について実施報告書を作成し、調整会議において報告する… | [仕様書（PDF：446KB）（別ウィンドウで開きます）](<https://www.city.koto.lg.jp/055201/documents/02_siyosyo.pdf>) |
@@ -113,8 +116,5 @@
 | 茨城県 | [消防本部東消防署新築工事](<https://www.city.kasumigaura.lg.jp/data/doc/1792393610_doc_203_0.pdf>) | 茨城県かすみがうら市 | 2026-10-19 | 2026-11-18 | 工事写真の撮影方法は、国土交通省大臣官房官庁営繕部監修「営繕工事写真撮影要領(令和5年版)による工事写真撮影ガイドブック 機械設備工事編 令和5年版」を参考とする | [いばらき電子入札](<https://ebid.cals-ibaraki.lg.jp/CALS/Accepter/index.jsp>) / [システム](<https://ebid.cals-ibaraki.lg.jp/CALS/Accepter/index.jsp>) / [意匠図](<https://www.city.kasumigaura.lg.jp/data/doc/1792054676_doc_203_0.pdf>) / [構造図](<https://www.city.kasumigaura.lg.jp/data/doc/1792054679_doc_203_0.pdf>) / [電気設備図](<https://www.city.kasumigaura.lg.jp/data/doc/1792054684_doc_203_0.pdf>) |
 | 茨城県 | [【電子入札】【電子契約】情報交流棟北ウイング地階電気室東側扉改修工事](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C03938.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-10-19 | 2026-11-17 | c 工事写真 1部原則として国土交通省大臣官房官庁営繕部監修「営繕工事写真撮影要領」の最新版に従い撮影及び整理を行うものとする | — |
 | 茨城県 | [【電子入札】【電子契約】圧空設備分解整備作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C03994.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-10-19 | 2026-12-11 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
-| 茨城県 | [茨城県議会議員一般選挙ポスター掲示板設置・撤去業務委託](<https://www.city.kasumigaura.lg.jp/data/doc/1792029714_doc_203_0.pdf>) | 茨城県かすみがうら市 | 2026-10-16 | 2026-11-06 | 11. 写真撮影及び提出書類(1)各設置箇所について設置前、設置後、固定状況、撤去後の写真を撮影すること | [仕様書](<https://www.city.kasumigaura.lg.jp/data/doc/1792029719_doc_203_0.pdf>) |
-| 茨城県 | [消防本部東消防署新築工事](<https://www.city.kasumigaura.lg.jp/data/doc/1792054659_doc_203_0.pdf>) | 茨城県かすみがうら市 | 2026-10-16 | 2026-11-18 | 工事写真の撮影方法は、国土交通省大臣官房官庁営繕部監修「営繕工事写真撮影要領(令和5年版)による工事写真撮影ガイドブック 機械設備工事編 令和5年版」を参考とする | [いばらき電子入札](<https://ebid.cals-ibaraki.lg.jp/CALS/Accepter/index.jsp>) / [システム](<https://ebid.cals-ibaraki.lg.jp/CALS/Accepter/index.jsp>) / [意匠図](<https://www.city.kasumigaura.lg.jp/data/doc/1792054676_doc_203_0.pdf>) / [構造図](<https://www.city.kasumigaura.lg.jp/data/doc/1792054679_doc_203_0.pdf>) / [電気設備図](<https://www.city.kasumigaura.lg.jp/data/doc/1792054684_doc_203_0.pdf>) |
-| 茨城県 | [消防本部西消防署新築工事](<https://www.city.kasumigaura.lg.jp/data/doc/1792031933_doc_203_0.pdf>) | 茨城県かすみがうら市 | 2026-10-16 | 2026-11-18 | 工事写真の撮影方法は、国土交通省大臣官房官庁営繕部監修「営繕工事写真撮影要領(令和5年版)による工事写真撮影ガイドブック 機械設備工事編 令和5年版」を参考とする | [いばらき電子入札](<https://ebid.cals-ibaraki.lg.jp/CALS/Accepter/index.jsp>) / [システム](<https://ebid.cals-ibaraki.lg.jp/CALS/Accepter/index.jsp>) / [意匠図【消防本部】](<https://www.city.kasumigaura.lg.jp/data/doc/1792053562_doc_203_0.pdf>) / [意匠図【西消防署】](<https://www.city.kasumigaura.lg.jp/data/doc/1792053566_doc_203_0.pdf>) / [意匠図【訓練塔】](<https://www.city.kasumigaura.lg.jp/data/doc/1792053571_doc_203_0.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

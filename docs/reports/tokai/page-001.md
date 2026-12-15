@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-14T18:49+09:00（収集時点）
+最終更新：2026-12-16T00:54+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：岐阜県 静岡県 愛知県 三重県
 
-**143件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**145件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 2
 
@@ -19,6 +19,8 @@
 | 岐阜県 | [令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告](<https://www.pref.gifu.lg.jp/uploaded/life/516685_2972474_misc.pdf>) | 岐阜県 | 2026-09-09 | 2026-09-18 | 令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告 | — |
 | 岐阜県 | [令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告](<https://www.pref.gifu.lg.jp/uploaded/life/516416_2970143_misc.pdf>) | 岐阜県 | 2026-09-07 | 2026-09-18 | 令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告 | — |
 | 静岡県 | [R8年度熱海市・三島市・函南町航空写真共同撮影業務委託](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-kokoku.pdf>) | 静岡県熱海市 | 2026-08-13 | 原文を確認 | R8年度熱海市・三島市・函南町航空写真共同撮影業務委託 | [設計書 （PDF 228.3KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-sekkei1.pdf>) / [仕様書 （PDF 319.9KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou1.pdf>) / [仕様書別添1 （PDF 490.6KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou2.pdf>) / [仕様書別添2 （PDF 563.5KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou3.pdf>) / [仕様書別添3 （PDF 5.6MB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou4.pdf>) |
+| 岐阜県 | [08森生第124号高山市久々野クリーンセンターごみ焼却施設解体撤去工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei124.pdf>) | 岐阜県高山市 | 2026-12-14 | 2027-02-02 | 6) 廃材搬出時および受入場所等の写真を撮影すること | [08sinsei124\_01 （zip 5.6MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei124_01.zip>) / [08sinsei124\_02 （zip 9.1MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei124_02.zip>) / [申請書類 （zip 138.1KB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/sinseisyorui_08sinsei124.zip>) |
+| 岐阜県 | [08森生第123号高山市資源リサイクルセンター旧ごみ焼却施設解体撤去工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei123.pdf>) | 岐阜県高山市 | 2026-12-14 | 2027-02-02 | 置する杭については、杭位置、杭種、杭径、杭頭標高、残置高さ等を確認し、写真撮影及び測量により記録すること | [08sinsei123\_01 （zip 9.1MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei123_01.zip>) / [08sinsei123\_02 （zip 8.8MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei123_02.zip>) / [申請書類 （zip 138.1KB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/sinseisyorui_08sinsei123.zip>) |
 | 岐阜県 | [下水委第18号](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4837/20261211_gesuii18_06koukoku.pdf>) | 岐阜県海津市 | 2026-12-11 | 2026-12-17 | 12. 調査記録写真受注者は、次の各項に従って、調査記録写真を撮影し、調査完了時には、工種ごと工程順に編集したものを調査記録写真帳に整理し、報告書(第3章「3.報告書」による | [標準仕様書 (PDF形式、331.88KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4837/20261211_gesuii18_03hyoujunsiyou.pdf>) / [特記仕様書 (PDF形式、124.57KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4837/20261211_gesuii18_04tokkisiyou.pdf>) / [点検調査計画図 (PDF形式、3.14MB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4837/20261211_gesuii18_05keikakuzu.pdf>) / [仕様書 (エクセル形式、139.13KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4837/20261211_gesuii18_01siyousho.xlsx>) |
 | 岐阜県 | [建工第50号](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_kenkou50_06koukoku.pdf>) | 岐阜県海津市 | 2026-12-11 | 2026-12-23 | ち込み長の確認および品質管理のため、打ち込み開始から完了までを連続して動画撮影すること | [図面 (PDF形式、1003.77KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_kenkou50_05zumen.pdf>) / [位置図 (PDF形式、771.18KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_kenkou50_03itizu.pdf>) |
 | 岐阜県 | [市工第5号](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_sikou5_05koukoku.pdf>) | 岐阜県海津市 | 2026-12-11 | 2026-12-23 | 臣官房官庁営繕部監修 改訂(最新)版」 による ●19 工事写真(2)写真はカラーで撮影 | [仕様書 (PDF形式、430.79KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_sikou5_03siyousho.pdf>) / [図面 (PDF形式、292.47KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_sikou5_04zumen.pdf>) / [設計書 (エクセル形式、39.50KB)](<https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000004/4834/20261211_sikou5_01sekkeisho.xlsx>) |
@@ -114,7 +116,5 @@
 | 三重県 | [文岡中学校屋内運動場照明設備LED化工事](<https://www.city.shima.mie.jp/material/files/group/7/0701uchiwakeshotoR080909.pdf>) | 三重県志摩市 | 2026-08-26 | 原文を確認 | 利用の促進に関する法律、廃棄物の処理及び清掃に関する法律、そ 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部監修(令和5年版))に従い、工IV.施工仕様 の他関係法令に従い適正に処理し、監督職員に報告すること | [仕様書等 (圧縮ファイル: 1.9MB)](<https://www.city.shima.mie.jp/material/files/group/7/0704shiyoushoR080909.zip>) |
 | 三重県 | [旧大王放課後児童クラブほか1件解体工事](<https://www.city.shima.mie.jp/material/files/group/7/0301uchiwakeshotoR080909.pdf>) | 三重県志摩市 | 2026-08-26 | 原文を確認 | 黒板情報電子化を行う場合は、「デジタル工事写真の2) 工事中:営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部監修(令和5年版)) 2) 工事中:営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部監修(令和5年版)) に従い撮影するほか、監督員との協議による | [仕様書等 (圧縮ファイル: 13.0MB)](<https://www.city.shima.mie.jp/material/files/group/7/0304shiyoushoR080909.zip>) |
 | 三重県 | [電気電子工学科棟照明器具改修工事](<https://www.suzuka-ct.ac.jp/uploads/2026/08/a5f9506d6be4d21d222be3b711122cae.pdf>) | 独立行政法人国立高等専門学校機構鈴鹿工業高等専門学校 | 2026-08-26 | 2026-09-11 | - 24 -なお,本項に規定していない事項は「工事写真撮影要領(文部科学省大臣官房文教施設企画・防災部参事官)」に準ずる | — |
-| 岐阜県 | [第２低区系基幹管路（第２低区配水場～長洞ポンプ場）舗装復旧工事](<https://www.city.kani.lg.jp/secure/30404/1-75koukoku.pdf>) | 岐阜県可児市 | 2026-08-26 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 1614KB)](<https://www.city.kani.lg.jp/secure/30404/1-75siyousyo.pdf>) |
-| 岐阜県 | [令和８年度 市道58号線舗装修繕工事](<https://www.city.kani.lg.jp/secure/30403/1-74koukoku.pdf>) | 岐阜県可児市 | 2026-08-26 | 原文を確認 | 調査に際しては、記録保存の必要を認めた場合は写真撮影、測量等を行わなければならない | [仕様書(pdf 2717KB)](<https://www.city.kani.lg.jp/secure/30403/1-74siyousyo.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)
