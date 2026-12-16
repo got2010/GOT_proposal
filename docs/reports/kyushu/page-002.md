@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-16T00:54+09:00（収集時点）
+最終更新：2026-12-16T18:42+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県
 
-**236件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**237件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 3
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 熊本県 | [【入札関係】令和8年度（2026年度）熊本市地下水位観測機器更新業務委託に係る一般競争入札について](<https://www.city.kumamoto.jp/kiji00372938/3_72938_517861_up_v78rz00p.pdf>) | 熊本県熊本市 | 2026-09-28 | 原文を確認 | (1)業務概要書(2)写真帳作業の着手前・作業中・作業完了後の状況写真を撮影し、説明書きを付した写真帳として提出すること | [3.位置図（PDF：2.03メガバイト）](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_nk138o17.pdf>) / [4.図面（PDF：1.55メガバイト）](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_khsu214a.pdf>) / [5.仕様書（PDF：1018.3キロバイト）](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_1q8mtjmu.pdf>) |
 | 熊本県 | [【公募型プロポーザル】熊本市おでかけICカード一斉更新関係業務委託について](<https://www.city.kumamoto.jp/kiji00372948/3_72948_518755_up_lxtwbuwx.pdf>) | 熊本県熊本市 | 2026-09-28 | 2026-11-04 | 市ホームページ、公式動画配信媒体、説明会、特設窓口及びデジタルサイネージ等で利用できる形式とすること | [02-1 基本仕様書（PDF：1.43メガバイト）](<https://www.city.kumamoto.jp/kiji00372948/3_72948_518754_up_k7n4ytzs.pdf>) / [02-2 基本仕様書別紙（PDF：322.4キロバイト）](<https://www.city.kumamoto.jp/kiji00372948/3_72948_518753_up_q3s2xeim.pdf>) |
 | 熊本県 | [【入札関係】令和8年度（2026年度）熊本市地下水位観測機器更新業務委託に係る一般競争入札について](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_0d1wu0lv.pdf>) | 熊本県熊本市 | 2026-09-28 | 原文を確認 | (1)業務概要書(2)写真帳作業の着手前・作業中・作業完了後の状況写真を撮影し、説明書きを付した写真帳として提出すること | [3.位置図（PDF：2.03メガバイト）](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_nk138o17.pdf>) / [4.図面（PDF：1.55メガバイト）](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_khsu214a.pdf>) / [5.仕様書（PDF：1018.3キロバイト）](<https://www.city.kumamoto.jp/kiji00372938/3_72938_up_1q8mtjmu.pdf>) |
 | 大分県 | [令和8年度森林保全再生整備に係る有害鳥獣捕獲等事業（大分北部流域後野地域）](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/oitaseibu/attach/pdf/20260928_yuugai_1-1.pdf>) | 林野庁九州森林管理局大分西部森林管理署 | 2026-09-28 | 2026-11-05 | (2) 捕獲個体の記録写真受託者は、以下の項目を踏まえ、記録写真を撮影すること | [入札説明書(PDF : 325KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/oitaseibu/attach/pdf/20260928_yuugai_1-2.pdf>) / [共通仕様書(PDF : 396KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/oitaseibu/attach/pdf/20260928_yuugai_1-5.pdf>) / [特記仕様書(PDF : 277KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/oitaseibu/attach/pdf/20260928_yuugai_1-6.pdf>) / [特記別添1，2(PDF : 58KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/oitaseibu/attach/pdf/20260928_yuugai_1-12.pdf>) / [電子入札案件の紙入札方式での参加について(PDF : 53KB)](<https://www.rinya.maff.go.jp/kyusyu/apply/publicsale/oitaseibu/attach/pdf/20260928_yuugai_1-9.pdf>) |
@@ -115,6 +116,5 @@
 | 佐賀県 | [令和８年度電源立地地域対策交付金玄海町防災情報伝達システム（同報系）再整備事業 基本・実施設計業務委託の施行に伴う一般競争入札の実施について](<https://www.town.genkai.lg.jp/uploaded/attachment/8345.pdf>) | 佐賀県玄海町 | 2026-07-31 | 原文を確認 | (1) 土木建築工事(2) 測量業務(土地の測量、地図の調整及び測量用写真の撮影であって、政令で定めるもの以外のもの)、土木建築に関する調査及び工事の設計2 前金払の対象となる経費の範囲は、当該工事の材料費、労務費、機械器具の賃借料、機械購入費(当該工事において償却される割合に相当する額に限る | [仕様書 \[PDFファイル／221KB\]](<https://www.town.genkai.lg.jp/uploaded/attachment/8336.pdf>) / [切抜設計書 \[PDFファイル／81KB\]](<https://www.town.genkai.lg.jp/uploaded/attachment/8337.pdf>) / [郵便入札の留意事項 \[Wordファイル／76KB\]](<https://www.town.genkai.lg.jp/uploaded/attachment/8338.docx>) / [様式集 \[その他のファイル／58KB\]](<https://www.town.genkai.lg.jp/uploaded/attachment/8339.zip>) / [玄海町建設工事等入札・契約執行要綱 \[PDFファイル／234KB\]](<https://www.town.genkai.lg.jp/uploaded/attachment/8340.pdf>) |
 | 宮崎県 | [対面式セミセルフレジシステムの賃貸借及び保守等に関する業務委託の入札公告](<https://www.pref.miyazaki.lg.jp/zeimu/kense/chotatsu/20260628114540.html>) | 宮崎県 | 2026-07-31 | 2026-08-13 | ンスキャラバン業務委託に係る企画提案競技について 令和8年度明るい選挙啓発動画作品コンテスト業務委託企画提案競技の実施について 県内観光機運醸成CMプロモーション業務委託企画提案競技の実施について 令和8年度デジタル導入による業務刷新支援業務に関する情報提供依頼 | [入札説明書（PDF：228KB）](<https://www.pref.miyazaki.lg.jp/documents/110534/110534_20260723101256-1.pdf>) / [仕様書（PDF：196KB）](<https://www.pref.miyazaki.lg.jp/documents/110534/110534_20260722162857-1.pdf>) |
 | 熊本県 | [7/31追記【入札関係】船場町遺跡第3次調査区埋蔵文化財発掘調査業務委託に係る一般競争入札について](<https://www.city.kumamoto.jp/kiji00371351/3_71351_up_j1hm5a7e.pdf>) | 熊本県熊本市 | 2026-07-31 | 原文を確認 | 5 乙は、作業区分ごとに作業前、作業中、作業後の状況写真を撮影すること | [公告（PDF：232.7キロバイト）](<https://www.city.kumamoto.jp/kiji00371351/3_71351_507409_up_2d3v0w0s.pdf>) / [共通仕様書（PDF：263キロバイト）](<https://www.city.kumamoto.jp/kiji00371351/3_71351_507408_up_ln3ewtru.pdf>) / [特記仕様書（PDF：497.8キロバイト）](<https://www.city.kumamoto.jp/kiji00371351/3_71351_507407_up_42ydhkue.pdf>) / [別紙3 実測図作成面積（PDF：176.9キロバイト）](<https://www.city.kumamoto.jp/kiji00371351/3_71351_507404_up_dhg1yazq.pdf>) |
-| 福岡県 | [入札公告「多禮柚ノ木地区急傾斜地崩壊対策工事（3工区）」](<https://www.city.munakata.lg.jp/kiji00310276/3_10276_16538_up_8rz1njtm.zip>) | 福岡県宗像市 | 2026-07-31 | 2026-09-08 | ・ 使用する道路や側溝、その他工事の影響を受ける恐れがあるものは写真撮影等により事前調査を実施すること | — |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

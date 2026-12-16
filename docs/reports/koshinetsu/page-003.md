@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-16T00:54+09:00（収集時点）
+最終更新：2026-12-16T18:42+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**230件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**234件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 3 / 3
 
@@ -16,6 +16,10 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 山梨県 | [第1096号微小粒子状物質自動測定機](<https://www.city.kofu.yamanashi.jp/keyaku/business/nyusatsu/buppin/documents/1_1096kokuji.pdf>) | 山梨県甲府市 | 2026-07-31 | 2026-09-04 | び同作業後の対照等状況並びに接続が完了したテレメータの配線状況について写真を撮影すること | [入札説明書（PDF：131KB）](<https://www.city.kofu.yamanashi.jp/keyaku/business/nyusatsu/buppin/documents/2_1096setsumeisho.pdf>) / [仕様書（PDF：201KB）](<https://www.city.kofu.yamanashi.jp/keyaku/business/nyusatsu/buppin/documents/3_1096shiyousho-1.pdf>) |
+| 長野県 | [令和8年度 国補 軽井沢オープンドアスクール改修工事](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10346.pdf>) | 長野県軽井沢町 | 2026-07-31 | 2026-08-25 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [金抜設計書 \[PDFファイル／876KB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10213.pdf>) / [現場説明事項・施工条件明示事項 \[PDFファイル／785KB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10214.pdf>) / [図面等 \[PDFファイル／22.95MB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10216.pdf>) |
+| 長野県 | [令和8年度 国補 軽井沢オープンドアスクール改修工事](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10158.pdf>) | 長野県軽井沢町 | 2026-07-31 | 2026-08-25 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [金抜設計書 \[PDFファイル／876KB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10213.pdf>) / [現場説明事項・施工条件明示事項 \[PDFファイル／785KB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10214.pdf>) / [図面等 \[PDFファイル／22.95MB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10216.pdf>) |
+| 長野県 | [01\_20260731\_354\_koukoku.pdf](<https://www.city.nagano.nagano.jp/documents/24849/01_20260731_354_koukoku.pdf>) | 長野県長野市 | 2026-07-31 | 2026-08-28 | 注者は、C工程・RD工程の外業作業時において、作業状況が確認できる状況写真を撮影し、提出するものとする | [仕様書（PDF：340KB）](<https://www.city.nagano.nagano.jp/documents/24849/03_20260731_354_siyousyo.pdf>) / [位置図（PDF：1,692KB）](<https://www.city.nagano.nagano.jp/documents/24849/04_20260731_354_ichizu.pdf>) |
 | 長野県 | [（8.7.30公告）令和8年度 勤労者体育センター内壁等改修工事(PDFファイル:292.6KB)](<https://www.city.chikuma.lg.jp/material/files/group/11/080818-17.pdf>) | 長野県千曲市 | 2026-07-30 | 原文を確認 | 分状況の写真(中間処理にあっては、中間処理状況の写真)及び日報28工事写真撮影要領 ・着手前及び完成後の撮影部位は、同方向同位置とする | [図面等(PDFファイル:2.9MB)](<https://www.city.chikuma.lg.jp/material/files/group/11/080818-19.pdf>) |
 | 新潟県 | [1(431)町道新谷古岐線消雪パイプ更新工事](<https://www.town.aga.niigata.jp/material/files/group/3/08-431.xls>) | 新潟県阿賀町 | 2026-07-28 | 2026-08-03 | 設機械を使用する場合、現場代理人は施工現場において使用 する建設機械の写真撮影を行い、監督職員に提出するものとする | [1(431)設計図書 (PDFファイル: 6.0MB)](<https://www.town.aga.niigata.jp/material/files/group/3/0800806-431.pdf>) |
 | 長野県 | [1 上田古戦場公園多目的グラウンド クラブハウス建設工事](<https://www.city.ueda.nagano.jp/uploaded/attachment/84138.pdf>) | 長野県上田市 | 2026-07-28 | 2026-09-03 | 日誌へ記載するほか、点検内容等を別書面に記録し、実施状況の写真を撮影すること | [設計書 \[PDFファイル／791KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/84141.pdf>) / [設計図 \[PDFファイル／12.82MB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/84143.pdf>) |

@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-16T00:54+09:00（収集時点）
+最終更新：2026-12-16T18:42+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**637件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**640件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 7
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 東京都 | [領域横断作戦におけるキル・ウェブの構築に関する国際会議等運営業務委託](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 防衛省 | 2026-11-20 | 原文を確認 | 容については令和9年2月2日(火)に会場準備(主要器材の設置及び配信・映像撮影に関する事前予 行を含む)を完了するものとして、2月2日(火)の会場準備及び国際会議当日それぞれの設営時の体 制・時間計画を含むこと | — |
+| 東京都 | [国立日高青少年自然の家 ろ過装置更新工事](<https://www.niye.go.jp/wp-content/uploads/2026/11/20261120_%E6%97%A5%E9%AB%98%E6%A9%9F%E6%A2%B001.pdf>) | 独立行政法人国立青少年教育振興機構 | 2026-11-20 | 2027-01-06 | なお、本項に規定していない事項は「工事写真撮影要領(文部科学省大臣官房文教施設企画・防災部参事官)」に準ずる | [入札説明書（PDF/2MB）](<https://www.niye.go.jp/wp-content/uploads/2026/11/20261120_%E6%97%A5%E9%AB%98%E6%A9%9F%E6%A2%B002.pdf>) / [設計図書（PDF/1MB）](<https://www.niye.go.jp/wp-content/uploads/2026/11/20261120_%E6%97%A5%E9%AB%98%E6%A9%9F%E6%A2%B003.pdf>) |
+| 茨城県 | [【電子入札】【電子契約】高速衝撃試験用遮蔽プラグの設計・製作](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01762.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-11-20 | 2026-11-20 | 写真も撮影すること | — |
 | 千葉県 | [松契一般第321号 松戸市立東部小学校エレベーター設置機械設備工事（PDF：370KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji1w.files/321.pdf>) | 千葉県松戸市 | 2026-11-20 | 2026-11-20 | 〇全空気方式●工事写真@ 国土交通省大臣官房官庁営繕部制定の「営繕工事写真撮影要領(令和5年版)」による | [松契一般第321号 設計図書（PDF：7,432KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji1w.files/321s.pdf>) |
 | 千葉県 | [松契一般第320号 二ツ木排水区雨水枝線工事(R8-1工区)（PDF：366KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji1w.files/320.pdf>) | 千葉県松戸市 | 2026-11-20 | 2026-11-20 | 写真管理 写真撮影内容は目的を満足しているか | [松契一般第320号 設計図書（PDF：3,096KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji1w.files/320s.PDF>) |
 | 千葉県 | [松契一般第319号 松戸市立東部小学校エレベーター設置電気設備工事（PDF：366KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji1w.files/319.pdf>) | 千葉県松戸市 | 2026-11-20 | 2026-11-20 | における2の(2)手すり 国土交通省大臣官房官庁営繕部制定の「営繕工事写真撮影要領(最新版)」及び官公署等への手続 ているものは、証明となる資料等の提出を省略することができる | [松契一般第319号 設計図書（PDF：7,780KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1120kouji1w.files/319s.pdf>) |
@@ -113,8 +116,5 @@
 | 神奈川県 | [新宿会館建具改修工事](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8koukoku_sinjukukaikantategu.pdf>) | 神奈川県逗子市 | 2026-10-20 | 2026-11-04 | (工事写真)第9条 受注者は、工事中の写真を撮影し、工事着手前、施工中、完成時の工程順に整理編集し、工事完了後写真帳(デジタルカメラ可)を提出すること | [02\_図面一式 （PDF 9.8 MB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8zumen_sinjukukaikantategu.pdf>) / [03\_設計書 （Excel 302.0 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8utiwake_sinjukukaikantategu.xls>) / [01\_仕様書 （PDF 476.8 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8siyo_sinjukukaikantategu.pdf>) |
 | 茨城県 | [2026年度-2028年度課題別研修「稲作技術向上（普及員）」に係る研修委託契約（420KB）](<https://www.jica.go.jp/about/announce/domestic/02/06/__icsFiles/afieldfile/2026/10/20/koji_20261020.pdf>) | 独立行政法人国際協力機構JICA筑波 | 2026-10-20 | 2026-11-26 | 備・確認、ポータルサイト等へのアップロード(遠隔研修の場合) ケ.講義映像の録画、編集、校閲、ポータルサイト等へのアップロード(遠隔研修の場合) コ.インターネットを活用した双方向型のコミュニケーション方法の検討、研修員への周知、補助(遠隔研修の場合) サ.インターネット上のコミュニケーションツールを活用したワークショ… | — |
 | 埼玉県 | [学校給食センター空調設備設置工事](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000027/27029/koukoku.pdf>) | 埼玉県宮代町 | 2026-10-19 | 2026-11-12 | (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を 行う | [意匠図（学校給食センター空調設備設置工事） (PDF形式、3.96MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000027/27029/isyou.pdf>) / [構造図（学校給食センター空調設備設置工事）(PDF形式、166.44KB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000027/27029/kouzou.pdf>) / [電気設備図（学校給食センター空調設備設置工事） (PDF形式、903.69KB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000027/27029/denki.pdf>) / [機械設備図（学校給食センター空調設備設置工事） (PDF形式、1.79MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000027/27029/kikai.pdf>) |
-| 茨城県 | [消防本部東消防署新築工事](<https://www.city.kasumigaura.lg.jp/data/doc/1792393610_doc_203_0.pdf>) | 茨城県かすみがうら市 | 2026-10-19 | 2026-11-18 | 工事写真の撮影方法は、国土交通省大臣官房官庁営繕部監修「営繕工事写真撮影要領(令和5年版)による工事写真撮影ガイドブック 機械設備工事編 令和5年版」を参考とする | [いばらき電子入札](<https://ebid.cals-ibaraki.lg.jp/CALS/Accepter/index.jsp>) / [システム](<https://ebid.cals-ibaraki.lg.jp/CALS/Accepter/index.jsp>) / [意匠図](<https://www.city.kasumigaura.lg.jp/data/doc/1792054676_doc_203_0.pdf>) / [構造図](<https://www.city.kasumigaura.lg.jp/data/doc/1792054679_doc_203_0.pdf>) / [電気設備図](<https://www.city.kasumigaura.lg.jp/data/doc/1792054684_doc_203_0.pdf>) |
-| 茨城県 | [【電子入札】【電子契約】情報交流棟北ウイング地階電気室東側扉改修工事](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C03938.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-10-19 | 2026-11-17 | c 工事写真 1部原則として国土交通省大臣官房官庁営繕部監修「営繕工事写真撮影要領」の最新版に従い撮影及び整理を行うものとする | — |
-| 茨城県 | [【電子入札】【電子契約】圧空設備分解整備作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C03994.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-10-19 | 2026-12-11 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)
