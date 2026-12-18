@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-16T18:42+09:00（収集時点）
+最終更新：2026-12-18T10:09+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県
 
-**237件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**240件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -20,6 +20,9 @@
 | 宮崎県 | [令和8年度広報用航空写真撮影業務委託に係る一般競争入札について](<https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/chotatsu/20260916094125.html>) | 宮崎県 | 2026-09-16 | 原文を確認 | 令和8年度広報用航空写真撮影業務委託に係る一般競争入札について | [入札説明書（PDF：105KB）](<https://www.pref.miyazaki.lg.jp/documents/112559/112559_20260916104237-1.pdf>) / [仕様書（PDF：39KB）](<https://www.pref.miyazaki.lg.jp/documents/112559/112559_20260916104305-1.pdf>) |
 | 鹿児島県 | [「令和8年度鹿児島県国民保護共同実動・図上訓練の撮影・録画・配信業務」に係る一般競争入札について](<https://www.pref.kagoshima.jp/aj01/documents/130491_20260915111211-1.pdf>) | 鹿児島県 | 2026-09-15 | 原文を確認 | 「令和8年度鹿児島県国民保護共同実動・図上訓練の撮影・録画・配信業務」に係る一般競争入札について | [仕様書（PDF：106KB）](<https://www.pref.kagoshima.jp/aj01/documents/130491_20260915111312-1.pdf>) |
 | 佐賀県 | [令和8年度 嬉野市行政番組制作業務に係る公募型プロポーザルの実施について](<https://www.city.ureshino.lg.jp/var/rev0/0049/4695/12612295343.pdf>) | 佐賀県嬉野市 | 2026-09-01 | 原文を確認 | 令和8年度 嬉野市行政番組制作業務に係る公募型プロポーザルの実施について | [令和8年度 嬉野市行政番組制作業務 仕様書](<https://www.city.ureshino.lg.jp/var/rev0/0049/4696/12612292658.pdf>) / [仕様書別表1](<https://www.city.ureshino.lg.jp/var/rev0/0049/4697/12612294028.pdf>) / [令和8年度 嬉野市行政番組制作業務プロポーザル実施要領](<https://www.city.ureshino.lg.jp/var/rev0/0049/4698/12612292121.pdf>) / [（様式2）仕様書等に関する質問表](<https://www.city.ureshino.lg.jp/var/rev0/0049/4701/12612292320.doc>) |
+| 熊本県 | 【入札関係】熊本市河内まちづくりセンター執務室空調設備設置業務委託に係る一般競争入札について | 熊本県熊本市 | 2026-12-17 | 原文を確認 | 完成・工程写真受託者は、施工前、施工中及び施工後の状況並びに設置機器の写真を撮影し、成果品として提出すること | [01 公告文（PDF：699.9キロバイト）](<https://www.city.kumamoto.jp/kiji00374301/3_74301_up_y8z0mdps.pdf>) / [02-1 仕様書（PDF：721.7キロバイト）](<https://www.city.kumamoto.jp/kiji00374301/3_74301_up_vjetmr5p.pdf>) / [02-2 資料1 ルームエアコン設置位置図（PDF：265.1キロバイト）](<https://www.city.kumamoto.jp/kiji00374301/3_74301_up_7dlaoetq.pdf>) / [02-3 資料2 空調設備設置に係る電源供給位置図（PDF：55キロバイト）](<https://www.city.kumamoto.jp/kiji00374301/3_74301_up_w6amq7kj.pdf>) |
+| 福岡県 | [【令和8年12月22日申込締切】ボートレース若松「読売新聞社杯G1全日本覇者決定戦開設74周年記念競走」YouTube企画運営業務（公募型プロポーザル）](<https://www.city.kitakyushu.lg.jp/files/001242744.pdf>) | 福岡県北九州市 | 2026-12-17 | 2027-01-15 | イ 出演者の手配、オリジナルデザインの番組サムネイル・映像背景の制作など企画運営業務一式を行うこと | [「読売新聞社杯G1全日本覇者決定戦開設74周年記念競走」YouTube企画運営業務 仕様書（PDF形式：287KB）](<https://www.city.kitakyushu.lg.jp/files/001242741.pdf>) |
+| 福岡県 | [【令和8年12月21日申込締切】ボートレース若松「読売新聞社杯G1全日本覇者決定戦開設74周年記念競走」宣伝業務（公募型プロポーザル）](<https://www.city.kitakyushu.lg.jp/files/001242187.pdf>) | 福岡県北九州市 | 2026-12-16 | 2027-01-15 | (2)開催告知PR動画ア 企画意図を明確にする | [「読売新聞社杯G1全日本覇者決定戦開設74周年記念競走」宣伝業務 仕様書（PDF形式：315KB）](<https://www.city.kitakyushu.lg.jp/files/001242184.pdf>) |
 | 福岡県 | [粕屋浄水場旧系急速ろ過池ろ材更新工事](<https://www.town.kasuya.fukuoka.jp/s035/040/010/010/010/180/koukoku.pdf>) | 福岡県粕屋町 | 2026-12-15 | 2027-01-06 | (工事写真)第14条 請負者は工事施工中写真を撮影し、工事完成時に提出すること | [入札説明書（PDF：219KB）](<https://www.town.kasuya.fukuoka.jp/s035/040/010/010/010/180/setumeisyo.pdf>) / [特記仕様書（PDF：718KB）](<https://www.town.kasuya.fukuoka.jp/s035/040/010/010/010/180/tokkisiyousyo.pdf>) / [一般競争入札参加申込書（WORD：16KB）](<https://www.town.kasuya.fukuoka.jp/s035/040/010/010/010/180/sannkasinnseisyo.docx>) / [位置図（PDF：615KB）](<https://www.town.kasuya.fukuoka.jp/s035/040/010/010/010/180/itizu.pdf>) / [図面（PDF：951KB）](<https://www.town.kasuya.fukuoka.jp/s035/040/010/010/010/180/zumenn.pdf>) |
 | 福岡県 | [子宮頸がん検診等業務委託](<https://www.city.iizuka.lg.jp/uploaded/attachment/19277.pdf>) | 福岡県飯塚市 | 2026-12-14 | 2027-01-26 | ☐ 両側乳房について、内外斜位方向撮影を行うこと | [【別紙】子宮頸がん検診等業務委託仕様書 （PDFファイル：372KB）](<https://www.city.iizuka.lg.jp/uploaded/attachment/19275.pdf>) / [【別紙1-1】子宮頸がん検診特記仕様書 （PDFファイル：186KB）](<https://www.city.iizuka.lg.jp/uploaded/attachment/19274.pdf>) / [【別紙1-2】乳がん検診特記仕様書 （PDFファイル：194KB）](<https://www.city.iizuka.lg.jp/uploaded/attachment/19273.pdf>) |
 | 福岡県 | [令和９１０年度 九州支社事務所管理補助業務 （令和8年12月10日）](<https://www.ur-net.go.jp/orders/kyushu/pdf/order_44635_3.pdf>) | 独立行政法人都市再生機構九州支社 | 2026-12-10 | 2027-02-12 | ハ 当機構の許可なく写真撮影は行わないこと | — |
@@ -113,8 +116,5 @@
 | 宮崎県 | [延岡市北川湿原ガイドブック制作業務委託公募型プロポーザル参加事業者の募集について](<https://www.city.nobeoka.miyazaki.jp/uploaded/attachment/29191.pdf>) | 宮崎県延岡市 | 2026-10-01 | 2026-11-13 | 制作とは、企画立案、現地取材、写真撮影、デザイン、コピーライト、編集、校正のほか、印刷、製本、PDF版の作成等作業を含むものとする | [企画提案仕様書 \[PDFファイル／205KB\]](<https://www.city.nobeoka.miyazaki.jp/uploaded/attachment/29192.pdf>) |
 | 福岡県 | [入札公告「田熊雨水ポンプ場整備工事（機械・電気）」](<https://www.city.munakata.lg.jp/kiji00310458/3_10458_17883_up_n55bji12.zip>) | 福岡県宗像市 | 2026-10-01 | 2026-11-25 | ・ 使用する道路や側溝、その他工事の影響を受ける恐れがあるものは写真撮影等により事前調査を実施すること | — |
 | 熊本県 | [9/30追記【入札関係】船場町遺跡第4次調査区に係る掘削等業務委託に係る一般競争入札について](<https://www.city.kumamoto.jp/kiji00373003/3_73003_518335_up_mhzy7blv.pdf>) | 熊本県熊本市 | 2026-09-30 | 原文を確認 | 管理 調査補助員:約47人日程度 発掘作業員:約600人日程度2 空中写真撮影 1式(本業務の体制)第3条 本業務における発掘調査の管理・運営体制は以下のとおりとする | [仕様書（PDF：196.7キロバイト）](<https://www.city.kumamoto.jp/kiji00373003/3_73003_518336_up_v80zea4e.pdf>) |
-| 宮崎県 | [庁舎等の設備維持管理業務委託（無停電電源装置の点検）の条件付一般競争入札の公告](<https://www.pref.miyazaki.lg.jp/zaisansogokanri/kense/chotatsu/20260916153745.html>) | 宮崎県 | 2026-09-29 | 2026-10-14 | PR動画の制作に係る企画提案競技を実施します 令和8年度広報用航空写真撮影業務委託に係る一般競争入札について 【変更】旅券(パスポート)等輸送業務委託に係る一般競争入札の実施について 【質問回答追加】令和8年度「農産加工品等外食産業プロモーション連携業務」企画提案競技(プロポーザル方式)を実施します 令和8年度関西・中… | [個別公告文（PDF：143KB）](<https://www.pref.miyazaki.lg.jp/documents/112585/112585_20260916154156-1.pdf>) / [現場説明書（PDF：79KB）](<https://www.pref.miyazaki.lg.jp/documents/112585/112585_20260916154226-1.pdf>) / [金抜設計書（PDF：54KB）](<https://www.pref.miyazaki.lg.jp/documents/112585/112585_20260916154335-1.pdf>) |
-| 宮崎県 | [庁舎等の設備維持管理業務委託（自家用発電設備の点検）の条件付一般競争入札の公告](<https://www.pref.miyazaki.lg.jp/zaisansogokanri/kense/chotatsu/20260916143003.html>) | 宮崎県 | 2026-09-29 | 2026-10-14 | PR動画の制作に係る企画提案競技を実施します 令和8年度広報用航空写真撮影業務委託に係る一般競争入札について 【変更】旅券(パスポート)等輸送業務委託に係る一般競争入札の実施について 【質問回答追加】令和8年度「農産加工品等外食産業プロモーション連携業務」企画提案競技(プロポーザル方式)を実施します 令和8年度関西・中… | [個別公告文（PDF：143KB）](<https://www.pref.miyazaki.lg.jp/documents/112580/112580_20260916145251-1.pdf>) / [現場説明書（PDF：79KB）](<https://www.pref.miyazaki.lg.jp/documents/112580/112580_20260916145332-1.pdf>) / [金抜設計書（PDF：65KB）](<https://www.pref.miyazaki.lg.jp/documents/112580/112580_20260916145419-1.pdf>) |
-| 熊本県 | [【入札関係】熊本市立保育園19施設防犯カメラシステム構築業務委託に係る一般競争入札について](<https://www.city.kumamoto.jp/kiji00373038/3_73038_518911_up_qwx3nk8b.pdf>) | 熊本県熊本市 | 2026-09-29 | 原文を確認 | ・記録映像の再生中も映像記録が可能であること | [02\_仕様書（PDF：905.9キロバイト）](<https://www.city.kumamoto.jp/kiji00373038/3_73038_518912_up_zxx7py1k.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

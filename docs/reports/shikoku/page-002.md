@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-16T18:42+09:00（収集時点）
+最終更新：2026-12-18T10:09+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：徳島県 香川県 愛媛県 高知県
 
-**183件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**187件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 2
 
@@ -16,6 +16,10 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 高知県 | [令和8年度（町単）仁淀川町簡易水道 土居配水区一ノ谷配水池改修工事](<https://www.town.niyodogawa.lg.jp/download/?t=LD&id=3392&fid=23930>) | 高知県仁淀川町 | 2026-09-10 | 原文を確認 | 真工事期間中は監督員の指示により、工事の施工状況及び管理状況、その他の写真を撮影し整理しておくこと | [金抜設計書（PDF：1.73MB）](<https://www.town.niyodogawa.lg.jp/download/?t=LD&id=3392&fid=23931>) |
+| 徳島県 | [市道中町線配水管布設替工事](<https://www.city.anan.tokushima.jp/docs/2026090800021/file_contents/20260909-2.pdf>) | 徳島県阿南市 | 2026-09-09 | 原文を確認 | 受注者は、工事全般にわたって、監督員の指示により、工事過程を段階的に撮影、編集して工事検査の際写真帳として提出しなければならない | [市道中町線配水管布設替工事 3.特記仕様書\[PDF：256KB\]](<https://www.city.anan.tokushima.jp/docs/2026090800021/file_contents/20260909-2-3.pdf>) / [市道中町線配水管布設替工事 4.設計書\[PDF：583KB\]](<https://www.city.anan.tokushima.jp/docs/2026090800021/file_contents/20260909-2-4.pdf>) / [市道中町線配水管布設替工事 6.位置図\[PDF：257KB\]](<https://www.city.anan.tokushima.jp/docs/2026090800021/file_contents/20260909-2-6.pdf>) / [市道中町線配水管布設替工事 7.図面\[PDF：1.38MB\]](<https://www.city.anan.tokushima.jp/docs/2026090800021/file_contents/20260909-2-7.pdf>) |
+| 香川県 | [令和8年度「おいでまい」等プロモーション運営委託業務契約に係る公募について(公告)](<https://www.pref.kagawa.lg.jp/documents/33207/kokoku.pdf>) | 香川県 | 2026-09-09 | 2026-10-02 | ・来場者誘導、清掃、汚水・ゴミ処理、写真撮影、傷害・賠償保険等への加入、施設管理者への売上手数料の回収・支払いを行う | [仕様書（PDF：321KB）](<https://www.pref.kagawa.lg.jp/documents/33207/shiyousyo.pdf>) |
+| 徳島県 | [那賀川分団第六班詰所除却工事](<https://www.city.anan.tokushima.jp/docs/2026090400054/file_contents/20260908-4.pdf>) | 徳島県阿南市 | 2026-09-08 | 原文を確認 | トイレ ・阿南市建築工事様式集で監督員が指示した図書(必要部数)◎工事写真の撮影は, 国土交通省大臣官房官庁営繕部監修「営繕工事写真撮影要領」によること. 的確に確認できること.完成写真については, 工事目的物の状態が,資機材, 施工状況等については,不可視部分の出来形が写真で◎工事写真の電子データは完成写真, 着手前… | [那賀川分団第六班詰所除却工事 1.閲覧補足説明書\[PDF：93.1KB\]](<https://www.city.anan.tokushima.jp/docs/2026090400054/file_contents/20260908-4-1.pdf>) / [那賀川分団第六班詰所除却工事 2.図面\[PDF：89.1MB\]](<https://www.city.anan.tokushima.jp/docs/2026090400054/file_contents/20260908-4-2.pdf>) |
 | 高知県 | [(農第08036号)松葉谷ため池堤体補強工事【R8.08.19公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/sekisanngigi_noudai08036.pdf>) | 高知県香南市 | 2026-09-08 | 原文を確認 | の処理数量を重さ(「t」)の単位とする場合 等のスケールをあてデジタル写真撮影をする | [入札公告 (PDFファイル: 218.2KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_noudai08036.pdf>) / [金抜き設計書 (PDFファイル: 5.6MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_nou08036.pdf>) / [公表単価一覧表 (PDFファイル: 39.4KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kouhyoutanka_nou08036.pdf>) / [位置図 (PDFファイル: 389.2KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_nou08036.pdf>) / [図面 (PDFファイル: 1.4MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/zumen_nou08036.pdf>) |
 | 香川県 | [香川県立ミュージアム収蔵品のデジタル撮影に係る美術作品取扱作業等業務の公募について](<https://www.pref.kagawa.lg.jp/documents/63302/01_koukoku_toriatsukai.pdf>) | 香川県 | 2026-09-04 | 2026-09-15 | ブサイト等において収蔵品の効果的な情報発信に活用するために行うデジタル撮影業務に際し、大型・重量美術作品の取扱等を行う | [仕様書（PDF：426KB）](<https://www.pref.kagawa.lg.jp/documents/63302/02_shiyousyo_toriatsukai.pdf>) |
 | 高知県 | [(上水第08028号)大谷地区下水道事業に伴う配水管布設替工事【9月2日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_jyousui08028.pdf>) | 高知県香南市 | 2026-09-02 | 2026-09-24 | ト交付番号も記載 荷姿、運搬車のナンバーが写るよう運搬車後面のデジタル写真撮影をする | [金抜き設計書 (PDFファイル: 416.4KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_jyousui08028.pdf>) / [公表単価一覧表 (PDFファイル: 22.4KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/koukoku_jyousui08028.pdf>) / [位置図 (PDFファイル: 3.8MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_jyousui08028.pdf>) / [図面 (PDFファイル: 3.8MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/zumen_jyousui08028.pdf>) |

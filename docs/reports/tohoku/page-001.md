@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-16T18:42+09:00（収集時点）
+最終更新：2026-12-18T10:09+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：青森県 岩手県 宮城県 秋田県 山形県 福島県
 
-**335件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**338件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 4
 
@@ -23,6 +23,9 @@
 | 秋田県 | [【東北地整 秋田】秋田河川国道事務所管内航空写真撮影業務](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-08-17 | 2026-09-16 | 【東北地整 秋田】秋田河川国道事務所管内航空写真撮影業務 | — |
 | 岩手県 | [【東北地整 北上川ダム統管】北上川ダム統管航空写真撮影業務](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-07-21 | 原文を確認 | 【東北地整 北上川ダム統管】北上川ダム統管航空写真撮影業務 | — |
 | 岩手県 | [龍泉洞洞内解説映像コンテンツ制作業務にかかる公募型プロポーザルの実施について](<https://www.town.iwaizumi.lg.jp/docs/2026071400011/file_contents/00.pdf>) | 岩手県岩泉町 | 2026-07-17 | 2026-09-04 | 龍泉洞洞内解説映像コンテンツ制作業務にかかる公募型プロポーザルの実施について | — |
+| 宮城県 | [令８−依・単 旅客ターミナル施設補修工事](<https://www.city.shiogama.miyagi.jp/uploaded/life/60392_156471_misc.pdf>) | 宮城県塩竃市 | 2026-12-17 | 2026-12-21 | ・フリーアルバム・ 箇所 枚 (台紙寸法323×270程度)・営繕工事写真撮影要領により、完成届に添付する完成写真とは別に次のものを原本(電子媒体)とともに監督職員に提出する | [設計書一式 \[その他のファイル／5.34MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/60392_156477_misc.zip>) |
+| 宮城県 | [令８−依・単 清掃工場改修工事](<https://www.city.shiogama.miyagi.jp/uploaded/life/60394_156503_misc.pdf>) | 宮城県塩竃市 | 2026-12-17 | 2026-12-21 | (5) 工事写真受注者は、工事全般にわたって工事写真を撮影し、工事完了後速やかに、写真帳及びその電子データを発注者に提出すること | [設計書一式 \[その他のファイル／4.88MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/60394_156500_misc.zip>) / [契約書（案） \[Wordファイル／56KB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/60394_156502_misc.docx>) |
+| 秋田県 | [横手市ふるさと納税事業代行業務委託 公募型プロポーザル](<https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/013/991/01_jissiyouryou.pdf>) | 秋田県横手市 | 2026-12-17 | 2027-02-25 | 品登録支援(サイトへの登録のほか、返礼品提供事業者の返礼品登録の補助、写真撮影や画像加工の補助)5良い:5普通:3悪い:0返礼品企画・開発(新規返礼品の掘り起こし、既存お礼品の見直し) 5良い:5普通:3悪い:0受注管理(申込内容・入金確認、メール連絡) 5良い:5普通:3悪い:0返礼品発送管理(返礼品発送漏れの管理体… | [仕様書\_横手市ふるさと納税事業代行業務委託 （PDF 775.0KB）](<https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/013/991/02_siyousyo.pdf>) |
 | 青森県 | [【A等級又はB等級対象】書ききり型デジタルカメラ用記録媒体](<https://www.pref.aomori.lg.jp/soshiki/suito/keiri/files/20261211_koukoku_SD.pdf>) | 青森県 | 2026-12-11 | 2026-12-23 | ド 2GB SD-K02GCW1 2,400個※同等品不可2 用途現場写真の撮影に使用するもの3 納品場所青森市新町2丁目3-1青森県警察本部 4階 鑑識課3 納入期限令和9年3月10日(水)4 その他(1)納入にかかる一切の経費は受注者負担とする | [入札説明書](<https://www.pref.aomori.lg.jp/soshiki/suito/keiri/files/20261211_nyusatsusetsumeisho_SD.pdf>) |
 | 青森県 | [国有林野産物公売及び造林事業請負(横沢第二地区機械地拵・植付)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/261209.html>) | 林野庁東北森林管理局三八上北森林管理署 | 2026-12-09 | 2027-01-22 | 出来形管理基準(b) 出来形図面(3) 実行記録写真 (a) 実行記録写真の撮影要領(b) 実行記録写真の撮影と整理4.管理の実施(1) 現場代理人は、作業の実施の都度、その結果を記録するとともに、その結果に基づいて適切な実行管理を行わなければならない | [入札公告(PDF : 621KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/261209-1.pdf>) / [入札説明書(PDF : 718KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/261209-2.pdf>) / [東北森林管理局競争契約入札心得等(PDF : 607KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/261209-3.pdf>) / [図面(PDF : 2,795KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/261209-6.pdf>) / [森林作業道及び集材路・土場作設特記仕様書(PDF : 3,919KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/sanpatikamikita/./attach/pdf/261209-8.pdf>) |
 | 山形県 | [12月7日公告（土木一式A）格付指定型一般競争入札の公告について 工事名：寿橋線寿橋道路改良工事](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20261207koukoku1.files/20261207koukoku1-1.pdf>) | 山形県鶴岡市 | 2026-12-07 | 原文を確認 | III 緊急巡回にあたっては、写真撮影をし、日時及びその状況を記録しておくものとする | [閲覧図書 （PDF：3,533KB）](<https://www.city.tsuruoka.lg.jp/sangyo/nyusatsu/nyusatukoukoku/20261207koukoku1.files/20261207koukoku1-2.pdf>) |
@@ -113,8 +116,5 @@
 | 青森県 | [梅田地区農業集落排水処理場機械設備更新工事](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8i.k042.pdf>) | 青森県五所川原市 | 2026-10-21 | 2026-10-28 | 6)品質管理写真 7)出来形管理写真 8)産業廃棄物関係写真 (2)写真の撮影基準 1)写真の撮影にあたっては、工事名、工種内容、測点等の必要な項目を記載した小黒板を写体と共に写し込むこと | [縦覧資料](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8i.j042.zip>) |
 | 岩手県 | [【入札公告】一般国道340号立丸第一トンネルほか非常用警報設備点検業務委託](<https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/434/340_tatumaru_keihou.zip>) | 岩手県 | 2026-10-19 | 2026-10-28 | 自 至 年月日緯度・経度北緯東経写真説明写真番号 4台帳測点メ モ写真説明撮影年月日メ モ 台帳測点3 撮影年月日メ モ所在地施設番号2 撮影年月日メ モ写真番号台帳測点 台帳測点施 設 状 況 写 真写真番号写真説明撮影年月日 1(様式3)現地状況写真(非常用施設)路線名 施設名自道路台帳測点至 調書更新年月日管理者… | — |
 | 岩手県 | [森林環境保全整備事業（新里地区）](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/tono/tonoshigen1019.html>) | 林野庁東北森林管理局岩手南部森林管理署遠野支署 | 2026-10-19 | 2026-11-02 | 業区域の確認(d) 事業日報(2) 実行記録写真管理 (a) 実行記録写真の撮影要領(b) 実行記録写真の撮影と整理4 管理の実施(1) 現場代理人又は担当技術者は、作業の実施の都度、その結果を記録するとともに、その結果に基づいて適切な実行管理を行わなければならない | [入札公告(PDF : 175KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/tono/./attach/pdf/tonoshigen1019-1.pdf>) / [入札説明書(PDF : 1,065KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/tono/./attach/pdf/tonoshigen1019-2.pdf>) / [競争参加資格確認申請書及び技術提案書作成要領(PDF : 2,109KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/tono/./attach/pdf/tonoshigen1019-3.pdf>) / [仕様書等資料(PDF : 2,632KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/tono/./attach/pdf/tonoshigen1019-4.pdf>) / [林分条件調査表(PDF : 56KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/tono/./attach/pdf/tonoshigen1019-6.pdf>) |
-| 岩手県 | [【入札公告】岩手県立盛岡農業高等学校温室等整備工事設計業務](<https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/456/01_koukoku1.pdf>) | 岩手県 | 2026-10-16 | 2026-10-23 | 型製作〔縮尺( )主要材料( )ケースの有無( )材質( )〕・模型の写真撮影〔カット枚数( )判の大きさ( )白黒・カラーの別( )電子データ( )〕○・計画通知又は確認申請(建築基準関係規定(みなし規定を含む | [02-1 入札説明書 （PDF 172.1KB）](<https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/456/02-1_setumeisho1.pdf>) / [04-1 債務負担行為に係る契約の特則 （PDF 74.8KB）](<https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/456/04-1_saimufutan1.pdf>) / [06-1 建築設計業務委託共通仕様書 （PDF 255.2KB）](<https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/456/04-3_kyoutusiyou1.pdf>) / [06-2 建築設計業務特記仕様書 （PDF 476.2KB）](<https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/456/04-4_tokkisiyou1.pdf>) / [06-5 業務内容の項目 （PDF 140.6KB）](<https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/102/456/05_gyoumunaiyou1.pdf>) |
-| 青森県 | [8625.zip](<https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/8625.zip>) | 青森県南部町 | 2026-10-16 | 2026-11-05 | 小黒板情報の電子的記入受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | — |
-| 青森県 | [8627.zip](<https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/8627.zip>) | 青森県南部町 | 2026-10-16 | 2026-11-05 | 小黒板情報の電子的記入受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | — |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

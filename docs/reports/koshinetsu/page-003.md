@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-16T18:42+09:00（収集時点）
+最終更新：2026-12-18T10:09+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**234件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**237件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 3 / 3
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 長野県 | [令和8年度 都市計画総務事業 駒ヶ根市都市計画情報データ作成業務委託](<https://www.city.komagane.nagano.jp/material/files/group/4/8080412001.zip>) | 長野県駒ケ根市 | 2026-08-04 | 2026-08-24 | (1)航空写真撮影成果(平成31年度駒ヶ根市税務課撮影成果)成果品 1式(2)「令和7年度駒ヶ根市都市計画基本図数値化業務委託」 成果品 1式(3)都市計画総括図データ 1式(4)用途地域図 1式(5)都市計画図書 1式(6)その他業務上のうえ必要と認められる資料 1式なお、乙は、貸与品及び支給品について、その受払状況… | [設計図書外 (圧縮ファイル: 2.5MB)](<https://www.city.komagane.nagano.jp/material/files/group/4/8080412002.zip>) |
+| 長野県 | [令和8年度 第3分団第1部詰所建設工事【建築一式工事Ａ・Ｂ・Ｃ級（市内本店）（支店・営業所の本店扱い含む）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080804_1_koukoku.files/1_1_koukoku_3_1_tumesyo.pdf>) | 長野県伊那市 | 2026-08-04 | 2026-08-25 | (引抜き試験を ・ 実施する ・ 実施しない )貫通個所の両面から写真撮影し、工事写真として提出する | [現況写真（PDF：393KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080804_1_koukoku.files/1_4_syasin_3_1_tumesyo.pdf>) / [図面（新築建築物）（PDF：5,677KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080804_1_koukoku.files/1_5_zumen_sintiku_3_1_tumesyo.pdf>) / [図面（既存建築物）（PDF：64KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080804_1_koukoku.files/1_6_zumen_kizon_3_1_tumesyo.pdf>) |
+| 長野県 | [令和８年度 中川文化センター空調熱源交換工事](<https://www.vill.nakagawa.nagano.jp/uploaded/attachment/8468.pdf>) | 長野県中川村 | 2026-08-04 | 原文を確認 | は、下記によるものとする・無 ・手作業と機械作業の併用 という)、工事写真撮影要領に基づき工事を施工する | [03 設計図面等 \[PDFファイル／1.91MB\]](<https://www.vill.nakagawa.nagano.jp/uploaded/attachment/8471.pdf>) |
 | 山梨県 | [第1096号微小粒子状物質自動測定機](<https://www.city.kofu.yamanashi.jp/keyaku/business/nyusatsu/buppin/documents/1_1096kokuji.pdf>) | 山梨県甲府市 | 2026-07-31 | 2026-09-04 | び同作業後の対照等状況並びに接続が完了したテレメータの配線状況について写真を撮影すること | [入札説明書（PDF：131KB）](<https://www.city.kofu.yamanashi.jp/keyaku/business/nyusatsu/buppin/documents/2_1096setsumeisho.pdf>) / [仕様書（PDF：201KB）](<https://www.city.kofu.yamanashi.jp/keyaku/business/nyusatsu/buppin/documents/3_1096shiyousho-1.pdf>) |
 | 長野県 | [令和8年度 国補 軽井沢オープンドアスクール改修工事](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10346.pdf>) | 長野県軽井沢町 | 2026-07-31 | 2026-08-25 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [金抜設計書 \[PDFファイル／876KB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10213.pdf>) / [現場説明事項・施工条件明示事項 \[PDFファイル／785KB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10214.pdf>) / [図面等 \[PDFファイル／22.95MB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10216.pdf>) |
 | 長野県 | [令和8年度 国補 軽井沢オープンドアスクール改修工事](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10158.pdf>) | 長野県軽井沢町 | 2026-07-31 | 2026-08-25 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [金抜設計書 \[PDFファイル／876KB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10213.pdf>) / [現場説明事項・施工条件明示事項 \[PDFファイル／785KB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10214.pdf>) / [図面等 \[PDFファイル／22.95MB\]](<https://www.town.karuizawa.lg.jp/uploaded/attachment/10216.pdf>) |
