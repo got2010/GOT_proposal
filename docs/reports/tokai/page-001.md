@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-18T10:09+09:00（収集時点）
+最終更新：2026-12-19T10:01+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：岐阜県 静岡県 愛知県 三重県
 
-**146件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**148件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 2
 
@@ -19,6 +19,8 @@
 | 岐阜県 | [令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告](<https://www.pref.gifu.lg.jp/uploaded/life/516685_2972474_misc.pdf>) | 岐阜県 | 2026-09-09 | 2026-09-18 | 令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告 | — |
 | 岐阜県 | [令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告](<https://www.pref.gifu.lg.jp/uploaded/life/516416_2970143_misc.pdf>) | 岐阜県 | 2026-09-07 | 2026-09-18 | 令和8年度地方創生SDGsワークスタイル情報発信動画制作・広告出稿業務委託に関する一般競争入札公告 | — |
 | 静岡県 | [R8年度熱海市・三島市・函南町航空写真共同撮影業務委託](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-kokoku.pdf>) | 静岡県熱海市 | 2026-08-13 | 原文を確認 | R8年度熱海市・三島市・函南町航空写真共同撮影業務委託 | [設計書 （PDF 228.3KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-sekkei1.pdf>) / [仕様書 （PDF 319.9KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou1.pdf>) / [仕様書別添1 （PDF 490.6KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou2.pdf>) / [仕様書別添2 （PDF 563.5KB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou3.pdf>) / [仕様書別添3 （PDF 5.6MB）](<https://www.city.atami.lg.jp/_res/projects/default_project/_page_/001/019/023/dx1-siyou4.pdf>) |
+| 岐阜県 | [1) 契約第516号 （ゼロ債務）北部学校給食センター 蒸気配管改修工事](<https://www.city.ogaki.lg.jp/cmsfiles/contents/0000071/71310/516gou_shiyoushyotou.zip>) | 岐阜県大垣市 | 2026-12-18 | 2027-01-26 | ●☆工事写真撮影ガイドブック・機械設備工事編(最新版) 中間階の定義は、地下階、1階を除く各階で上層階に該当しないものとする | [契約第516号 公告文](<https://www.city.ogaki.lg.jp/cmsfiles/contents/0000071/71310/516gou_koukokubun.pdf>) |
+| 岐阜県 | [1) 契約第550号 （ゼロ債務）総合体育館 第1体育館空調機設置（建築）工事](<https://www.city.ogaki.lg.jp/cmsfiles/contents/0000071/71310/550gou_shiyoushotou.zip>) | 岐阜県大垣市 | 2026-12-18 | 2027-01-26 | シングペーパー付(完成写真の方に色付け、撤去部分:青、新設部分:赤) 写真撮影方向を示す図面添付 完成写真(着工前・完成) ※トレーシングペーパー付(完成写真の方に色付け、撤去部分:青、新設部分:赤) 写真撮影方向を示す図面添付 完成写真(着工前・完成) ※トレーシングペーパー付(完成写真の方に色付け、撤去部分:青、新… | [契約第550号 公告文](<https://www.city.ogaki.lg.jp/cmsfiles/contents/0000071/71310/550gou_koukokubun.pdf>) |
 | 静岡県 | [静岡森林管理署千本宿舎浴室改修工事](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/sizuoka/20261215_senbonshukusha.html>) | 林野庁関東森林管理局静岡森林管理署 | 2026-12-15 | 2027-01-22 | 本宿舎 住所浴室 断面詳細図静岡県沼津市千本1910-1整備対象範囲、写真撮影位置を矢印、枠囲み等で示した現有施設の図面等資料静岡森林管理署 千本宿舎 住所矩形図静岡県沼津市千本1910-1静岡森林管理署 千本宿舎 住所矩形図静岡県沼津市千本1910-1静岡森林管理署 千本宿舎 住所給排水設備 平面図詳細静岡県沼津市千… | [入札公告(PDF : 159KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/sizuoka/attach/pdf/20261215_senbonshukusha-7.pdf>) / [入札説明書(PDF : 191KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/sizuoka/attach/pdf/20261215_senbonshukusha-1.pdf>) / [工事仕様書(PDF : 604KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/sizuoka/attach/pdf/20261215_senbonshukusha-3.pdf>) / [図面(PDF : 1,505KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/sizuoka/attach/pdf/20261215_senbonshukusha-4.pdf>) / [競争参加資格確認申請書（様式）ほか(PDF : 326KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/sizuoka/attach/pdf/20261215_senbonshukusha-5.pdf>) |
 | 岐阜県 | [08森生第124号高山市久々野クリーンセンターごみ焼却施設解体撤去工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei124.pdf>) | 岐阜県高山市 | 2026-12-14 | 2027-02-02 | 6) 廃材搬出時および受入場所等の写真を撮影すること | [08sinsei124\_01 （zip 5.6MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei124_01.zip>) / [08sinsei124\_02 （zip 9.1MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei124_02.zip>) / [申請書類 （zip 138.1KB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/sinseisyorui_08sinsei124.zip>) |
 | 岐阜県 | [08森生第123号高山市資源リサイクルセンター旧ごみ焼却施設解体撤去工事](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei123.pdf>) | 岐阜県高山市 | 2026-12-14 | 2027-02-02 | 置する杭については、杭位置、杭種、杭径、杭頭標高、残置高さ等を確認し、写真撮影及び測量により記録すること | [08sinsei123\_01 （zip 9.1MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei123_01.zip>) / [08sinsei123\_02 （zip 8.8MB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/08sinsei123_02.zip>) / [申請書類 （zip 138.1KB）](<https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/252/sinseisyorui_08sinsei123.zip>) |
@@ -114,7 +116,5 @@
 | 三重県 | [道路等除草業務委託（浜島町・阿児町地内）](<https://www.city.shima.mie.jp/material/files/group/7/1601shiyoushoR080909.pdf>) | 三重県志摩市 | 2026-08-26 | 原文を確認 | 職員の指示によるものとし、搬入記録(日時、搬入量、搬入回数)、搬入状況写真(搬入毎に撮影)を提出するものとする | [仕様書等 (圧縮ファイル: 1.2MB)](<https://www.city.shima.mie.jp/material/files/group/7/1604shiyoushoR080909.zip>) |
 | 三重県 | [道路等除草業務委託（阿児町・磯部町地内）](<https://www.city.shima.mie.jp/material/files/group/7/1501shiyoushoR080909.pdf>) | 三重県志摩市 | 2026-08-26 | 原文を確認 | 職員の指示によるものとし、搬入記録(日時、搬入量、搬入回数)、搬入状況写真(搬入毎に撮影)を提出するものとする | [仕様書等 (圧縮ファイル: 1.2MB)](<https://www.city.shima.mie.jp/material/files/group/7/1504shiyoushoR080909.zip>) |
 | 三重県 | [道路等除草業務委託（大王町・阿児町地内）](<https://www.city.shima.mie.jp/material/files/group/7/1401shiyoushoR080909.pdf>) | 三重県志摩市 | 2026-08-26 | 原文を確認 | 職員の指示によるものとし、搬入記録(日時、搬入量、搬入回数)、搬入状況写真(搬入毎に撮影)を提出するものとする | [仕様書等 (圧縮ファイル: 1.6MB)](<https://www.city.shima.mie.jp/material/files/group/7/1404shiyoushoR080909.zip>) |
-| 三重県 | [文岡中学校屋内運動場照明設備LED化工事](<https://www.city.shima.mie.jp/material/files/group/7/0701uchiwakeshotoR080909.pdf>) | 三重県志摩市 | 2026-08-26 | 原文を確認 | 利用の促進に関する法律、廃棄物の処理及び清掃に関する法律、そ 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部監修(令和5年版))に従い、工IV.施工仕様 の他関係法令に従い適正に処理し、監督職員に報告すること | [仕様書等 (圧縮ファイル: 1.9MB)](<https://www.city.shima.mie.jp/material/files/group/7/0704shiyoushoR080909.zip>) |
-| 三重県 | [旧大王放課後児童クラブほか1件解体工事](<https://www.city.shima.mie.jp/material/files/group/7/0301uchiwakeshotoR080909.pdf>) | 三重県志摩市 | 2026-08-26 | 原文を確認 | 黒板情報電子化を行う場合は、「デジタル工事写真の2) 工事中:営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部監修(令和5年版)) 2) 工事中:営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部監修(令和5年版)) に従い撮影するほか、監督員との協議による | [仕様書等 (圧縮ファイル: 13.0MB)](<https://www.city.shima.mie.jp/material/files/group/7/0304shiyoushoR080909.zip>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-18T10:09+09:00（収集時点）
+最終更新：2026-12-19T10:01+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**648件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**651件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 6 / 7
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 茨城県 | [【電子入札】【電子契約】短波長化による水中レーザー加工の高効率化：近赤外から紫外への展開作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00627.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-08-21 | 2026-10-22 | 加工時の撮影1) レーザー照射中および照射後の加工状態を記録するため、ビデオカメラ等を用いて撮影を行う | — |
+| 千葉県 | [松契一般第192号 特定事業場等水質検査業務委託（PDF：342KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0821gyoumu.files/192.pdf>) | 千葉県松戸市 | 2026-08-21 | 2026-08-27 | 7.採取日程8.写真撮影要領 現場における写真(全景、採取状況及び採取試料)を事業場毎に撮影すること | [松契一般第192号 設計図書（PDF：469KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0821gyoumu.files/192s.pdf>) |
+| 東京都 | [港区放課GO→おだいば運営事業候補者をプロポーザル方式により募集します](<https://www.city.minato.tokyo.jp/documents/179372/youkou.pdf>) | 東京都港区 | 2026-08-20 | 2026-10-26 | ら8月27日(木曜)午後5時までウ 見学時における注意事項会場の様子を写真・動画等で撮影する場合、個人情報保護の観点から、児童等の顔や氏名が特定できるような撮影は禁止します | [（別紙１）仕様書（PDF：519KB）](<https://www.city.minato.tokyo.jp/documents/179372/shiyousho.pdf>) |
 | 東京都 | [令和8年度皇居外苑清水濠雁木坂石垣復旧工事](<https://www.env.go.jp/garden/kokyogaien/4_sup/2022/sup_00144.html>) | 環境省皇居外苑 | 2026-08-20 | 2026-09-09 | サルデザイン 皇居ラン(マラソン)について 個人撮影について メディア取材、撮影について 駐車場について 校外学習について 団体利用について 案内板等設置等について 調達情報 フォトアルバム リンク集 国民公園一覧 皇居外苑 京都御苑 新宿御苑 千鳥ケ淵戦没者墓苑 環境省(法人番号1000012110001)皇居外苑管… | [入札説明書](<https://www.env.go.jp/garden/content/000423926.pdf>) / [特記仕様書等](<https://www.env.go.jp/garden/content/000423927.pdf>) |
 | 埼玉県 | [東清掃センター空調機点検等業務委託](<https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/554/252k.pdf>) | 埼玉県川越市 | 2026-08-20 | 原文を確認 | (2) 清掃及び点検作業の写真撮影を行うこと | [仕様書(川越市公告契約第252号) （PDF 915.1KB）](<https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/554/252s.pdf>) |
 | 埼玉県 | [自動車騒音常時監視業務委託](<https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/554/249k.pdf>) | 埼玉県川越市 | 2026-08-20 | 原文を確認 | なお、測定箇所は、概況が判別できるよう、周辺の写真撮影を行い、台帳を整理する | [仕様書(川越市公告契約第249号) （PDF 375.0KB）](<https://www.city.kawagoe.saitama.jp/_res/projects/default_project/_page_/001/022/554/249s.pdf>) |
@@ -113,8 +116,5 @@
 | 茨城県 | [【電子入札】【電子契約】LAN設備に係る仮想化基盤の構築](<https://keiyaku.jaea.go.jp/compe/02/pdf/0812C00345.pdf>) | 国立研究開発法人日本原子力研究開発機構福島 | 2026-07-22 | 原文を確認 | LAN サイネージPC鍵管理機光ファイバP.P光ファイバP.PVLAN映像配信装置バックアップサーバSA3610ファイル共有ストレージUnity XT380仮想化サーバ02RX2530 M5仮想化サーバ01RX2530 M5仮想化サーバ04RX2530 M5仮想化サーバ03RX2530 M5仮想化テストサーバProLi… | — |
 | 茨城県 | [【電子入札】【電子契約】R8新試験研究炉 建設候補地の地震計設置業務](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C02192.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-07-22 | 原文を確認 | (13) コア観察及びコアの写真撮影を実施し、柱状図を作成する | — |
 | 千葉県 | [【公募型プロポーザルを中止しました】野田市鈴木貫太郎記念館整備事業に係る公募型プロポーザルの実施について](<https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/050/892/koukoku170.pdf>) | 千葉県野田市 | 2026-07-22 | 2026-08-03 | ○・ 模型製作○・ 模型の写真撮影○・ 計画通知又は建築確認申請(建築基準関係規定(みなし規定を含む | [公告 （PDF 577.8 KB）](<https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/050/892/koukoku.pdf>) / [鈴木貫太郎記念館整備事業デザインビルド事業者選定公募型プロポーザル 実施要領 （PDF 204.0 KB）](<https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/050/892/jissiyourou2.pdf>) / [野田市公共建築設計業務委託共通仕様書 （PDF 166.2 KB）](<https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/050/892/sekkeikyoutuusiyou.pdf>) / [設計業務特記仕様書 （PDF 222.6 KB）](<https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/050/892/sekkeitokkisiyousyo2.pdf>) / [展示設計特記仕様書 （PDF 96.3 KB）](<https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/050/892/tenjitokkisiyou.pdf>) |
-| 埼玉県 | [【7月21日公告】公共下水道管改築工事（第10工区）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607211.files/8-601_602_koukoku.pdf>) | 埼玉県狭山市 | 2026-07-21 | 原文を確認 | 1 工事概要2 職務分担および緊急時の連絡体制3 工事記録写真撮影計画4 実施工程表5 工法6 主要機械7 主要資材8 材料設計および水理性能評価9 材料品質証明の内容10 前処理計画11 施工管理12 品質管理13 環境対策14 安全・衛生管理15 材料の製造から使用までの保管期間と保管方法16 材料の運搬方法17 … | [入札説明書（PDF・70KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607211.files/8-601-1_nyuusatusetumeisyo.pdf>) / [位置図（PDF・170KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607211.files/8-601-2_itizu.pdf>) / [仕様書（PDF・299KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607211.files/8-601-3_siyousyo.pdf>) / [特記仕様書（更生工法・自立管）（PDF・215KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607211.files/8-601-4_tokkisiyousyo_kouseikouhou.pdf>) / [特記仕様書（PDF・129KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607211.files/8-601-5_tokkisiyousyo.pdf>) |
-| 埼玉県 | [【7月21日公告】公共下水道管改築工事（第11工区）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607212.files/8-601_602_koukoku.pdf>) | 埼玉県狭山市 | 2026-07-21 | 原文を確認 | 1 工事概要2 職務分担および緊急時の連絡体制3 工事記録写真撮影計画4 実施工程表5 工法6 主要機械7 主要資材8 材料設計および水理性能評価9 材料品質証明の内容10 前処理計画11 施工管理12 品質管理13 環境対策14 安全・衛生管理15 材料の製造から使用までの保管期間と保管方法16 材料の運搬方法17 … | [入札説明書（PDF・70KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607212.files/8-602-1_nyuusatusetumeisyo.pdf>) / [位置図（PDF・294KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607212.files/8-602-2_itizu.pdf>) / [仕様書（PDF・296KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607212.files/8-602-3_siyousyo.pdf>) / [特記仕様書（PDF・1,488KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607212.files/8-602-4_tokkisiyousyo.pdf>) / [図面（PDF・2,650KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607212.files/8-602-6_zumen.pdf>) |
-| 神奈川県 | [逗子市庁舎LED照明更新工事](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8koukoku_tyosyaledkousinnkouzi.pdf>) | 神奈川県逗子市 | 2026-07-21 | 2026-08-05 | (工事写真)第9条 受注者は、工事中の写真を撮影し、工事着手前、施工中、完成時の工程順に整理編集し、工 事完了後写真帳(デジタルカメラ可)を提出すること | [02\_図面一式 （PDF 3.5 MB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8zumen_tyosyaledkousinnkouzi.pdf>) / [03\_設計書 （Excel 309.5 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8utiwake_tyosyaledkousinnkouzi.xls>) / [01\_仕様書 （PDF 1.3 MB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8siyo_tyosyaledkousinnkouzi.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-005.md) ｜ [次の100件](page-007.md)

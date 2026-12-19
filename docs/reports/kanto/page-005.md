@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-18T10:09+09:00（収集時点）
+最終更新：2026-12-19T10:01+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**648件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**651件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 5 / 7
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 神奈川県 | [令和８９年度団地再生設計に関する研修実施業務 （令和8年9月11日）](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43972_3.pdf>) | 独立行政法人都市再生機構本社 | 2026-09-11 | 2026-10-26 | 1団地再生設計研修に係る運営補助2建築基準法等研修に係る資料作成及び動画作成(3) 業務の詳細な説明業務の内容は、別添「令和8・9年度団地再生設計に関する研修実施業務仕様書」(以下「仕様書」という | [仕様書\[349KB\]](<https://www.ur-net.go.jp/orders/honsha/pdf/order_43972_4.pdf>) |
+| 茨城県 | [【電子入札】【電子契約】油圧式高速衝撃試験機の移設作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01388.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-09-11 | 2026-11-05 | 作業報告書は、各工程での代表的写真撮影を行い、その報告を行うこととする | — |
+| 千葉県 | [松契一般第219号 坂川散策路整備工事（PDF：371KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0911kouji2w.files/219.pdf>) | 千葉県松戸市 | 2026-09-11 | 2026-09-11 | 写真管理 写真撮影内容は目的を満足しているか | [松契一般第219号 設計図書（PDF：4,662KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0911kouji2w.files/219s.pdf>) |
 | 千葉県 | [松契一般第216号 新松戸現場事務所解体工事（PDF：143KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0911kouji1w.files/216.pdf>) | 千葉県松戸市 | 2026-09-11 | 2026-09-11 | 理人以外の検査とする)【工事完了後速やかに】報告1■工事写真(建築工事写真撮影基準に準拠)■1工事記録写真■2完成写真【工事完了後速やかに】写真帳写真帳11建1.2.4電1.2.4機1.2.4代表者■完成図PDF,CADデータCDもしくはDVD2建1.7.2電1.7.2機1.7.2□電子納品電子媒体電子媒体納品書CDも… | [松契一般第216号 設計図書（PDF：14,767KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0911kouji1w.files/216s.pdf>) |
 | 千葉県 | [松契一般第214号 日暮クリーンセンター機械式集じん機清掃業務委託（PDF：136KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0911gyoumu.files/214.pdf>) | 千葉県松戸市 | 2026-09-11 | 2026-09-17 | 作業前・作業中・作業完了等を写真撮影し、業務完了報告書とともに提出すること | [松契一般第214号 設計図書（PDF：275KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0911gyoumu.files/214s.pdf>) |
 | 神奈川県 | [105m 造波水路における吸い出し検知実験補助業務](<https://www.pari.go.jp/about/procurance/pdf/bid/3a7afe740b72b768370724622540aaa50b5c914b.pdf>) | 国立研究開発法人海上・港湾・航空技術研究所港湾空港技術研究所 | 2026-09-10 | 2026-10-05 | し、表4-23~5を用いて、波高、加速度を計測するとともに、その変状を撮影、録画する | [仕様書](<https://www.pari.go.jp/about/procurance/pdf/bid/4b035e92bb3bd2336957bc336e0a66d2785aad19.pdf>) |
@@ -113,8 +116,5 @@
 | 埼玉県 | [【8月21日公告】狭山市中部備蓄倉庫改修工事](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/8-25_koukoku.pdf>) | 埼玉県狭山市 | 2026-08-21 | 原文を確認 | (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を 行う | [入札説明書（PDF・146KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/8-25-1_nyuusatusetumeisyo.pdf>) / [図面一式（PDF・4,437KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/8-25-2_zumenissiki.pdf>) / [参考様式：内訳書（建設工事）（ワード・19KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/uchiwakekouji_202512.docx>) / [様式一式（工事・単体企業用）（ワード・105KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/kouhosyayousikitantai.doc>) |
 | 埼玉県 | [須賀小学校地域拠点施設建設工事](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/koukoku.pdf>) | 埼玉県宮代町 | 2026-08-21 | 2026-10-23 | ト粉塵飛散防止処理技術指針・同解説(日本建築センター)2018営繕工事写真撮影要領 (令和5年版) ※・構内舗装・排水設計基準 (令和4年版)4 解体工事により、請負者の責に帰すべき損害が生じた場合、請負者は 損害賠償その損害を賠償すること | [支給木材特記仕様書（地域拠点施設建設工事） (PDF形式、451.43KB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/mokuzai.pdf>) / [意匠図(1) （地域拠点施設建設工事）(PDF形式、74.48MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/isyou1.pdf>) / [意匠図(2)（地域拠点施設建設工事）(PDF形式、49.84MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/isyou2.pdf>) / [意匠図(3)（地域拠点施設建設工事） (PDF形式、53.27MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/isyou3.pdf>) / [構造図(1)（地域拠点施設建設工事）(PDF形式、67.63MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/kouzou1.pdf>) |
 | 東京都 | [国立文楽劇場照明設備改修（LED化１）工事](<https://www.ntj.jac.go.jp/assets/files/004_NYUSATSU/R8/R8_8/BUNRAKU_LED/0821_kokoku.pdf>) | 独立行政法人日本芸術文化振興会 | 2026-08-21 | 2026-10-07 | 無 指定部分○有 6.指定部分工期 年 月 日II 工 事 仕 様工事写真撮影要領(令和元年7月)○ 文部科学省電気設備工事標準図(特記基準)(平成31年版)(以下「文科標準図」という | [入札説明書等 (402.78KB)](<https://www.ntj.jac.go.jp/assets/files/004_NYUSATSU/R8/R8_8/BUNRAKU_LED/0821_setsumeisho.pdf>) / [工事概要 (632.79KB)](<https://www.ntj.jac.go.jp/assets/files/004_NYUSATSU/R8/R8_8/BUNRAKU_LED/0821_gaiyo.pdf>) |
-| 茨城県 | [【電子入札】【電子契約】短波長化による水中レーザー加工の高効率化：近赤外から紫外への展開作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00627.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-08-21 | 2026-10-22 | 加工時の撮影1) レーザー照射中および照射後の加工状態を記録するため、ビデオカメラ等を用いて撮影を行う | — |
-| 千葉県 | [松契一般第192号 特定事業場等水質検査業務委託（PDF：342KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0821gyoumu.files/192.pdf>) | 千葉県松戸市 | 2026-08-21 | 2026-08-27 | 7.採取日程8.写真撮影要領 現場における写真(全景、採取状況及び採取試料)を事業場毎に撮影すること | [松契一般第192号 設計図書（PDF：469KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0821gyoumu.files/192s.pdf>) |
-| 東京都 | [港区放課GO→おだいば運営事業候補者をプロポーザル方式により募集します](<https://www.city.minato.tokyo.jp/documents/179372/youkou.pdf>) | 東京都港区 | 2026-08-20 | 2026-10-26 | ら8月27日(木曜)午後5時までウ 見学時における注意事項会場の様子を写真・動画等で撮影する場合、個人情報保護の観点から、児童等の顔や氏名が特定できるような撮影は禁止します | [（別紙１）仕様書（PDF：519KB）](<https://www.city.minato.tokyo.jp/documents/179372/shiyousho.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-004.md) ｜ [次の100件](page-006.md)

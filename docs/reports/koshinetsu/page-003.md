@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-18T10:09+09:00（収集時点）
+最終更新：2026-12-19T10:01+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**237件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**239件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 3 / 3
 
@@ -16,6 +16,8 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 長野県 | [加沢 消火栓更新工事（第１工区）(掲載日:令和8年8月4日)](<https://www.city.tomi.nagano.jp/file/185367.pdf>) | 長野県東御市 | 2026-08-04 | 2026-08-25 | 事記録写真(1) 請負者は、工事着手に先立ち、「施行計画書 工事記録,写真撮影計画書」を作成し、係員に提出すること | [電子入札案件に紙入札により参加する場合の注意事項(pdf 129 kb)](<https://www.city.tomi.nagano.jp/file/183935.pdf>) / [02【特記仕様書】加沢 消火栓更新工事（第１工区）(pdf 176 kb)](<https://www.city.tomi.nagano.jp/file/185362.pdf>) / [04【公表単価一覧表】加沢 消火栓更新工事（第１工区）(pdf 46 kb)](<https://www.city.tomi.nagano.jp/file/185364.pdf>) / [05【平面図等】加沢 消火栓更新工事（第１工区）(pdf 35 kb)](<https://www.city.tomi.nagano.jp/file/185365.pdf>) / [06【金抜設計書】加沢 消火栓更新工事（第１工区）(pdf 2,966 kb)](<https://www.city.tomi.nagano.jp/file/185366.pdf>) |
+| 長野県 | [新屋 消火栓更新工事(掲載日:令和8年8月4日)](<https://www.city.tomi.nagano.jp/file/185377.pdf>) | 長野県東御市 | 2026-08-04 | 2026-08-25 | 事記録写真(1) 請負者は、工事着手に先立ち、「施行計画書 工事記録,写真撮影計画書」を作成し、係員に提出すること | [電子入札案件に紙入札により参加する場合の注意事項(pdf 129 kb)](<https://www.city.tomi.nagano.jp/file/183935.pdf>) / [02【特記仕様書】新屋 消火栓更新工事(pdf 176 kb)](<https://www.city.tomi.nagano.jp/file/185372.pdf>) / [04【平図面等】新屋 消火栓更新工事(pdf 35 kb)](<https://www.city.tomi.nagano.jp/file/185374.pdf>) / [05【公表単価一覧表】新屋 消火栓更新工事(pdf 54 kb)](<https://www.city.tomi.nagano.jp/file/185375.pdf>) / [06【金抜設計書】新屋 消火栓更新工事(pdf 3,068 kb)](<https://www.city.tomi.nagano.jp/file/185376.pdf>) |
 | 長野県 | [令和8年度 都市計画総務事業 駒ヶ根市都市計画情報データ作成業務委託](<https://www.city.komagane.nagano.jp/material/files/group/4/8080412001.zip>) | 長野県駒ケ根市 | 2026-08-04 | 2026-08-24 | (1)航空写真撮影成果(平成31年度駒ヶ根市税務課撮影成果)成果品 1式(2)「令和7年度駒ヶ根市都市計画基本図数値化業務委託」 成果品 1式(3)都市計画総括図データ 1式(4)用途地域図 1式(5)都市計画図書 1式(6)その他業務上のうえ必要と認められる資料 1式なお、乙は、貸与品及び支給品について、その受払状況… | [設計図書外 (圧縮ファイル: 2.5MB)](<https://www.city.komagane.nagano.jp/material/files/group/4/8080412002.zip>) |
 | 長野県 | [令和8年度 第3分団第1部詰所建設工事【建築一式工事Ａ・Ｂ・Ｃ級（市内本店）（支店・営業所の本店扱い含む）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080804_1_koukoku.files/1_1_koukoku_3_1_tumesyo.pdf>) | 長野県伊那市 | 2026-08-04 | 2026-08-25 | (引抜き試験を ・ 実施する ・ 実施しない )貫通個所の両面から写真撮影し、工事写真として提出する | [現況写真（PDF：393KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080804_1_koukoku.files/1_4_syasin_3_1_tumesyo.pdf>) / [図面（新築建築物）（PDF：5,677KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080804_1_koukoku.files/1_5_zumen_sintiku_3_1_tumesyo.pdf>) / [図面（既存建築物）（PDF：64KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/080804_1_koukoku.files/1_6_zumen_kizon_3_1_tumesyo.pdf>) |
 | 長野県 | [令和８年度 中川文化センター空調熱源交換工事](<https://www.vill.nakagawa.nagano.jp/uploaded/attachment/8468.pdf>) | 長野県中川村 | 2026-08-04 | 原文を確認 | は、下記によるものとする・無 ・手作業と機械作業の併用 という)、工事写真撮影要領に基づき工事を施工する | [03 設計図面等 \[PDFファイル／1.91MB\]](<https://www.vill.nakagawa.nagano.jp/uploaded/attachment/8471.pdf>) |

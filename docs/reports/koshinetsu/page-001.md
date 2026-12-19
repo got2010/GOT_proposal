@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-18T10:09+09:00（収集時点）
+最終更新：2026-12-19T10:01+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**237件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**239件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -16,6 +16,8 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 山梨県 | [小原西地内配水管布設替(その2)工事(明許)](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12754.pdf>) | 山梨県山梨市 | 2026-12-18 | 2026-12-25 | おいて指定機械であることを識別するラベルが確認できるように、建設機械を写真撮影し、工事写真綴りに添付すること | [第一般７６号 設計書 \[その他のファイル／4.85MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12747.zip>) |
+| 山梨県 | [小原東地内配水管布設替工事(明許)](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12753.pdf>) | 山梨県山梨市 | 2026-12-18 | 2026-12-25 | おいて指定機械であることを識別するラベルが確認できるように、建設機械を写真撮影し、工事写真綴りに添付すること | [第一般７５号 設計書 \[その他のファイル／4.47MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12746.zip>) |
 | 長野県 | [令和8年度 町単道路補修事業沢入橋補修工事（令和8年12月16日公告）](<https://www.town.tatsuno.lg.jp/material/files/group/3/01_kokoku1214.pdf>) | 長野県辰野町 | 2026-12-16 | 2027-01-14 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [2 設計書 (PDFファイル: 27.1KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/02_sekkeisyo1214.pdf>) / [3 特記仕様書 (PDFファイル: 177.7KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/03_tokkisiyo1214.pdf>) / [5 公表単価 (PDFファイル: 43.2KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/05_kohyotanka1214.pdf>) / [6 位置図 (PDFファイル: 301.3KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/06_itizu1214.pdf>) / [7 図面 (PDFファイル: 182.9KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/07_zumen1214.pdf>) |
 | 長野県 | [令和8年度 町単道路改良事業町道56号線外1工事（令和8年12月16日公告）](<https://www.town.tatsuno.lg.jp/material/files/group/3/01_kokoku1213.pdf>) | 長野県辰野町 | 2026-12-16 | 2027-01-14 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [2 設計書 (PDFファイル: 54.4KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/02_sekkeisyo1213.pdf>) / [3 特記仕様書 (PDFファイル: 177.4KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/03_tokkisiyo1213.pdf>) / [5 公表単価 (PDFファイル: 28.8KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/05_kohyotanka1213.pdf>) / [6 位置図 (PDFファイル: 307.4KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/06_itizu1213.pdf>) / [7 図面 (PDFファイル: 152.0KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/07_zumen1213.pdf>) |
 | 長野県 | [令和8年度 役場庁舎周辺照明LED化改修工事（令和8年12月16日公告）](<https://www.town.tatsuno.lg.jp/material/files/group/3/01_kokoku1211.pdf>) | 長野県辰野町 | 2026-12-16 | 2027-01-14 | 貫通個所の両面から写真撮影し、工事写真として提出する | [2 設計書 (PDFファイル: 536.6KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/02_sekkeisyo1211.pdf>) / [3 仕様書・図面 (PDFファイル: 2.2MB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/03_shiyouzumen1211.pdf>) / [4 工事内訳書 (Excelファイル: 35.0KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/04_utiwake1211.xls>) |
@@ -114,7 +116,5 @@
 | 長野県 | [8 令和8年度 国補保全松林健全化整備事業業務委託（上田第8区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86164.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／210KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86051.pdf>) / [仕様書 \[PDFファイル／326KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86052.pdf>) |
 | 長野県 | [7 令和8年度 国補保全松林健全化整備事業業務委託（丸子第2区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86163.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／211KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86047.pdf>) / [仕様書 \[PDFファイル／327KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86048.pdf>) |
 | 長野県 | [6 令和8年度 国補保全松林健全化整備事業業務委託（上田第9区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86162.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／210KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86043.pdf>) / [仕様書 \[PDFファイル／327KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86044.pdf>) |
-| 長野県 | [5 令和8年度 国補保全松林健全化整備事業業務委託（上田第7区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86161.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／211KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86039.pdf>) / [仕様書 \[PDFファイル／326KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86040.pdf>) |
-| 長野県 | [4 令和8年度 国補保全松林健全化整備事業業務委託（上田第6区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86160.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／210KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86035.pdf>) / [仕様書 \[PDFファイル／326KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86036.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

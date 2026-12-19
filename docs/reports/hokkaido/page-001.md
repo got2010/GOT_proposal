@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-18T10:09+09:00（収集時点）
+最終更新：2026-12-19T10:01+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：北海道
 
-**103件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**104件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 2
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 北海道 | [手術映像記録配信システム一式](<https://hokkaido-cc.hosp.go.jp/files/000265546.pdf>) | 独立行政法人国立病院機構北海道がんセンター | 2026-12-17 | 原文を確認 | 手術映像記録配信システム一式 | — |
 | 北海道 | [令和８年度ヒグマ安全対策に係るインバウンド向け映像等作成業務](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 環境省 | 2026-10-30 | 原文を確認 | 令和8年度ヒグマ安全対策に係るインバウンド向け映像等作成業務 | — |
 | 北海道 | [令和８年度ヒグマ安全対策に係るインバウンド向け映像等作成業務](<https://hokkaido.env.go.jp/procure/procure_00313.html>) | 環境省北海道地方環境事務所 | 2026-10-30 | 2026-11-19 | 令和8年度ヒグマ安全対策に係るインバウンド向け映像等作成業務 | — |
 | 北海道 | [６４７０２ 落石漁港外３港航空写真撮影](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-10-15 | 原文を確認 | 64702 落石漁港外3港航空写真撮影 | — |
@@ -115,6 +116,5 @@
 | 北海道 | [通信施設補修工事（PDF54KB)](<https://www.police.pref.hokkaido.lg.jp/joutuu/johotusin/nyusatu-kokuji/1-nyuusatu-koukoku/0817-asahikawa-tuusin.pdf>) | 国家公安委員会（警察庁）北海道警察情報通信部 | 2026-07-28 | 2026-08-17 | (特定資料並びに特定物件の複製及び写真撮影)第5条 乙は、主たる契約に定められている場合を除き、特定資料を複製し、又 は特定物件の見取図、試験成績表等の製作若しくは写真撮影をしようとすると きは、あらかじめ、甲の許可を受けるものとする | — |
 | 北海道 | [令和8年7月24日告示\_上台町地区配水管更新工事（第1工区）](<https://www.town.hokkaido-mori.lg.jp/material/files/group/4/20260724_1011_0101.pdf>) | 北海道森町 | 2026-07-24 | 原文を確認 | ・写真撮影により確認出来るようにする | [02\_告示別表 (PDFファイル: 272.6KB)](<https://www.town.hokkaido-mori.lg.jp/material/files/group/4/20260724_1011_0102.pdf>) / [03\_設計書 (PDFファイル: 554.4KB)](<https://www.town.hokkaido-mori.lg.jp/material/files/group/4/20260723_1011_0003.pdf>) / [04\_仕様書 (PDFファイル: 1.3MB)](<https://www.town.hokkaido-mori.lg.jp/material/files/group/4/20260723_1011_0004.pdf>) / [05\_図面 (PDFファイル: 1.1MB)](<https://www.town.hokkaido-mori.lg.jp/material/files/group/4/20260723_1011_0005.pdf>) / [06\_位置図 (PDFファイル: 140.2KB)](<https://www.town.hokkaido-mori.lg.jp/material/files/group/4/20260723_1011_0006.pdf>) |
 | 北海道 | [入札公告](<https://www.city.yubari.lg.jp/uploaded/life/10376_23999_misc.pdf>) | 北海道夕張市 | 2026-07-23 | 原文を確認 | ・写真撮影箇所は、原則清掃箇所(ガラス清掃については清掃対象の面)につき1箇所以上とするが、狭所箇所又は面等諸事情がある場合は、協議により提出を省略することを認める | [入札説明書 \[PDFファイル／92KB\]](<https://www.city.yubari.lg.jp/uploaded/life/10376_23989_misc.pdf>) / [夕張市拠点複合施設りすた床及びガラス定期清掃業務委託仕様書 \[PDFファイル／91KB\]](<https://www.city.yubari.lg.jp/uploaded/life/10376_23990_misc.pdf>) / [平面図 \[PDFファイル／620KB\]](<https://www.city.yubari.lg.jp/uploaded/life/10376_23995_misc.pdf>) |
-| 北海道 | [保健福祉センターエアハンドリングユニット（機械室）更新工事 別表 （PDF 133.0 KB）](<https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/005/713/r8/betsu0717_1.pdf>) | 北海道帯広市 | 2026-07-17 | 原文を確認 | 6301307. 工程写真は、営繕工事写真撮影要領 令和5年版(国土交通省大臣官房官庁営繕部整備課)による | [保健福祉センターエアハンドリングユニット（機械室）更新工事 設計図書 （PDF 1.9 MB）](<https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/005/713/r8/0717_1.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

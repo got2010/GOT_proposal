@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-18T10:09+09:00（収集時点）
+最終更新：2026-12-19T10:01+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**648件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**651件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 3 / 7
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 東京都 | [Ｒ９ー神奈川西住まいセンター消防用設備点検等業務 （令和8年10月22日）](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44298_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（神奈川地域） | 2026-10-22 | 2027-01-27 | に規定する消防設備士でなくても行える軽微な整備ホ 記録方法については、写真撮影(着手前後)による記録も行う | [仕様書\[16630KB\]](<https://www.ur-net.go.jp/orders/kanagawa/pdf/order_44298_4.pdf>) |
+| 東京都 | [Ｒ９ー東京北住まいセンター消防用設備点検等業務 （令和8年10月22日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44299_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-10-22 | 2027-01-27 | に規定する消防設備士でなくても行える軽微な整備ホ 記録方法については、写真撮影(着手前後)による記録も行う | [仕様書\[14657KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44299_4.pdf>) |
+| 東京都 | [Ｒ９ー東京東住まいセンター消防用設備点検等業務 （令和8年10月22日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44301_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-10-22 | 2027-01-27 | に規定する消防設備士でなくても行える軽微な整備ホ 記録方法については、写真撮影(着手前後)による記録も行う | [仕様書\[13777KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44301_4.pdf>) |
 | 東京都 | [Ｒ９ー城北住まいセンター消防用設備点検等業務 （令和8年10月22日）](<https://www.ur-net.go.jp/orders/east/pdf/order_44305_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部 | 2026-10-22 | 2027-01-27 | に規定する消防設備士でなくても行える軽微な整備ホ 記録方法については、写真撮影(着手前後)による記録も行う | [仕様書\[14055KB\]](<https://www.ur-net.go.jp/orders/east/pdf/order_44305_4.pdf>) |
 | 東京都 | [Ｒ９ー千葉西住まいセンター消防用設備点検等業務 （令和8年10月22日）](<https://www.ur-net.go.jp/orders/chiba/pdf/order_44304_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（千葉地域） | 2026-10-22 | 2027-01-27 | に規定する消防設備士でなくても行える軽微な整備ホ 記録方法については、写真撮影(着手前後)による記録も行う | [仕様書\[15197KB\]](<https://www.ur-net.go.jp/orders/chiba/pdf/order_44304_4.pdf>) |
 | 埼玉県 | [【10月21日公告】今宿雨水管人孔部改築工事（第3工区）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610211.files/8-607_koukoku.pdf>) | 埼玉県狭山市 | 2026-10-21 | 原文を確認 | 1 工事概要2 職務分担および緊急時の連絡体制3 工事記録写真撮影計画4 実施工程表5 工法6 主要機械7 主要資材8 材料設計および水理性能評価9 材料品質証明の内容10 施工管理11 品質管理12 環境対策13 安全・衛生管理14 材料の製造から使用までの保管期間と保管方法15 材料の運搬方法16 工事記録等の管理… | [入札説明書（PDF・65KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610211.files/8-607-1_nyuusatusetumeisyo.pdf>) / [位置図（PDF・446KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610211.files/8-607-2_itizu.pdf>) / [仕様書（PDF・189KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610211.files/8-607-3_siyousyo.pdf>) / [特記仕様書（更生工事）（PDF・130KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610211.files/8-607-4_tokkisiyousyo_kousei.pdf>) / [特記仕様書（PDF・109KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202610211.files/8-607-5_tokkisiyousyo.pdf>) |
@@ -113,8 +116,5 @@
 | 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（ハーモネスタワー松原団地他１団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44076_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（埼玉地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[1436KB\]](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44076_3.pdf>) / [仕様書\[20071KB\]](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44076_4.pdf>) |
 | 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（コンフォール草加団地他１団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44077_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（埼玉地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[1463KB\]](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44077_3.pdf>) / [仕様書\[20130KB\]](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44077_4.pdf>) |
 | 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（コンフォール東鳩ヶ谷団地他１団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44089_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（埼玉地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[1504KB\]](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44089_3.pdf>) / [仕様書\[22327KB\]](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44089_4.pdf>) |
-| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（かわつるグリーンタウン新鶴団地他２団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44090_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（埼玉地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[19121KB\]](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44090_3.pdf>) / [仕様書\[23880KB\]](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44090_4.pdf>) |
-| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（若葉台団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44091_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（埼玉地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[18844KB\]](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44091_3.pdf>) / [仕様書\[19027KB\]](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44091_4.pdf>) |
-| 東京都 | [【ＵＲコミュニティ】ＵＲ賃貸住宅団地内一般清掃等業務（アクティ川越団地他１団地） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44092_2.pdf>) | 独立行政法人都市再生機構東日本賃貸住宅本部（埼玉地域） | 2026-09-17 | 2026-12-02 | -1-102-83-54-350技術提案書本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[18965KB\]](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44092_3.pdf>) / [仕様書\[20841KB\]](<https://www.ur-net.go.jp/orders/saitama/pdf/order_44092_4.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-002.md) ｜ [次の100件](page-004.md)
