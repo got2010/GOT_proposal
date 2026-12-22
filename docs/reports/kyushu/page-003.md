@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-21T09:53+09:00（収集時点）
+最終更新：2026-12-22T12:00+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県
 
-**242件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**243件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 3 / 3
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 宮崎県 | [令和9年度自動車税納税通知書等印字・封入封緘業務委託の入札公告](<https://www.pref.miyazaki.lg.jp/zeimu/kense/chotatsu/2027jizeinoutsuitaku.html>) | 宮崎県 | 2026-08-03 | 2026-08-18 | ンスキャラバン業務委託に係る企画提案競技について 令和8年度明るい選挙啓発動画作品コンテスト業務委託企画提案競技の実施について 県内観光機運醸成CMプロモーション業務委託企画提案競技の実施について 令和8年度デジタル導入による業務刷新支援業務に関する情報提供依頼 | [入札説明書（PDF：190KB）](<https://www.pref.miyazaki.lg.jp/documents/111407/111407_20260803140740-1.pdf>) / [仕様書（PDF：1,499KB）](<https://www.pref.miyazaki.lg.jp/documents/111407/111407_20260803140814-1.pdf>) |
 | 宮崎県 | [宮崎県生活情報センター警備業務の条件付一般競争入札について](<https://www.pref.miyazaki.lg.jp/shouhi/kense/chotatsu/20260708084651.html>) | 宮崎県 | 2026-08-03 | 2026-09-01 | ンスキャラバン業務委託に係る企画提案競技について 令和8年度明るい選挙啓発動画作品コンテスト業務委託企画提案競技の実施について 県内観光機運醸成CMプロモーション業務委託企画提案競技の実施について 令和8年度デジタル導入による業務刷新支援業務に関する情報提供依頼 | [入札説明資料一式（PDF：5,360KB）](<https://www.pref.miyazaki.lg.jp/documents/110760/110760_20260728133208-1.pdf>) |
 | 大分県 | [一般競争入札「アーティストバンク推進事業に係るイベント開催支援業務委託」を行います（文化振興課）](<https://www.city.oita.oita.jp/o016/documents/01koukokubun_r8poartmonth.pdf>) | 大分県大分市 | 2026-08-03 | 2026-08-17 | 2記録撮影・映像撮影市が指定する撮影者(POART登録アーティスト)に、記録撮影・映像撮影費として45万円(税抜)を支払うこと | [仕様書（PDF：669KB）](<https://www.city.oita.oita.jp/o016/documents/02shiyousho_r8poartmonth.pdf>) / [仕様書別紙（PDF：373KB）](<https://www.city.oita.oita.jp/o016/documents/03shiyousho_besshi_r8poartmonth.pdf>) |
 | 佐賀県 | [令和８年度電源立地地域対策交付金玄海町防災情報伝達システム（同報系）再整備事業 基本・実施設計業務委託の施行に伴う一般競争入札の実施について](<https://www.town.genkai.lg.jp/uploaded/attachment/8345.pdf>) | 佐賀県玄海町 | 2026-07-31 | 原文を確認 | (1) 土木建築工事(2) 測量業務(土地の測量、地図の調整及び測量用写真の撮影であって、政令で定めるもの以外のもの)、土木建築に関する調査及び工事の設計2 前金払の対象となる経費の範囲は、当該工事の材料費、労務費、機械器具の賃借料、機械購入費(当該工事において償却される割合に相当する額に限る | [仕様書 \[PDFファイル／221KB\]](<https://www.town.genkai.lg.jp/uploaded/attachment/8336.pdf>) / [切抜設計書 \[PDFファイル／81KB\]](<https://www.town.genkai.lg.jp/uploaded/attachment/8337.pdf>) / [郵便入札の留意事項 \[Wordファイル／76KB\]](<https://www.town.genkai.lg.jp/uploaded/attachment/8338.docx>) / [様式集 \[その他のファイル／58KB\]](<https://www.town.genkai.lg.jp/uploaded/attachment/8339.zip>) / [玄海町建設工事等入札・契約執行要綱 \[PDFファイル／234KB\]](<https://www.town.genkai.lg.jp/uploaded/attachment/8340.pdf>) |

@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-21T09:53+09:00（収集時点）
+最終更新：2026-12-22T12:00+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**651件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**655件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 6 / 7
 
@@ -16,6 +16,10 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 東京都 | [平山季重ふれあい館冷暖房機修繕](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-2760-01.pdf>) | 東京都日野市 | 2026-08-21 | 2026-09-16 | なお、写真の撮影位置がわかるよう位置記載をした図面を添付すること | [仕様書 （PDF 175.7KB）](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-2760-02.pdf>) / [図面 （PDF 1.9MB）](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-2760-03.pdf>) |
+| 埼玉県 | [【8月21日公告】狭山市中部備蓄倉庫改修工事](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/8-25_koukoku.pdf>) | 埼玉県狭山市 | 2026-08-21 | 原文を確認 | (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を 行う | [入札説明書（PDF・146KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/8-25-1_nyuusatusetumeisyo.pdf>) / [図面一式（PDF・4,437KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/8-25-2_zumenissiki.pdf>) / [参考様式：内訳書（建設工事）（ワード・19KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/uchiwakekouji_202512.docx>) / [様式一式（工事・単体企業用）（ワード・105KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/kouhosyayousikitantai.doc>) |
+| 埼玉県 | [須賀小学校地域拠点施設建設工事](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/koukoku.pdf>) | 埼玉県宮代町 | 2026-08-21 | 2026-10-23 | ト粉塵飛散防止処理技術指針・同解説(日本建築センター)2018営繕工事写真撮影要領 (令和5年版) ※・構内舗装・排水設計基準 (令和4年版)4 解体工事により、請負者の責に帰すべき損害が生じた場合、請負者は 損害賠償その損害を賠償すること | [支給木材特記仕様書（地域拠点施設建設工事） (PDF形式、451.43KB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/mokuzai.pdf>) / [意匠図(1) （地域拠点施設建設工事）(PDF形式、74.48MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/isyou1.pdf>) / [意匠図(2)（地域拠点施設建設工事）(PDF形式、49.84MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/isyou2.pdf>) / [意匠図(3)（地域拠点施設建設工事） (PDF形式、53.27MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/isyou3.pdf>) / [構造図(1)（地域拠点施設建設工事）(PDF形式、67.63MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/kouzou1.pdf>) |
+| 東京都 | [国立文楽劇場照明設備改修（LED化１）工事](<https://www.ntj.jac.go.jp/assets/files/004_NYUSATSU/R8/R8_8/BUNRAKU_LED/0821_kokoku.pdf>) | 独立行政法人日本芸術文化振興会 | 2026-08-21 | 2026-10-07 | 無 指定部分○有 6.指定部分工期 年 月 日II 工 事 仕 様工事写真撮影要領(令和元年7月)○ 文部科学省電気設備工事標準図(特記基準)(平成31年版)(以下「文科標準図」という | [入札説明書等 (402.78KB)](<https://www.ntj.jac.go.jp/assets/files/004_NYUSATSU/R8/R8_8/BUNRAKU_LED/0821_setsumeisho.pdf>) / [工事概要 (632.79KB)](<https://www.ntj.jac.go.jp/assets/files/004_NYUSATSU/R8/R8_8/BUNRAKU_LED/0821_gaiyo.pdf>) |
 | 茨城県 | [【電子入札】【電子契約】短波長化による水中レーザー加工の高効率化：近赤外から紫外への展開作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0804C00627.pdf>) | 国立研究開発法人日本原子力研究開発機構敦賀 | 2026-08-21 | 2026-10-22 | 加工時の撮影1) レーザー照射中および照射後の加工状態を記録するため、ビデオカメラ等を用いて撮影を行う | — |
 | 千葉県 | [松契一般第192号 特定事業場等水質検査業務委託（PDF：342KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0821gyoumu.files/192.pdf>) | 千葉県松戸市 | 2026-08-21 | 2026-08-27 | 7.採取日程8.写真撮影要領 現場における写真(全景、採取状況及び採取試料)を事業場毎に撮影すること | [松契一般第192号 設計図書（PDF：469KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/R8-0821gyoumu.files/192s.pdf>) |
 | 東京都 | [港区放課GO→おだいば運営事業候補者をプロポーザル方式により募集します](<https://www.city.minato.tokyo.jp/documents/179372/youkou.pdf>) | 東京都港区 | 2026-08-20 | 2026-10-26 | ら8月27日(木曜)午後5時までウ 見学時における注意事項会場の様子を写真・動画等で撮影する場合、個人情報保護の観点から、児童等の顔や氏名が特定できるような撮影は禁止します | [（別紙１）仕様書（PDF：519KB）](<https://www.city.minato.tokyo.jp/documents/179372/shiyousho.pdf>) |
@@ -112,9 +116,5 @@
 | 茨城県 | [【電子入札】【電子契約】令和8年度 HTTR地震観測システムのうち屋内加速度計等に関する保守・点検作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01093.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-07-23 | 2026-09-16 | また、採寸作業時の写真を撮影する | — |
 | 茨城県 | [【電子入札】【電子契約】施設照明の交換及び電源系統変更作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01122.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-07-23 | 2026-09-09 | 15.機密保持構内の写真等撮影は、許可を受けた場合以外は原則として禁止する | — |
 | 茨城県 | [【電子入札】【電子契約】再処理第4変電所受変電設備点検等作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C03012.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-07-23 | 2026-09-18 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
-| 東京都 | [（一般競争入札公告）令和8年度国民健康・栄養調査オンラインシステムの構築・運用・保守一式（総合評価落札方式）](<https://www.nibn.go.jp/procurement/2026/2026-0710-1114-65.html>) | 国立研究開発法人医薬基盤・健康・栄養研究所国立健康・栄養研究所 | 2026-07-22 | 2026-09-17 | 操作マニュアル、運用・保守手順書、教育資料(本システムの概要資料、操作動画、FAQ 等を想定)を作成すること | [入札説明書.pdf](<https://www.nibn.go.jp/procurement/2026/documents/nyusatsu0722-3.pdf>) |
-| 茨城県 | [【電子入札】【電子契約】LAN設備に係る仮想化基盤の構築](<https://keiyaku.jaea.go.jp/compe/02/pdf/0812C00345.pdf>) | 国立研究開発法人日本原子力研究開発機構福島 | 2026-07-22 | 原文を確認 | LAN サイネージPC鍵管理機光ファイバP.P光ファイバP.PVLAN映像配信装置バックアップサーバSA3610ファイル共有ストレージUnity XT380仮想化サーバ02RX2530 M5仮想化サーバ01RX2530 M5仮想化サーバ04RX2530 M5仮想化サーバ03RX2530 M5仮想化テストサーバProLi… | — |
-| 茨城県 | [【電子入札】【電子契約】R8新試験研究炉 建設候補地の地震計設置業務](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C02192.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-07-22 | 原文を確認 | (13) コア観察及びコアの写真撮影を実施し、柱状図を作成する | — |
-| 千葉県 | [【公募型プロポーザルを中止しました】野田市鈴木貫太郎記念館整備事業に係る公募型プロポーザルの実施について](<https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/050/892/koukoku170.pdf>) | 千葉県野田市 | 2026-07-22 | 2026-08-03 | ○・ 模型製作○・ 模型の写真撮影○・ 計画通知又は建築確認申請(建築基準関係規定(みなし規定を含む | [公告 （PDF 577.8 KB）](<https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/050/892/koukoku.pdf>) / [鈴木貫太郎記念館整備事業デザインビルド事業者選定公募型プロポーザル 実施要領 （PDF 204.0 KB）](<https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/050/892/jissiyourou2.pdf>) / [野田市公共建築設計業務委託共通仕様書 （PDF 166.2 KB）](<https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/050/892/sekkeikyoutuusiyou.pdf>) / [設計業務特記仕様書 （PDF 222.6 KB）](<https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/050/892/sekkeitokkisiyousyo2.pdf>) / [展示設計特記仕様書 （PDF 96.3 KB）](<https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/050/892/tenjitokkisiyou.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-005.md) ｜ [次の100件](page-007.md)

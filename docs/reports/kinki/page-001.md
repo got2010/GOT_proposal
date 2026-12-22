@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-21T09:53+09:00（収集時点）
+最終更新：2026-12-22T12:00+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
 
-**305件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**307件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 4
 
@@ -29,6 +29,8 @@
 | 兵庫県 | [宝塚市広報番組制作業務委託に係る公募型プロポーザル](<https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/057/657/boshuyoko.pdf>) | 兵庫県宝塚市 | 2026-08-05 | 原文を確認 | 宝塚市広報番組制作業務委託に係る公募型プロポーザル | [業務仕様書 （PDF 345.9 KB）](<https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/057/657/2_gyomusiyosho.pdf>) / [資料2\_秘密保持等に関する特記仕様書 （PDF 196.0 KB）](<https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/057/657/2_himituhojitounikansurutoltukisiyousho.pdf>) |
 | 京都府 | [令和8年度きょうとプレコン推進事業（幼児期から中学生等を対象とした教育プログラムに係るデザイン・動画作成事業）](<https://www.pref.kyoto.jp/kosodate/news/2026/purecon-sougouhyoka.html>) | 京都府 | 2026-08-03 | 2027-03-31 | 令和8年度きょうとプレコン推進事業(幼児期から中学生等を対象とした教育プログラムに係るデザイン・動画作成事業) | [総合評価競争入札公告（PDF：264KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/01_koukoku.pdf>) / [入札説明書（PDF：228KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/02_nyuusatusetumeisyo_1.pdf>) / [(別紙1)業務委託仕様書（PDF：267KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/03_siyousyo.pdf>) / [(別紙2)企画提案書作成要領（PDF：137KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/03_sakuseiyouryou.pdf>) / [落札者決定基準（PDF：52KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/15_ketteikizyunn.pdf>) |
 | 京都府 | [令和８年度京都市美術館所蔵品撮影業務](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/432372.htm>) | 京都府京都市 | 2026-07-27 | 原文を確認 | 令和8年度京都市美術館所蔵品撮影業務 | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./432372_12_07241115.pdf>) |
+| 京都府 | [令和９年度個人市民税・府民税・森林環境税の課税のあらましの作成](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/400053.htm>) | 京都府京都市 | 2026-12-21 | 原文を確認 | 11の納品時には、封入封緘委託事業者の作業場所への納品状況を把握可能な写真を撮影、もしくは配送先から受領印を徴取し、後日税制課担当者に提出すること | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/./400053_12_12151504.pdf>) |
+| 京都府 | [粗大ごみ処理手数料券製造](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/400055.htm>) | 京都府京都市 | 2026-12-21 | 原文を確認 | シールを貼った大型ごみの写真を撮影・保存していただくと、シールがはがれていても確認のうえ収集できる場合があります | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/./400055_12_12151537.pdf>) |
 | 京都府 | [（単価契約）南部クリーンセンター焼却残灰運搬業務](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/200258.htm>) | 京都府京都市 | 2026-12-18 | 2027-02-15 | 査証及び提出書類記載内容と申請車両との照合確認、計量、目視、作動確認、写真撮影等である | [入札公告](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/./200258_01_12151423.pdf>) / [入札説明書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/./200258_02_12151423.pdf>) / [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/./200258_03_12151423.pdf>) |
 | 京都府 | [（単価契約）東北部クリーンセンター焼却残灰運搬業務](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/200259.htm>) | 京都府京都市 | 2026-12-18 | 2027-02-15 | 査証及び提出書類記載内容と申請車両との照合確認、計量、目視、作動確認、写真撮影等である | [入札公告](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/./200259_01_12151429.pdf>) / [入札説明書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/./200259_02_12151429.pdf>) / [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/./200259_03_12151429.pdf>) |
 | 京都府 | [（単価契約）北部クリーンセンター焼却残灰運搬業務](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/200260.htm>) | 京都府京都市 | 2026-12-18 | 2027-02-15 | 査証及び提出書類記載内容と申請車両との照合確認、計量、目視、作動確認、写真撮影等である | [入札公告](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/./200260_01_12151431.pdf>) / [入札説明書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/./200260_02_12151431.pdf>) / [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2027/./200260_03_12151431.pdf>) |
@@ -114,7 +116,5 @@
 | 奈良県 | [安全・安心カメラ整備業務](<https://www.city.kashihara.nara.jp/material/files/group/20/5083001118.pdf>) | 奈良県橿原市 | 2026-10-30 | 2026-11-12 | に、地方自治体等の公共団体における同種業務(インターネット回線を介して記録映像の確認が可能なカメラ整備)の契約実績を1件以上有していること | — |
 | 兵庫県 | [B01 宍粟材活用児童生徒用学習机購入](<https://www.city.shiso.lg.jp/material/files/group/29/261030_B01_1_shisouzaijidouseitoyougakushuutsukue_koukokusho.pdf>) | 兵庫県宍粟市 | 2026-10-30 | 原文を確認 | 納入時に物品の写真を各校1枚撮影し提出すること | [仕様書等](<https://www.city.shiso.lg.jp/material/files/group/29/261030_B01_5_shisouzaijidouseitoyougakushuutsukue_shiyousho.pdf>) |
 | 京都府 | [（単価契約）東北部クリーンセンター搬入路の維持管理パトロール及び凍結防止剤散布作業 ほか](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/200528.htm>) | 京都府京都市 | 2026-10-30 | 原文を確認 | 及び除雪作業を行った日については、作業箇所の作業前後の状況が確認できる写真を撮影し、上記報告書原本とともに提出するものとする | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./200528_12_10281644.pdf>) |
-| 京都府 | [令和８年度家庭ごみ細組成調査](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/454720.htm>) | 京都府京都市 | 2026-10-30 | 原文を確認 | 、種類別の総重量及び個数・充電式電池及びその内蔵製品以外の個数(3) 写真撮影通常調査及び特別調査について、サンプリング状況、分類作業状況及び分類後の試料の状況が分かる写真を撮影すること | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./454720_12_10261718.pdf>) |
-| 京都府 | [境港指向灯改良改修工事](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kou22/kou22-koukoku.pdf>) | 海上保安庁第八管区海上保安本部 | 2026-10-29 | 2026-11-20 | 建築改修工事標準仕様書(機械設備工事編)・建築工事標準詳細図・営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部監修)・土木工事共通仕様書(国土交通省)・電気通信設備工事共通仕様書(国土交通省大臣官房技術調査課電気通信室編集)・建築工事標準仕様書(JASS)(日本建築学会)・港湾工事共通仕様書(国土交通省港湾局) 全て… | [入札説明書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kou22/kou22-nyuusetu.pdf>) / [仕様書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kou22/kou22-siyousyo.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)
