@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-22T12:00+09:00（収集時点）
+最終更新：2026-12-23T10:56+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**655件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**658件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 7
 
@@ -63,6 +63,9 @@
 | 東京都 | [2027（令和９）年国民生活基礎調査マニュアル動画・広報用動画改修業務一式](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 厚生労働省 | 2026-08-05 | 2026-09-09 | 2027(令和9)年国民生活基礎調査マニュアル動画・広報用動画改修業務一式 | — |
 | 東京都 | [緊急地震速報20周年映像資料の制作](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-07-29 | 2026-08-19 | 緊急地震速報20周年映像資料の制作 | — |
 | 東京都 | [令和７年度新宿御苑日本館御殿工事（Ⅰ）展示映像撮影業務（総合評価落札方式）](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 環境省 | 2026-07-23 | 2026-08-05 | 令和7年度新宿御苑日本館御殿工事(I)展示映像撮影業務(総合評価落札方式) | — |
+| 東京都 | [政府統計共同利用システムの設計開発、運用保守及びサービス提供](<https://www.nstac.go.jp/sys/files/nyusatsu20261222.pdf>) | 独立行政法人統計センター | 2026-12-22 | 2027-02-22 | 変更運用管理機関L07 ヘルプ操作動画機能 M07.1 ヘルプ操作動画機能 操作動画を配信e-Statヘルプ機能に構築 廃止一般利用者L08 ユーザデータの移行 M08.1 ユーザデータの移行 旧ユーザIDを使用しているユーザについて、現行ユーザIDへの移行を可能とする | [説明書(PDF:3,498KB） ※(注意）参照](<https://www.nstac.go.jp/sys/files/nyusatsus20261222.pdf>) |
+| 茨城県 | [【電子入札】【電子契約】国内で実施する核不拡散・核セキュリティ人材育成支援業務に関する労働者派遣契約](<https://keiyaku.jaea.go.jp/compe/02/pdf/0901C00038.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-12-22 | 原文を確認 | (5) 上記業務に関する資料の作成及び教材・動画資料の編集等 | — |
+| 茨城県 | [【電子入札】【電子契約】「2026年度事業報告書」の制作](<https://keiyaku.jaea.go.jp/compe/02/pdf/0801C00827.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-12-22 | 2027-03-02 | (4) 写真撮影原子力機構の役員の写真撮影を行うこと | — |
 | 東京都 | [世田谷区マイナンバーカードセンター業務委託（単価契約）に関する公募型プロポーザルの実施について](<https://www.city.setagaya.lg.jp/documents/37221/koukokubunn.pdf>) | 東京都世田谷区 | 2026-12-21 | 2027-02-26 | ナンバーカードセンター・フロア案内業務・マイナンバーカード申請における写真撮影事務・バックヤード業務・マイナポータル操作支援等業務・マイナンバーカード申請・交付受付事務(臨時窓口)2(仮称)第二マイナンバーカードセンター・フロア案内業務・マイナンバーカード申請における写真撮影事務・マイナポータル操作支援等業務・マイナン… | [02\_企画提案要求説明書兼実施要領（PDF：269KB）](<https://www.city.setagaya.lg.jp/documents/37221/kikakuteiannyoukyuusetumeisyokennzixtusiyouryou.pdf>) / [03\_仕様書（PDF：2,994KB）](<https://www.city.setagaya.lg.jp/documents/37221/siyousyo.pdf>) |
 | 茨城県 | [【電子入札】【電子契約】HTTR品質マネジメント業務等に関する労働者派遣契約](<https://keiyaku.jaea.go.jp/compe/02/pdf/0903C00051.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-12-21 | 原文を確認 | 究所イントラの部課室インフォの更新3玄関等のパネルの更新4見学者対応、写真撮影等(管理区域含む)(4) 官庁対応業務原子力関連施設で従事した経験を生かし、下記の業務に対応すること | — |
 | 茨城県 | [【電子入札】【電子契約】TUCコンデンサ内蔵空調機更新作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C05419.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-12-21 | 2027-02-15 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
@@ -113,8 +116,5 @@
 | 神奈川県 | [ダイオキシン類排出源測定分析業務委託](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8koukoku_daiokisinnhaisyutusokutei.pdf>) | 神奈川県逗子市 | 2026-12-01 | 2026-12-16 | (作業写真)第8条 受注者は、作業中の写真を撮影し、業務着手前、施工中、完成時の工程順に整理編集し、作業完了後写真帳を提出すること | [02\_図面等一式 （PDF 520.2 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8zumen_daiokisinnhaisyutusokutei.pdf>) / [01\_仕様書一式 （PDF 171.3 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8siyo_daiokisinnhaisyutusokutei.pdf>) |
 | 神奈川県 | [最終処分場残余容量測量業務委託](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8koukoku_saisyusobunnzyosokuryo.pdf>) | 神奈川県逗子市 | 2026-12-01 | 2026-12-16 | (作業写真)第8条 受注者は、作業中の写真を撮影し、業務着手前、施工中、完成時の工程順に整理編集し、作業完了後写真帳を提出すること | [02\_図面一式 （PDF 443.3 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8zumen_saisyusobunnzyosokuryo.pdf>) / [01\_仕様書一式 （PDF 147.4 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8siyo_saisyusobunnzyosokuryo.pdf>) |
 | 東京都 | [江戸川区マイナンバーカード交付等関連業務委託に係るプロポーザルの実施](<https://www.city.edogawa.tokyo.jp/documents/75523/jisshiyoryo_1.pdf>) | 東京都江戸川区 | 2026-11-30 | 2027-01-06 | に関する業務ケ マイナポータル(オンライン資格確認用)設定支援業務コ 写真撮影対応サ 広報業務(申請支援業務を含む)シ 対応内容の記録及び報告ス 問い合わせ対応等に基づいた質疑応答集の更新セ その他付随する業務2 業務の内容ア 案内業務(a) マイナンバーカードの交付及び更新等の手続対象者が来庁時に、予約状況を確認し待… | [江戸川区マイナンバーカード交付等関連業務委託仕様書（PDF：223KB）](<https://www.city.edogawa.tokyo.jp/documents/75523/shiyosho.pdf>) |
-| 栃木県 | [佐野市立葛生義務教育学校スクールバス運行業務委託](<https://www.city.sano.lg.jp/material/files/group/18/081130d01.pdf>) | 栃木県佐野市 | 2026-11-30 | 2026-12-08 | 行に従事する運転手は、業務開始前に市が指定する性暴力防止に関する研修(研修動画の視聴等)を受講すること | [入札説明書 (PDFファイル: 172.8KB)](<https://www.city.sano.lg.jp/material/files/group/18/081130d02.pdf>) / [仕様書 (PDFファイル: 901.5KB)](<https://www.city.sano.lg.jp/material/files/group/18/081130d03.pdf>) |
-| 栃木県 | [佐野市立あそ野学園義務教育学校スクールバス運行業務委託](<https://www.city.sano.lg.jp/material/files/group/18/081130c01.pdf>) | 栃木県佐野市 | 2026-11-30 | 2026-12-08 | 行に従事する運転手は、業務開始前に市が指定する性暴力防止に関する研修(研修動画の視聴等)を受講すること | [入札説明書 (PDFファイル: 172.8KB)](<https://www.city.sano.lg.jp/material/files/group/18/081130c02.pdf>) / [仕様書 (PDFファイル: 970.0KB)](<https://www.city.sano.lg.jp/material/files/group/18/081130c03.pdf>) |
-| 東京都 | [令和９年度国立能楽堂高木等剪定業務委託](<https://www.ntj.jac.go.jp/assets/files/03_chotatsu/noh/2026/11/kokoku_koboku.pdf>) | 独立行政法人日本芸術文化振興会 | 2026-11-30 | 2027-01-14 | (3)実施状況を作業記録写真として撮影、整理する | [入札説明書等 (353.97KB)](<https://www.ntj.jac.go.jp/assets/files/03_chotatsu/noh/2026/11/setsumeisho_koboku.pdf>) / [仕様書等 (528.35KB)](<https://www.ntj.jac.go.jp/assets/files/03_chotatsu/noh/2026/11/shiyosho_koboku.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

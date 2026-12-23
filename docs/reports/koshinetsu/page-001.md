@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-22T12:00+09:00（収集時点）
+最終更新：2026-12-23T10:56+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**239件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**241件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -16,6 +16,8 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 長野県 | [5 塩川小学校 教員住宅解体工事](<https://www.city.ueda.nagano.jp/uploaded/attachment/88150.pdf>) | 長野県上田市 | 2026-12-22 | 2027-01-21 | を行い、工事日誌へ記載するほか、点検内容等を別書面に記録し、実施状況の写真を撮影すること | [設計書 \[PDFファイル／126KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/88153.pdf>) / [設計図 \[PDFファイル／720KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/88155.pdf>) |
+| 長野県 | [（8.12.22公告）令和8年度 千曲市弓道場屋根・外壁塗装改修工事(PDFファイル:326.7KB)](<https://www.city.chikuma.lg.jp/material/files/group/11/090119-01.pdf>) | 長野県千曲市 | 2026-12-22 | 原文を確認 | 1千曲市杭瀬下二丁目1番地・写真のサイズ及び整備 a 工事中に撮影する写真は工程順に撮影箇所等を記入して整理する | [図面等(PDFファイル:4MB)](<https://www.city.chikuma.lg.jp/material/files/group/11/090119-03.pdf>) |
 | 山梨県 | [小原西地内配水管布設替(その2)工事(明許)](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12754.pdf>) | 山梨県山梨市 | 2026-12-18 | 2026-12-25 | おいて指定機械であることを識別するラベルが確認できるように、建設機械を写真撮影し、工事写真綴りに添付すること | [第一般７６号 設計書 \[その他のファイル／4.85MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12747.zip>) |
 | 山梨県 | [小原東地内配水管布設替工事(明許)](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12753.pdf>) | 山梨県山梨市 | 2026-12-18 | 2026-12-25 | おいて指定機械であることを識別するラベルが確認できるように、建設機械を写真撮影し、工事写真綴りに添付すること | [第一般７５号 設計書 \[その他のファイル／4.47MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12746.zip>) |
 | 長野県 | [令和8年度 町単道路補修事業沢入橋補修工事（令和8年12月16日公告）](<https://www.town.tatsuno.lg.jp/material/files/group/3/01_kokoku1214.pdf>) | 長野県辰野町 | 2026-12-16 | 2027-01-14 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [2 設計書 (PDFファイル: 27.1KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/02_sekkeisyo1214.pdf>) / [3 特記仕様書 (PDFファイル: 177.7KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/03_tokkisiyo1214.pdf>) / [5 公表単価 (PDFファイル: 43.2KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/05_kohyotanka1214.pdf>) / [6 位置図 (PDFファイル: 301.3KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/06_itizu1214.pdf>) / [7 図面 (PDFファイル: 182.9KB)](<https://www.town.tatsuno.lg.jp/material/files/group/3/07_zumen1214.pdf>) |
@@ -114,7 +116,5 @@
 | 長野県 | [2 令和8年度 国補保全松林健全化整備事業業務委託（武石第2区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86158.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／211KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86027.pdf>) / [仕様書 \[PDFファイル／327KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86028.pdf>) |
 | 長野県 | [9 令和8年度 国補保全松林健全化整備事業業務委託（上田第10区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86165.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／211KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86055.pdf>) / [仕様書 \[PDFファイル／327KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86056.pdf>) |
 | 長野県 | [8 令和8年度 国補保全松林健全化整備事業業務委託（上田第8区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86164.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／210KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86051.pdf>) / [仕様書 \[PDFファイル／326KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86052.pdf>) |
-| 長野県 | [7 令和8年度 国補保全松林健全化整備事業業務委託（丸子第2区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86163.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／211KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86047.pdf>) / [仕様書 \[PDFファイル／327KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86048.pdf>) |
-| 長野県 | [6 令和8年度 国補保全松林健全化整備事業業務委託（上田第9区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86162.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／210KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86043.pdf>) / [仕様書 \[PDFファイル／327KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86044.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-22T12:00+09:00（収集時点）
+最終更新：2026-12-23T10:56+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：鳥取県 島根県 岡山県 広島県 山口県
 
-**276件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**277件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -24,6 +24,7 @@
 | 岡山県 | [岡山県立倉敷天城高等学校 映像音響配信装置一式に係る一般競争入札（条件付）の実施について](<https://www.pref.okayama.jp/uploaded/life/1061805_10291120_misc.pdf>) | 岡山県 | 2026-10-21 | 原文を確認 | 岡山県立倉敷天城高等学校 映像音響配信装置一式に係る一般競争入札(条件付)の実施について | — |
 | 岡山県 | [中国職業能力開発大学校広報用動画の制作業務について（中国能開大） (PDF 191 KB)](<https://www.jeed.go.jp/location/shibu/okayama/q2k4vk000002zr26-att/aj91gk0000005fjm.pdf>) | 独立行政法人高齢・障害・求職者雇用支援機構岡山支部 | 2026-09-11 | 2026-09-18 | 中国職業能力開発大学校広報用動画の制作業務について(中国能開大) (PDF 191 KB) | — |
 | 岡山県 | [令和８年度岡山市固定資産航空写真撮影業務委託](<https://keiyaku.city.okayama.jp/webftp/itaku/2026025875.pdf>) | 岡山県岡山市 | 2026-09-01 | 原文を確認 | 令和8年度岡山市固定資産航空写真撮影業務委託 | [1](<https://keiyaku.city.okayama.jp/webftp/itaku/2026025875_1.zip>) |
+| 広島県 | [安佐北区内道路附属物点検業務（令和８年度）](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640143600101.pdf>) | 広島県広島市 | 2026-12-22 | 2027-01-14 | 滞水や腐食等の異常の有無を確認するとともに、基部内面をデジタルカメラで写真撮影すること | [04 仕様書等](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640143600104.pdf>) |
 | 広島県 | [ペアシティ三原西館カーリフト更新工事（建築主体工事）](<https://www.city.mihara.hiroshima.jp/uploaded/attachment/168646.pdf>) | 広島県三原市 | 2026-12-15 | 2027-01-07 | ・完成写真(竣工写真)の撮影を外注する場合は、撮影データを三原市が利用することについての承諾書を提出す ること | [仕様書等](<https://www.city.mihara.hiroshima.jp/uploaded/attachment/168650.pdf>) |
 | 広島県 | [中区内道路附属物点検業務（令和８年度）](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640140200101.pdf>) | 広島県広島市 | 2026-12-11 | 2026-12-23 | 滞水や腐食等の異常の有無を確認するとともに、基部内面をデジタルカメラで写真撮影すること | [03 仕様書等](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640140200103.pdf>) / [04 業務委託設計書](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640140200104.pdf>) |
 | 山口県 | [下関運動公園内有料駐車場電源及び通信設備等設置業務の条件付き一般競争入札の参加者を募集します。](<https://www.city.shimonoseki.lg.jp/uploaded/life/167057_661846_misc.pdf>) | 山口県下関市 | 2026-12-09 | 2027-01-06 | ・防犯カメラで撮影した映像は、下関市総合体育館の事務所にて常時確認できる状態にすること | [仕様書 \[PDFファイル／1.38MB\]](<https://www.city.shimonoseki.lg.jp/uploaded/life/167057_661847_misc.pdf>) / [調査申込書 \[Wordファイル／9KB\]](<https://www.city.shimonoseki.lg.jp/uploaded/life/167057_661850_misc.docx>) |
@@ -115,6 +116,5 @@
 | 広島県 | [r80928\_koukoku.pdf](<https://www.union.hiroshima-water.lg.jp/file/business/itakuekimu/h-hiroshima/r80928_koukoku.pdf>) | 東広島事務所広島県東広島市 | 2026-09-28 | 2026-10-15 | 漏水分布図(PDF形式)3 漏水調査票 1式4 作業日報 1式5 作業写真帳 1式撮影頻度については一覧表のとおりとする | [仕様書\[PDF/7,700KB\]](<https://www.union.hiroshima-water.lg.jp/file/business/itakuekimu/h-hiroshima/r80928_shiyousho.pdf>) |
 | 岡山県 | [無人航空機（ドローン）の購入](<https://www.maff.go.jp/chushi/nyusatsu/buppin_ekimu/attach/pdf/index-186.pdf>) | 農林水産省中国四国農政局 | 2026-09-28 | 2026-11-05 | カメラ(可視カメラ)(ア)有効画素数静止画時:約2,000万画素(イ)動画撮影画質4K / 30pでの撮影が可能なこと | [仕様書(PDF : 105KB)](<https://www.maff.go.jp/chushi/nyusatsu/buppin_ekimu/attach/pdf/index-187.pdf>) |
 | 山口県 | [令和8年度 普通河川綿屋川河川改良工事に伴う建物等事前調査業務の条件付き一般競争入札を実施します。](<https://www.city.shimonoseki.lg.jp/uploaded/attachment/100478.pdf>) | 山口県下関市 | 2026-09-25 | 2026-10-16 | なうこと)(エ)その他調査の作成に必要な事項(オ)損傷箇所については、写真撮影を行なう | [仕様書 \[PDFファイル／810KB\]](<https://www.city.shimonoseki.lg.jp/uploaded/attachment/100479.pdf>) |
-| 山口県 | [令和8年度管渠布設工事補助第1工区](<https://www.city.hikari.lg.jp/material/files/group/22/01koukoku_R8kankyofusetukoujihojyo1kouku.pdf>) | 山口県光市 | 2026-09-25 | 2026-10-08 | 況に応じ、工事着手前には施工箇所周辺の外構、建物等について状況確認し、写真撮影を行うこと | [積算内容確認の手引き (PDFファイル: 95.1KB)](<https://www.city.hikari.lg.jp/material/files/group/22/02sekisannaiyounotetuzuki_R8kankyofusetukoujihojyo1kouku.pdf>) / [現場説明書 (PDFファイル: 530.8KB)](<https://www.city.hikari.lg.jp/material/files/group/22/07genbasetumeisyo_R8kankyofusetukoujihojyo1kouku.pdf>) / [位置図 (PDFファイル: 298.3KB)](<https://www.city.hikari.lg.jp/material/files/group/22/08itizu_R8kankyofusetukoujihojyo1kouku.pdf>) / [設計書表紙 (PDFファイル: 43.4KB)](<https://www.city.hikari.lg.jp/material/files/group/22/09sekkeisyohyousi_R8kankyofusetukoujihojyo1kouku.pdf>) / [設計書 (PDFファイル: 117.7KB)](<https://www.city.hikari.lg.jp/material/files/group/22/09sekkeisyo_R8kankyofusetukoujihojyo1kouku.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

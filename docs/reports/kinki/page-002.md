@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-22T12:00+09:00（収集時点）
+最終更新：2026-12-23T10:56+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
 
-**307件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**309件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 4
 
@@ -16,6 +16,8 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 兵庫県 | [B01 宍粟材活用児童生徒用学習机購入](<https://www.city.shiso.lg.jp/material/files/group/29/261030_B01_1_shisouzaijidouseitoyougakushuutsukue_koukokusho.pdf>) | 兵庫県宍粟市 | 2026-10-30 | 原文を確認 | 納入時に物品の写真を各校1枚撮影し提出すること | [仕様書等](<https://www.city.shiso.lg.jp/material/files/group/29/261030_B01_5_shisouzaijidouseitoyougakushuutsukue_shiyousho.pdf>) |
+| 京都府 | [（単価契約）東北部クリーンセンター搬入路の維持管理パトロール及び凍結防止剤散布作業 ほか](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/200528.htm>) | 京都府京都市 | 2026-10-30 | 原文を確認 | 及び除雪作業を行った日については、作業箇所の作業前後の状況が確認できる写真を撮影し、上記報告書原本とともに提出するものとする | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./200528_12_10281644.pdf>) |
 | 京都府 | [令和８年度家庭ごみ細組成調査](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/454720.htm>) | 京都府京都市 | 2026-10-30 | 原文を確認 | 、種類別の総重量及び個数・充電式電池及びその内蔵製品以外の個数(3) 写真撮影通常調査及び特別調査について、サンプリング状況、分類作業状況及び分類後の試料の状況が分かる写真を撮影すること | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./454720_12_10261718.pdf>) |
 | 京都府 | [境港指向灯改良改修工事](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kou22/kou22-koukoku.pdf>) | 海上保安庁第八管区海上保安本部 | 2026-10-29 | 2026-11-20 | 建築改修工事標準仕様書(機械設備工事編)・建築工事標準詳細図・営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部監修)・土木工事共通仕様書(国土交通省)・電気通信設備工事共通仕様書(国土交通省大臣官房技術調査課電気通信室編集)・建築工事標準仕様書(JASS)(日本建築学会)・港湾工事共通仕様書(国土交通省港湾局) 全て… | [入札説明書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kou22/kou22-nyuusetu.pdf>) / [仕様書](<https://www.kaiho.mlit.go.jp/08kanku/nyuusatu/tenpu/R8/kouji_fune/kou22/kou22-siyousyo.pdf>) |
 | 大阪府 | [見積書提出期限：11月13日 上馬伏分隊車庫解体工事](<https://www.city.kadoma.osaka.jp/material/files/group/6/01youriyo1028.pdf>) | 大阪府門真市 | 2026-10-28 | 2026-11-13 | 0以上※ 工事着手前から工事完了までの各工程ごとに、上空アングルの定点写真の撮影を行うこと | [08 設計図書1 (PDFファイル: 120.1KB)](<https://www.city.kadoma.osaka.jp/material/files/group/6/08sekkeitosyo120261028.pdf>) / [09 設計図書2 (PDFファイル: 1.2MB)](<https://www.city.kadoma.osaka.jp/material/files/group/6/09sekkeitosyo220261028.pdf>) |
@@ -114,7 +116,5 @@
 | 大阪府 | [UR賃貸住宅団地内一般清掃等業務（さざなみプラザ第七団地）（大阪住まいセンター） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44148_2.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-09-17 | 2026-12-02 | 18 様式4-711020本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[1670KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44148_3.pdf>) / [仕様書\[1697KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44148_4.pdf>) |
 | 大阪府 | [UR賃貸住宅団地内一般清掃等業務（江坂団地他3団地）（千里住まいセンター） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44153_2.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-09-17 | 2026-12-02 | 18 様式4-711020本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[1836KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44153_3.pdf>) / [仕様書\[2491KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44153_4.pdf>) |
 | 大阪府 | [UR賃貸住宅団地内一般清掃等業務（ルミナス箕面の森二番街団地他2団地）（千里住まいセンター） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44154_2.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-09-17 | 2026-12-02 | 18 様式4-711020本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[1785KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44154_3.pdf>) / [仕様書\[2218KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44154_4.pdf>) |
-| 大阪府 | [UR賃貸住宅団地内一般清掃等業務（オークタウン東茨木団地）（千里住まいセンター） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44155_2.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-09-17 | 2026-12-02 | 18 様式4-711020本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[1679KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44155_3.pdf>) / [仕様書\[1542KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44155_4.pdf>) |
-| 大阪府 | [UR賃貸住宅団地内一般清掃等業務（水無瀬駅前団地）（千里住まいセンター） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44156_2.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-09-17 | 2026-12-02 | 18 様式4-711020本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[1681KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44156_3.pdf>) / [仕様書\[1497KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44156_4.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

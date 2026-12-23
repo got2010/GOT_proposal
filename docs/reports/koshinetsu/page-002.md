@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-22T12:00+09:00（収集時点）
+最終更新：2026-12-23T10:56+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**239件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**241件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 3
 
@@ -16,6 +16,8 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 長野県 | [7 令和8年度 国補保全松林健全化整備事業業務委託（丸子第2区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86163.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／211KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86047.pdf>) / [仕様書 \[PDFファイル／327KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86048.pdf>) |
+| 長野県 | [6 令和8年度 国補保全松林健全化整備事業業務委託（上田第9区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86162.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／210KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86043.pdf>) / [仕様書 \[PDFファイル／327KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86044.pdf>) |
 | 長野県 | [5 令和8年度 国補保全松林健全化整備事業業務委託（上田第7区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86161.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／211KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86039.pdf>) / [仕様書 \[PDFファイル／326KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86040.pdf>) |
 | 長野県 | [4 令和8年度 国補保全松林健全化整備事業業務委託（上田第6区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86160.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／210KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86035.pdf>) / [仕様書 \[PDFファイル／326KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86036.pdf>) |
 | 長野県 | [令和8年度 通り町駐車場舗装修繕工事【舗装工事Ａ・Ｂ・Ｃ級（市内本店）（支店・営業所の本店扱い含む）（一抜け方式4番）】](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/081006_9_koukoku.files/9_1_koukoku_tooricho_tyuusyajo.pdf>) | 長野県伊那市 | 2026-10-06 | 2026-10-20 | 設機械を使用する場合、現場代理人は施工現場において、使用する建設機械の写真撮影を行い、監督員に提出するものとする | [仕様書（PDF：45KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/081006_9_koukoku.files/9_4_siyou_tooricho_tyuusyajo.pdf>) / [特記仕様書（PDF：157KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/081006_9_koukoku.files/9_5_tokki_tooricho_tyuusyajo.pdf>) / [位置図（PDF：5,212KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/081006_9_koukoku.files/9_6_itizu_tooricho_tyuusyajo.pdf>) / [図面（PDF：281KB）](<https://www.inacity.jp/shisei/nyusatsu_keiyaku/kokoku_consultant/081006_9_koukoku.files/9_7_zumen_tooricho_tyuusyajo.pdf>) |
@@ -114,7 +116,5 @@
 | 山梨県 | [山梨市有害鳥獣処理施設建設1期工事](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11727.pdf>) | 山梨県山梨市 | 2026-08-06 | 2026-08-20 | おいて指定機械であることを識別するラべルが確認できるように、建設機械を写真撮影し、監督員に提出するものとする | [第一般44号 設計書 \[その他のファイル／11.42MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11711.zip>) |
 | 山梨県 | [市営小原団地A棟外壁改修工事](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11725.pdf>) | 山梨県山梨市 | 2026-08-06 | 2026-08-20 | 築工事標準仕様書(建築工事編)(令和7年版)」(以下「標仕」・営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部整備課監修 令和5年版)内部足場 種別 ※脚立、足場板等 \[表3.7.1\]\[3.7.2\]\[3.8.2、3\]\[表3.8.3、4\]・工事の着手に先立ち、工事の総合的な計画をまとめた総合施工計画書を作成し、監督職員… | [第一般43号 設計書 \[その他のファイル／3.47MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11710.zip>) |
 | 山梨県 | [山梨市民会館発電機設備更新工事](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11724.pdf>) | 山梨県山梨市 | 2026-08-06 | 2026-08-20 | 工事報告書には月間工程表、工事写真(定点撮影を含む)を添付する | [第一般42号 設計書 \[その他のファイル／2.45MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11709.zip>) |
-| 山梨県 | [橋梁定期点検業務委託](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11723.pdf>) | 山梨県山梨市 | 2026-08-06 | 2026-08-20 | 交通状況、交通規制の要否、近接手段等について現場の概況を調査して記録(写真撮影を含む)すること | [第一般41号 設計書 \[その他のファイル／18.02MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11708.zip>) |
-| 山梨県 | [令和8年8月26日一般競争入札予定（サンコーポラス祖母石住宅1号棟外壁他改修工事）](<https://www.city.nirasaki.lg.jp/material/files/group/1/koukoku700.docx>) | 山梨県韮崎市 | 2026-08-04 | 2026-08-26 | また、処分施設への搬入時、運搬車両(ステッカー等)を写真撮影し、運搬経路図と共に監督員に提出すること | [設計書(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/5081000700sekkeisho.pdf>) / [設計書(Excel)](<https://www.city.nirasaki.lg.jp/material/files/group/1/5081000700sekkeisho2.xlsx>) / [特記仕様書(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/5081000700tokkisiyousho.pdf>) / [図面(PDF)](<https://www.city.nirasaki.lg.jp/material/files/group/1/5081000700zumenn.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

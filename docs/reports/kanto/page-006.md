@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-22T12:00+09:00（収集時点）
+最終更新：2026-12-23T10:56+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**655件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**658件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 6 / 7
 
@@ -16,6 +16,9 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 東京都 | [港区放課GO→クラブあざぶ運営事業候補者をプロポーザル方式により募集します](<https://www.city.minato.tokyo.jp/documents/179838/20260821111853.pdf>) | 東京都港区 | 2026-08-23 | 2026-10-22 | 8年9月3日(木)午後5時までウ 見学時における注意事項・会場の様子を写真・動画等で撮影する場合、個人情報保護の観点から、児童等の顔や氏名が特定できるような撮影は禁止します | [【別紙1】仕様書（PDF：854KB）](<https://www.city.minato.tokyo.jp/documents/179838/20260821112227.pdf>) |
+| 東京都 | [港区放課GO→クラブなんざん運営事業候補者をプロポーザル方式により募集します](<https://www.city.minato.tokyo.jp/documents/179839/20260821122330.pdf>) | 東京都港区 | 2026-08-23 | 2026-10-22 | 8年9月2日(水)午後5時までウ 見学時における注意事項・会場の様子を写真・動画等で撮影する場合、個人情報保護の観点から、児童等の顔や氏名が特定できるような撮影は禁止します | [【別紙1】仕様書（PDF：893KB）](<https://www.city.minato.tokyo.jp/documents/179839/20260821122358.pdf>) |
+| 東京都 | [港区放課GO→クラブひがしまち運営事業候補者をプロポーザル方式により募集します](<https://www.city.minato.tokyo.jp/documents/179840/20260821120522.pdf>) | 東京都港区 | 2026-08-23 | 2026-10-22 | 8年9月2日(水)午後5時までウ 見学時における注意事項・会場の様子を写真・動画等で撮影する場合、個人情報保護の観点から、児童等の顔や氏名が特定できるような撮影は禁止します | [【別紙1】仕様書（PDF：854KB）](<https://www.city.minato.tokyo.jp/documents/179840/20260821120553.pdf>) |
 | 東京都 | [平山季重ふれあい館冷暖房機修繕](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-2760-01.pdf>) | 東京都日野市 | 2026-08-21 | 2026-09-16 | なお、写真の撮影位置がわかるよう位置記載をした図面を添付すること | [仕様書 （PDF 175.7KB）](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-2760-02.pdf>) / [図面 （PDF 1.9MB）](<https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/446/2026-2760-03.pdf>) |
 | 埼玉県 | [【8月21日公告】狭山市中部備蓄倉庫改修工事](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/8-25_koukoku.pdf>) | 埼玉県狭山市 | 2026-08-21 | 原文を確認 | (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を 行う | [入札説明書（PDF・146KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/8-25-1_nyuusatusetumeisyo.pdf>) / [図面一式（PDF・4,437KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/8-25-2_zumenissiki.pdf>) / [参考様式：内訳書（建設工事）（ワード・19KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/uchiwakekouji_202512.docx>) / [様式一式（工事・単体企業用）（ワード・105KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202608211.files/kouhosyayousikitantai.doc>) |
 | 埼玉県 | [須賀小学校地域拠点施設建設工事](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/koukoku.pdf>) | 埼玉県宮代町 | 2026-08-21 | 2026-10-23 | ト粉塵飛散防止処理技術指針・同解説(日本建築センター)2018営繕工事写真撮影要領 (令和5年版) ※・構内舗装・排水設計基準 (令和4年版)4 解体工事により、請負者の責に帰すべき損害が生じた場合、請負者は 損害賠償その損害を賠償すること | [支給木材特記仕様書（地域拠点施設建設工事） (PDF形式、451.43KB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/mokuzai.pdf>) / [意匠図(1) （地域拠点施設建設工事）(PDF形式、74.48MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/isyou1.pdf>) / [意匠図(2)（地域拠点施設建設工事）(PDF形式、49.84MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/isyou2.pdf>) / [意匠図(3)（地域拠点施設建設工事） (PDF形式、53.27MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/isyou3.pdf>) / [構造図(1)（地域拠点施設建設工事）(PDF形式、67.63MB)](<https://www.town.miyashiro.lg.jp/cmsfiles/contents/0000026/26697/kouzou1.pdf>) |
@@ -113,8 +116,5 @@
 | 東京都 | [世田谷区発達障害相談・療育センター等運営事業委託に係るプロポーザルの実施について](<https://www.city.setagaya.lg.jp/documents/34310/00_koukoku.pdf>) | 東京都世田谷区 | 2026-07-23 | 2026-09-04 | 研修の実施にあたっては動画配信を活用するなど、新型コロナウイルス感染症の発生状況に関わらず、参加者が受講しやすいよう工夫すること | [実施要領兼説明書（PDF：271KB）](<https://www.city.setagaya.lg.jp/documents/34310/01_jisshiyouryou.pdf>) |
 | 埼玉県 | [【7月23日公告】堀兼浄水場・水野配水場緊急遮断弁更新実施設計業務委託](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607232.files/8-708_koukoku.pdf>) | 埼玉県狭山市 | 2026-07-23 | 原文を確認 | なお、現場調査時に現場写真を撮影し、整理のうえ成果品と共に提出する | [入札説明書（PDF・105KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607232.files/8-708-1_nyuusatusetumeisyo.pdf>) / [位置図（PDF・119KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607232.files/8-708-2_itizu.pdf>) / [仕様書（PDF・183KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607232.files/8-708-3_siyousyo.pdf>) / [特記仕様書（PDF・215KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607232.files/8-708-4_tokkisiyousyo.pdf>) / [参考図（PDF・540KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/zyougesuihachu/202607232.files/8-708-5_sankouzu.pdf>) |
 | 埼玉県 | [【7月23日公告】狭山市中部備蓄倉庫改修工事](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607231.files/8-16_koukoku.pdf>) | 埼玉県狭山市 | 2026-07-23 | 原文を確認 | (6)改修工事等を施工する場合、施工する前後に工事対象箇所の写真撮影を 行う | [入札説明書（PDF・146KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607231.files/8-16-1_nyuusatusetumeisyo.pdf>) / [図面一式（PDF・4,438KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607231.files/8-16-2_zumenissiki.pdf>) / [参考様式：内訳書（建設工事）（ワード・19KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607231.files/uchiwakekouji_202512.docx>) / [様式一式（工事・単体企業用）（ワード・105KB）](<https://www.city.sayama.saitama.jp/jigyo/nyusatsu/hacchukeiyaku/nyusatukoukoku/hachyuanken/202607231.files/kouhosyayousikitantai.doc>) |
-| 茨城県 | [【電子入札】【電子契約】令和8年度 HTTR地震観測システムのうち屋内加速度計等に関する保守・点検作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01093.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-07-23 | 2026-09-16 | また、採寸作業時の写真を撮影する | — |
-| 茨城県 | [【電子入札】【電子契約】施設照明の交換及び電源系統変更作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0803C01122.pdf>) | 国立研究開発法人日本原子力研究開発機構大洗 | 2026-07-23 | 2026-09-09 | 15.機密保持構内の写真等撮影は、許可を受けた場合以外は原則として禁止する | — |
-| 茨城県 | [【電子入札】【電子契約】再処理第4変電所受変電設備点検等作業](<https://keiyaku.jaea.go.jp/compe/02/pdf/0802C03012.pdf>) | 国立研究開発法人日本原子力研究開発機構本部 | 2026-07-23 | 2026-09-18 | 2.10 作業報告書及び写真撮影(1) 作業報告書1 作業結果の各項目、測定結果に対して、異常の有無の判定を記載すること | — |
 
 [この地域の目次](README.md) ｜ [前の100件](page-005.md) ｜ [次の100件](page-007.md)
