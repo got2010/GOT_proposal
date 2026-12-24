@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-23T10:56+09:00（収集時点）
+最終更新：2026-12-24T11:09+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：徳島県 香川県 愛媛県 高知県
 
-**188件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**190件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 2
 
@@ -16,6 +16,8 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 高知県 | [(建第08088号)出口橋長寿命化修繕工事【9月16日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_ken08088.pdf>) | 高知県香南市 | 2026-09-11 | 2026-10-13 | 数を用いて体積を算出して設計数量を バーが写るよう運搬車後面のデジタル写真撮影をする | [金抜き設計書 (PDFファイル: 422.2KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_ken08088.pdf>) / [公表単価一覧表 (PDFファイル: 57.4KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kouhyoutanka_ken08088.pdf>) / [数量計算書 (PDFファイル: 1.8MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/suryou_ken08088.pdf>) / [位置図 (PDFファイル: 474.0KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_ken08088.pdf>) / [図面 (PDFファイル: 1.9MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/zumen_ken08088.pdf>) |
+| 高知県 | [(こ第08061号)香我美おれんじ保育所・香我美幼稚園改修工事（電気設備）【9月16日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_kodai08061.pdf>) | 高知県香南市 | 2026-09-11 | 2026-10-09 | 写真の撮り方は、「国土交通省大臣官房官庁営繕部監修 営繕工事写真撮影要領(平成28年版による 工事写真撮影ガイドブック 電気設備工事編 平成30年版」による | [金抜き設計書 (PDFファイル: 293.9KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_kodai08061gou.pdf>) / [位置図 (PDFファイル: 552.2KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_kodai08061gou.pdf>) / [実施図 (PDFファイル: 4.8MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/jisshizu-kodai08061gou.pdf>) |
 | 高知県 | [(こ第08060号)香我美おれんじ保育所・香我美幼稚園改修工事(建築主体)【9月16日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_kodai08060.pdf>) | 高知県香南市 | 2026-09-11 | 2026-10-23 | ・III ・IV)積雪区分 建設省告示第1455号 別表( )※ 工事写真撮影ガイドブック 建築工事編及び解体工事編 国土交通大臣官房官庁営繕部監修区分令和4年度版標準仕様書(建築工事編)(令和4年版)」(以下、「改修標準仕様書」という)により、改修標準仕様書(令和4年版)」(以下、「標準仕様書」という)による | [金抜き設計書 (PDFファイル: 445.3KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_kodai08060.pdf>) / [位置図 (PDFファイル: 551.8KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_kodai08060.pdf>) / [実施図 (PDFファイル: 2.7MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/jisshizu-kodai08060.pdf>) |
 | 高知県 | [令和8年度（町単）仁淀川町簡易水道 土居配水区一ノ谷配水池改修工事](<https://www.town.niyodogawa.lg.jp/download/?t=LD&id=3392&fid=23930>) | 高知県仁淀川町 | 2026-09-10 | 原文を確認 | 真工事期間中は監督員の指示により、工事の施工状況及び管理状況、その他の写真を撮影し整理しておくこと | [金抜設計書（PDF：1.73MB）](<https://www.town.niyodogawa.lg.jp/download/?t=LD&id=3392&fid=23931>) |
 | 徳島県 | [市道中町線配水管布設替工事](<https://www.city.anan.tokushima.jp/docs/2026090800021/file_contents/20260909-2.pdf>) | 徳島県阿南市 | 2026-09-09 | 原文を確認 | 受注者は、工事全般にわたって、監督員の指示により、工事過程を段階的に撮影、編集して工事検査の際写真帳として提出しなければならない | [市道中町線配水管布設替工事 3.特記仕様書\[PDF：256KB\]](<https://www.city.anan.tokushima.jp/docs/2026090800021/file_contents/20260909-2-3.pdf>) / [市道中町線配水管布設替工事 4.設計書\[PDF：583KB\]](<https://www.city.anan.tokushima.jp/docs/2026090800021/file_contents/20260909-2-4.pdf>) / [市道中町線配水管布設替工事 6.位置図\[PDF：257KB\]](<https://www.city.anan.tokushima.jp/docs/2026090800021/file_contents/20260909-2-6.pdf>) / [市道中町線配水管布設替工事 7.図面\[PDF：1.38MB\]](<https://www.city.anan.tokushima.jp/docs/2026090800021/file_contents/20260909-2-7.pdf>) |

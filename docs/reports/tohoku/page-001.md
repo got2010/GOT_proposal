@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-23T10:56+09:00（収集時点）
+最終更新：2026-12-24T11:09+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：青森県 岩手県 宮城県 秋田県 山形県 福島県
 
-**341件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**343件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 4
 
@@ -23,6 +23,8 @@
 | 秋田県 | [【東北地整 秋田】秋田河川国道事務所管内航空写真撮影業務](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-08-17 | 2026-09-16 | 【東北地整 秋田】秋田河川国道事務所管内航空写真撮影業務 | — |
 | 岩手県 | [【東北地整 北上川ダム統管】北上川ダム統管航空写真撮影業務](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 国土交通省 | 2026-07-21 | 原文を確認 | 【東北地整 北上川ダム統管】北上川ダム統管航空写真撮影業務 | — |
 | 岩手県 | [龍泉洞洞内解説映像コンテンツ制作業務にかかる公募型プロポーザルの実施について](<https://www.town.iwaizumi.lg.jp/docs/2026071400011/file_contents/00.pdf>) | 岩手県岩泉町 | 2026-07-17 | 2026-09-04 | 龍泉洞洞内解説映像コンテンツ制作業務にかかる公募型プロポーザルの実施について | — |
+| 福島県 | [福島森林管理署白河支署管内車両系建設機械チャーター等単価【第2回】契約](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/sirakawa/261223.html>) | 林野庁関東森林管理局福島森林管理署白河支署 | 2026-12-23 | 2027-01-20 | 93031計合計 時間※時間の管理方法は、作業日ごとにアワーメーターの写真を撮影管理すること | [入札公告(PDF : 221KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/sirakawa/attach/pdf/261223-1.pdf>) / [入札説明資料等(PDF : 2,098KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/sirakawa/attach/pdf/261223-2.pdf>) |
+| 青森県 | [大渕川河川災害復旧工事](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8i.k051.pdf>) | 青森県五所川原市 | 2026-12-23 | 2027-01-08 | 小黒板情報の電子的記入受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | [縦覧資料](<https://www.city.goshogawara.lg.jp/jouhou/nyusatsu/files/r8i.j051.zip>) |
 | 秋田県 | [保安林総合改良整備事業（下浜地区3）](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yonesiroseibu/hogo_20261218.html>) | 林野庁東北森林管理局米代西部森林管理署 | 2026-12-18 | 2027-01-07 | 出来形管理基準(b) 出来形図面(3) 実行記録写真 (a) 実行記録写真の撮影要領(b) 実行記録写真の撮影と整理4.管理の実施(1) 現場代理人は、作業の実施の都度、その結果を記録するとともに、その結果に基づいて適切な実行管理を行わなければならない | [入札公告(PDF : 244KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yonesiroseibu/./attach/pdf/hogo_20261218-1.pdf>) / [入札説明書(PDF : 344KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yonesiroseibu/./attach/pdf/hogo_20261218-2.pdf>) / [競争参加資格確認申請書及び技術提案書作成要領(PDF : 337KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yonesiroseibu/./attach/pdf/hogo_20261218-3.pdf>) / [様式8(保護用)(WORD : 21KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yonesiroseibu/./attach/doc/hogo_20261218-1.docx>) / [造林事業請負標準仕様書(PDF : 593KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/yonesiroseibu/./attach/pdf/hogo_20261218-4.pdf>) |
 | 青森県 | [8981.zip](<https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/8981.zip>) | 青森県南部町 | 2026-12-18 | 2027-01-15 | 小黒板情報の電子的記入受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | — |
 | 青森県 | [8980.zip](<https://www.town.aomori-nanbu.lg.jp/uploaded/attachment/8980.zip>) | 青森県南部町 | 2026-12-18 | 2027-01-15 | 小黒板情報の電子的記入受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | — |
@@ -114,7 +116,5 @@
 | 福島県 | [奥久慈地区車両系建設機械チャーター等単価契約(第2回)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/tanagura/20261026_butueki_1.html>) | 林野庁関東森林管理局棚倉森林管理署 | 2026-10-26 | 2026-11-19 | 93031計合計 時間※時間の管理方法は、作業日ごとにアワーメーターの写真を撮影管理すること | [入札公告(PDF : 123KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/tanagura/attach/pdf/20261026_butueki_1-1.pdf>) / [入札説明書資料(PDF : 594KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/tanagura/attach/pdf/20261026_butueki_1-2.pdf>) |
 | 山形県 | [【東北農林専門職大学附属農林大学校】ICT教育用ノートパソコン賃貸借及び保守契約（令和8年11月12日入札）](<https://www.pref.yamagata.jp/documents/54839/koukoku.pdf>) | 山形県 | 2026-10-21 | 2026-11-09 | ける ICT 教育やスマート農林業教育を充実させるため、機動性が高く、動画作成等に必要となるスペックを有する、ICT教育用ノートパソコンを導入するもの | [入札説明書（応札機器仕様書等を含む）（PDF：212KB）](<https://www.pref.yamagata.jp/documents/54839/nyuusatusetumeisyohoka.pdf>) / [仕様書（PDF：131KB）](<https://www.pref.yamagata.jp/documents/54839/siyousyo.pdf>) |
 | 宮城県 | [令７−依・学環・交 第二中学校長寿命化改良工事（3期・機械設備）](<https://www.city.shiogama.miyagi.jp/uploaded/life/59230_152208_misc.pdf>) | 宮城県塩竃市 | 2026-10-21 | 2026-10-25 | 屋外露出,多湿箇所 ・ ステンレス鋼板( )1部CD2枚1部・営繕工事写真撮影要領(国土交通省大臣官房庁営繕部監修 平成31年版)・建設工事執行規則(昭和39年3月宮城県規則第9号)・宮城県建設工事元請・下請関係適正化要綱(最新版)・宮城県建築工事写真撮影要領(宮城県土木部制定 平成12年版)及び工事写真撮影ガイドブッ… | [設計書一式 \[その他のファイル／2.21MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/59230_152210_misc.zip>) |
-| 宮城県 | [令７−依・学環・交 第二中学校長寿命化改良工事（3期・電気設備）](<https://www.city.shiogama.miyagi.jp/uploaded/life/59232_152218_misc.pdf>) | 宮城県塩竃市 | 2026-10-21 | 2026-10-25 | ※ 営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部監修 令和5年版) 工事編&gt; (国土交通省大臣官房庁営繕部監修 令和5年版)・ 宮城県建築工事写真撮影要領(宮城県土木部制定 令和5年版)及び工事写真撮影ガイドブック&lt;電気設備解体工事1.特記事項※ 建物一式のとりこわし工事に適用とし、機器等の改修工事は適用外建設副… | [設計書一式 \[その他のファイル／2.6MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/59232_152220_misc.zip>) |
-| 山形県 | [湯野浜治山工事](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/syonai/20261021.html>) | 林野庁東北森林管理局庄内森林管理署 | 2026-10-21 | 2026-11-30 | れた苗木の規格及び形質を明らかにするため、監督職員の指示により苗木等の写真撮影をしなければならない | [入札公告(PDF : 169KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/syonai/./attach/pdf/20261021-9.pdf>) / [1.入札説明書(PDF : 236KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/syonai/./attach/pdf/20261021-8.pdf>) / [3.現場説明書(PDF : 241KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/syonai/./attach/pdf/20261021-2.pdf>) / [4.特記仕様書(PDF : 858KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/syonai/./attach/pdf/20261021-3.pdf>) / [6.図面(PDF : 1,266KB)](<https://www.rinya.maff.go.jp/tohoku/apply/publicsale/syonai/./attach/pdf/20261021-5.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

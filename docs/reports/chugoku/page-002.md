@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-23T10:56+09:00（収集時点）
+最終更新：2026-12-24T11:09+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：鳥取県 島根県 岡山県 広島県 山口県
 
-**277件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**278件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 3
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 山口県 | [令和8年度 普通河川綿屋川河川改良工事に伴う建物等事前調査業務の条件付き一般競争入札を実施します。](<https://www.city.shimonoseki.lg.jp/uploaded/attachment/100478.pdf>) | 山口県下関市 | 2026-09-25 | 2026-10-16 | なうこと)(エ)その他調査の作成に必要な事項(オ)損傷箇所については、写真撮影を行なう | [仕様書 \[PDFファイル／810KB\]](<https://www.city.shimonoseki.lg.jp/uploaded/attachment/100479.pdf>) |
 | 山口県 | [令和8年度管渠布設工事補助第1工区](<https://www.city.hikari.lg.jp/material/files/group/22/01koukoku_R8kankyofusetukoujihojyo1kouku.pdf>) | 山口県光市 | 2026-09-25 | 2026-10-08 | 況に応じ、工事着手前には施工箇所周辺の外構、建物等について状況確認し、写真撮影を行うこと | [積算内容確認の手引き (PDFファイル: 95.1KB)](<https://www.city.hikari.lg.jp/material/files/group/22/02sekisannaiyounotetuzuki_R8kankyofusetukoujihojyo1kouku.pdf>) / [現場説明書 (PDFファイル: 530.8KB)](<https://www.city.hikari.lg.jp/material/files/group/22/07genbasetumeisyo_R8kankyofusetukoujihojyo1kouku.pdf>) / [位置図 (PDFファイル: 298.3KB)](<https://www.city.hikari.lg.jp/material/files/group/22/08itizu_R8kankyofusetukoujihojyo1kouku.pdf>) / [設計書表紙 (PDFファイル: 43.4KB)](<https://www.city.hikari.lg.jp/material/files/group/22/09sekkeisyohyousi_R8kankyofusetukoujihojyo1kouku.pdf>) / [設計書 (PDFファイル: 117.7KB)](<https://www.city.hikari.lg.jp/material/files/group/22/09sekkeisyo_R8kankyofusetukoujihojyo1kouku.pdf>) |
 | 広島県 | [ｅＬＴＡＸ等課税資料のデータチェック処理業務（単価契約）](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640109200101.pdf>) | 広島県広島市 | 2026-09-25 | 2026-10-06 | (11) 特に必要のない限り、作業場所内でのカメラ、ビデオ、カセットレコーダー等による撮影及び録音を許可しないこと | [03 仕様書](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640109200103.pdf>) |
 | 島根県 | [大志戸国有林立木販売・造林作業請負一括事業（混合契約）](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/simane/260924.html>) | 林野庁近畿中国森林管理局島根森林管理署 | 2026-09-24 | 2026-10-28 | 4 実行記録写真は、造林事業請負実行管理基準に定める実行記録写真の撮影要領に基づき撮影することとするが、一連の記録写真は契約の記番毎に1箇所以上撮影するものとする | [入札公告(PDF : 203KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/simane/attach/pdf/260924-2.pdf>) / [入札説明書(PDF : 450KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/simane/attach/pdf/260924-3.pdf>) / [閲覧図書1(PDF : 9,151KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/simane/attach/pdf/260924-1.pdf>) / [閲覧図書2(PDF : 8,347KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/simane/attach/pdf/260924-4.pdf>) |
@@ -115,6 +116,5 @@
 | 広島県 | [2号7-108-171交通安全施設整備工事（カラー舗装等）(PDFファイル:92.5KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-171kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-02 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-171(PDFファイル:5.9MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-171tosho.pdf>) |
 | 広島県 | [2号7-108-170溝口川ほか河川浚渫工事(PDFファイル:89.7KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-170kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-02 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-170(PDFファイル:3.5MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-170tosho3.pdf>) |
 | 広島県 | [2号7-108-169迫田川浚渫工事(PDFファイル:90KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-169kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-01 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-169(PDFファイル:865.1KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-169tosho.pdf>) |
-| 広島県 | [2号7-108-168戸石川河川浚渫工事(PDFファイル:89.2KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-168kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-02 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-168(PDFファイル:985.3KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-168tosho.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

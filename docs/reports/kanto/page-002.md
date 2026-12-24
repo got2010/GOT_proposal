@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-23T10:56+09:00（収集時点）
+最終更新：2026-12-24T11:09+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
 
-**658件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**662件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 7
 
@@ -16,6 +16,10 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 神奈川県 | [作業環境中のダイオキシン類及び総粉じん濃度測定分析業務委託](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8koukoku_sagyoutyudaiokisinntouhaisyutusokutei.pdf>) | 神奈川県逗子市 | 2026-12-01 | 2026-12-16 | (作業写真)第8条 受注者は、作業中の写真を撮影し、業務着手前、施工中、完成時の工程順に整理編集し、作業完了後写真帳を提出すること | [02\_図面一式 （PDF 321.8 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8zumen_sagyoutyudaiokisinntouhaisyutusokutei2.pdf>) / [01\_仕様書一式 （PDF 145.7 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8siyo_sagyoutyudaiokisinntouhaisyutusokutei.pdf>) |
+| 神奈川県 | [ダイオキシン類排出源測定分析業務委託](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8koukoku_daiokisinnhaisyutusokutei.pdf>) | 神奈川県逗子市 | 2026-12-01 | 2026-12-16 | (作業写真)第8条 受注者は、作業中の写真を撮影し、業務着手前、施工中、完成時の工程順に整理編集し、作業完了後写真帳を提出すること | [02\_図面等一式 （PDF 520.2 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8zumen_daiokisinnhaisyutusokutei.pdf>) / [01\_仕様書一式 （PDF 171.3 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8siyo_daiokisinnhaisyutusokutei.pdf>) |
+| 神奈川県 | [最終処分場残余容量測量業務委託](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8koukoku_saisyusobunnzyosokuryo.pdf>) | 神奈川県逗子市 | 2026-12-01 | 2026-12-16 | (作業写真)第8条 受注者は、作業中の写真を撮影し、業務着手前、施工中、完成時の工程順に整理編集し、作業完了後写真帳を提出すること | [02\_図面一式 （PDF 443.3 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8zumen_saisyusobunnzyosokuryo.pdf>) / [01\_仕様書一式 （PDF 147.4 KB）](<https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/649/8siyo_saisyusobunnzyosokuryo.pdf>) |
+| 東京都 | [江戸川区マイナンバーカード交付等関連業務委託に係るプロポーザルの実施](<https://www.city.edogawa.tokyo.jp/documents/75523/jisshiyoryo_1.pdf>) | 東京都江戸川区 | 2026-11-30 | 2027-01-06 | に関する業務ケ マイナポータル(オンライン資格確認用)設定支援業務コ 写真撮影対応サ 広報業務(申請支援業務を含む)シ 対応内容の記録及び報告ス 問い合わせ対応等に基づいた質疑応答集の更新セ その他付随する業務2 業務の内容ア 案内業務(a) マイナンバーカードの交付及び更新等の手続対象者が来庁時に、予約状況を確認し待… | [江戸川区マイナンバーカード交付等関連業務委託仕様書（PDF：223KB）](<https://www.city.edogawa.tokyo.jp/documents/75523/shiyosho.pdf>) |
 | 栃木県 | [佐野市立葛生義務教育学校スクールバス運行業務委託](<https://www.city.sano.lg.jp/material/files/group/18/081130d01.pdf>) | 栃木県佐野市 | 2026-11-30 | 2026-12-08 | 行に従事する運転手は、業務開始前に市が指定する性暴力防止に関する研修(研修動画の視聴等)を受講すること | [入札説明書 (PDFファイル: 172.8KB)](<https://www.city.sano.lg.jp/material/files/group/18/081130d02.pdf>) / [仕様書 (PDFファイル: 901.5KB)](<https://www.city.sano.lg.jp/material/files/group/18/081130d03.pdf>) |
 | 栃木県 | [佐野市立あそ野学園義務教育学校スクールバス運行業務委託](<https://www.city.sano.lg.jp/material/files/group/18/081130c01.pdf>) | 栃木県佐野市 | 2026-11-30 | 2026-12-08 | 行に従事する運転手は、業務開始前に市が指定する性暴力防止に関する研修(研修動画の視聴等)を受講すること | [入札説明書 (PDFファイル: 172.8KB)](<https://www.city.sano.lg.jp/material/files/group/18/081130c02.pdf>) / [仕様書 (PDFファイル: 970.0KB)](<https://www.city.sano.lg.jp/material/files/group/18/081130c03.pdf>) |
 | 東京都 | [令和９年度国立能楽堂高木等剪定業務委託](<https://www.ntj.jac.go.jp/assets/files/03_chotatsu/noh/2026/11/kokoku_koboku.pdf>) | 独立行政法人日本芸術文化振興会 | 2026-11-30 | 2027-01-14 | (3)実施状況を作業記録写真として撮影、整理する | [入札説明書等 (353.97KB)](<https://www.ntj.jac.go.jp/assets/files/03_chotatsu/noh/2026/11/setsumeisho_koboku.pdf>) / [仕様書等 (528.35KB)](<https://www.ntj.jac.go.jp/assets/files/03_chotatsu/noh/2026/11/shiyosho_koboku.pdf>) |
@@ -112,9 +116,5 @@
 | 千葉県 | [松契一般第279号 松戸市立第一中学校屋上防水改修工事（PDF：374KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1030kouji2w.files/279.pdf>) | 千葉県松戸市 | 2026-10-30 | 2026-10-30 | 理人以外の検査とする)【工事完了後速やかに】報告1■工事写真(建築工事写真撮影基準に準拠)■1工事記録写真■2完成写真【工事完了後速やかに】写真帳写真帳11建1.2.4電1.2.4機1.2.4代表者■完成図PDF,CADデータCDもしくはDVD2建1.7.2電1.7.2機1.7.2□電子納品電子媒体電子媒体納品書CDも… | [松契一般第279号 設計図書（PDF：737KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1030kouji2w.files/279s.pdf>) |
 | 千葉県 | [松契一般第278号 松戸市立六実小学校屋上防水改修工事（PDF：375KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1030kouji2w.files/278.pdf>) | 千葉県松戸市 | 2026-10-30 | 2026-10-30 | における2の(2)手すり 国土交通省大臣官房官庁営繕部制定の「営繕工事写真撮影要領(最新版)」及び官公署等への手続 ているものは、証明となる資料等の提出を省略することができる | [松契一般第278号 設計図書（PDF：3,500KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1030kouji2w.files/278s.pdf>) |
 | 千葉県 | [松契一般第276号 松戸市立第六中学校屋上防水改修工事（PDF：375KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1030kouji2w.files/276.pdf>) | 千葉県松戸市 | 2026-10-30 | 2026-10-30 | 理人以外の検査とする)【工事完了後速やかに】報告1■工事写真(建築工事写真撮影基準に準拠)■1工事記録写真■2完成写真【工事完了後速やかに】写真帳写真帳11建1.2.4電1.2.4機1.2.4代表者■完成図PDF,CADデータCDもしくはDVD2建1.7.2電1.7.2機1.7.2□電子納品電子媒体電子媒体納品書CDも… | [松契一般第276号 設計図書（PDF：1,617KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1030kouji2w.files/276s.pdf>) |
-| 千葉県 | [松契一般第275号 松戸市健康福祉会館冷温水発生機交換工事（第3期）（PDF：369KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1030kouji2w.files/275.pdf>) | 千葉県松戸市 | 2026-10-30 | 2026-10-30 | 〇全空気方式●工事写真@ 国土交通省大臣官房官庁営繕部制定の「営繕工事写真撮影要領(令和5年版)」による | [松契一般第275号 設計図書（PDF：3,780KB）](<https://www.city.matsudo.chiba.jp/jigyosya/nyuusatu_keiyaku/densi/r8-1030kouji2w.files/275s.pdf>) |
-| 埼玉県 | [駒場運動公園陸上競技場躯体の健全性調査業務の入札情報](<https://www.city.saitama.lg.jp/006/011/003/p134569_d/fil/1_.pdf>) | 埼玉県さいたま市 | 2026-10-28 | 2026-11-26 | 劣化や不具合が見つかった場合は写真を撮影し、その位置を平面図等に記録する | [2\_業務委託特記仕様書（PDF形式 868キロバイト）](<https://www.city.saitama.lg.jp/006/011/003/p134569_d/fil/2_.pdf>) / [3\_入札説明書（PDF形式 139キロバイト）](<https://www.city.saitama.lg.jp/006/011/003/p134569_d/fil/3_.pdf>) |
-| 埼玉県 | [駒場運動公園陸上競技場躯体の健全性調査業務の入札情報](<https://www.city.saitama.lg.jp/005/001/017/006/003/p134868_d/fil/1_.pdf>) | 埼玉県さいたま市 | 2026-10-28 | 2026-11-26 | 劣化や不具合が見つかった場合は写真を撮影し、その位置を平面図等に記録する | [2\_業務委託特記仕様書（PDF形式 868キロバイト）](<https://www.city.saitama.lg.jp/005/001/017/006/003/p134868_d/fil/2_.pdf>) / [3\_入札説明書（PDF形式 139キロバイト）](<https://www.city.saitama.lg.jp/005/001/017/006/003/p134868_d/fil/3_.pdf>) |
-| 埼玉県 | [さいたま市家庭ごみ収集所看板・啓発物掲示等業務](<https://www.city.saitama.lg.jp/005/001/017/006/003/p134559_d/fil/kokuji.pdf>) | 埼玉県さいたま市 | 2026-10-27 | 2026-11-16 | キ 作業を実施したすべての箇所について、貼付後の状況が確認できる写真を撮影し、整理・保存のうえ、提出又は提示できる状態とすること | [02\_入札説明書（PDF形式 183キロバイト）](<https://www.city.saitama.lg.jp/005/001/017/006/003/p134559_d/fil/nyuusatusetumeisyo.pdf>) / [03\_家庭ごみ収集所看板・啓発物掲示等業務仕様書（PDF形式 307キロバイト）](<https://www.city.saitama.lg.jp/005/001/017/006/003/p134559_d/fil/siyousyo.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)
