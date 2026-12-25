@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-24T11:09+09:00（収集時点）
+最終更新：2026-12-25T11:03+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：鳥取県 島根県 岡山県 広島県 山口県
 
-**278件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**283件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -24,6 +24,11 @@
 | 岡山県 | [岡山県立倉敷天城高等学校 映像音響配信装置一式に係る一般競争入札（条件付）の実施について](<https://www.pref.okayama.jp/uploaded/life/1061805_10291120_misc.pdf>) | 岡山県 | 2026-10-21 | 原文を確認 | 岡山県立倉敷天城高等学校 映像音響配信装置一式に係る一般競争入札(条件付)の実施について | — |
 | 岡山県 | [中国職業能力開発大学校広報用動画の制作業務について（中国能開大） (PDF 191 KB)](<https://www.jeed.go.jp/location/shibu/okayama/q2k4vk000002zr26-att/aj91gk0000005fjm.pdf>) | 独立行政法人高齢・障害・求職者雇用支援機構岡山支部 | 2026-09-11 | 2026-09-18 | 中国職業能力開発大学校広報用動画の制作業務について(中国能開大) (PDF 191 KB) | — |
 | 岡山県 | [令和８年度岡山市固定資産航空写真撮影業務委託](<https://keiyaku.city.okayama.jp/webftp/itaku/2026025875.pdf>) | 岡山県岡山市 | 2026-09-01 | 原文を確認 | 令和8年度岡山市固定資産航空写真撮影業務委託 | [1](<https://keiyaku.city.okayama.jp/webftp/itaku/2026025875_1.zip>) |
+| 広島県 | [維8-108-30公共ます設置業務(全09-1)(PDFファイル:86.2KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/8-108-30_kokoku.pdf>) | 広島県東広島市 | 2026-12-24 | 2027-01-19 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和8年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [8-108-30(PDFファイル:812.7KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/8-108-30_tosho.pdf>) |
+| 広島県 | [維7-108-296ため池維持管理業務(PDFファイル:88.3KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-296_kokoku.pdf>) | 広島県東広島市 | 2026-12-24 | 2027-01-19 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和8年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-296(PDFファイル:4.7MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-296_tosho.pdf>) |
+| 広島県 | [1号7-108-295中核工業団地1号線ほか舗装修繕工事(PDFファイル:106.9KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-295_kokoku.pdf>) | 広島県東広島市 | 2026-12-24 | 2027-01-20 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和8年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-295(PDFファイル:1.5MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-295_tosho.pdf>) |
+| 広島県 | [2号7-108-293大田国近線舗装修繕工事(PDFファイル:94.5KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-293_kokoku.pdf>) | 広島県東広島市 | 2026-12-24 | 2027-01-20 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和8年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-293(PDFファイル:724.5KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-293_tosho.pdf>) |
+| 広島県 | [2号7-108-292椛坂線舗装修繕工事(PDFファイル:94.2KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-292_kokoku.pdf>) | 広島県東広島市 | 2026-12-24 | 2027-01-20 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和8年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-292(PDFファイル:972.5KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-292_tosho.pdf>) |
 | 山口県 | [下関市立新病院整備事業について](<https://www.city.shimonoseki.lg.jp/uploaded/life/167730_665376_misc.pdf>) | 山口県下関市 | 2026-12-23 | 2027-01-15 | 〇 〇 〇定 時防音シールド 聴力ボックス、事務机、椅子1 2胸部X線撮影を行う | [・諸室諸元表・凡例 \[PDFファイル／8.38MB\]](<https://www.city.shimonoseki.lg.jp/uploaded/life/167730_665378_misc.pdf>) / [・工事区分表 \[PDFファイル／1.05MB\]](<https://www.city.shimonoseki.lg.jp/uploaded/life/167730_665379_misc.pdf>) |
 | 広島県 | [安佐北区内道路附属物点検業務（令和８年度）](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640143600101.pdf>) | 広島県広島市 | 2026-12-22 | 2027-01-14 | 滞水や腐食等の異常の有無を確認するとともに、基部内面をデジタルカメラで写真撮影すること | [04 仕様書等](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640143600104.pdf>) |
 | 広島県 | [ペアシティ三原西館カーリフト更新工事（建築主体工事）](<https://www.city.mihara.hiroshima.jp/uploaded/attachment/168646.pdf>) | 広島県三原市 | 2026-12-15 | 2027-01-07 | ・完成写真(竣工写真)の撮影を外注する場合は、撮影データを三原市が利用することについての承諾書を提出す ること | [仕様書等](<https://www.city.mihara.hiroshima.jp/uploaded/attachment/168650.pdf>) |
@@ -111,10 +116,5 @@
 | 山口県 | [「令和8年度 火の山パークウェイ道路路面性状調査業務」の一般入札の実施について](<https://www.city.shimonoseki.lg.jp/uploaded/life/162906_645105_misc.pdf>) | 山口県下関市 | 2026-10-01 | 2026-10-26 | 、8連絡体制(緊急時含む)、9使用する主な機械、10その他ii.調査・撮影・路面性状調査を行い、三次元解析・処理する | [２．仕様書 \[PDFファイル／3.23MB\]](<https://www.city.shimonoseki.lg.jp/uploaded/life/162906_645106_misc.pdf>) / [３．特記仕様書（環境編簡易） \[PDFファイル／110KB\]](<https://www.city.shimonoseki.lg.jp/uploaded/life/162906_645107_misc.pdf>) |
 | 岡山県 | [奥市公園野球場クッションマット（その２）](<https://keiyaku.city.okayama.jp/webftp/pdf/2026035674.pdf>) | 岡山県岡山市 | 2026-10-01 | 原文を確認 | (7) 納入・設置完了後は写真撮影し、エクセルを用い一覧表として提出すること | — |
 | 鳥取県 | [町営住宅感震ブレーカー取付工事(２工区)](<https://www.iwami.gr.jp/secure/15367/2koukoku.pdf>) | 鳥取県岩美町 | 2026-09-29 | 原文を確認 | PCB分析 ※ 無し ・ 有り国土交通省大臣官房官庁営繕部監修の「工事写真撮影ガイドブック電気設備工事編 平成30年版」によるほか、令和5年4月改定版一般共通事項のうち (1,2,4,8,9,11,12,13,14,15,35) 項は、・ 建築 ・ 機械設備 工事特記仕様書による | [特記事項](<https://www.iwami.gr.jp/secure/15367/2tokkijikou.pdf>) / [図面](<https://www.iwami.gr.jp/secure/15367/2zumen.pdf>) / [現況写真](<https://www.iwami.gr.jp/secure/15367/2syasin.pdf>) |
-| 鳥取県 | [町営住宅感震ブレーカー取付工事(１工区)](<https://www.iwami.gr.jp/secure/15367/koukoku.pdf>) | 鳥取県岩美町 | 2026-09-29 | 原文を確認 | PCB分析 ※ 無し ・ 有り国土交通省大臣官房官庁営繕部監修の「工事写真撮影ガイドブック電気設備工事編 平成30年版」によるほか、令和5年4月改定版一般共通事項のうち (1,2,4,8,9,11,12,13,14,15,35) 項は、・ 建築 ・ 機械設備 工事特記仕様書による | [特記事項](<https://www.iwami.gr.jp/secure/15367/tokkijikou.pdf>) / [図面](<https://www.iwami.gr.jp/secure/15367/zumenn.pdf>) / [現況写真](<https://www.iwami.gr.jp/secure/15367/syasin.pdf>) |
-| 鳥取県 | [大岩保育所等空調設備改修工事](<https://www.iwami.gr.jp/secure/15369/01.koukoku.pdf>) | 鳥取県岩美町 | 2026-09-29 | 原文を確認 | 国土交通省大臣官房官庁営繕部監修の「工事写真撮影ガイドブック機械設備工事編 平成30年版」によるほか、よる工事表示板※ お願い表示板900建 築 工 事 中 構造・規模 鉄筋コンクリート造 ○階建 延べ面積○○○○m2 延べ面積○○○○m2 工事期間 平成○年○月から○年○月まで 設計者 ○○○○○○設計 施工者 ○○… | [特記事項](<https://www.iwami.gr.jp/secure/15369/00.tokki.pdf>) / [図面](<https://www.iwami.gr.jp/secure/15369/02.zumen.pdf>) |
-| 広島県 | [安佐南区内公園樹健全度調査その他業務（８－１）](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640109300101.pdf>) | 広島県広島市 | 2026-09-29 | 2026-10-13 | 調査により樹木に異常が確認された場合は、全景及び異常部位の写真を撮影すること | [０３仕様書、設計書等](<https://ppi.keiyaku.city.hiroshima.lg.jp/PPI_P/DownLoad/202640109300103.pdf>) |
-| 広島県 | [r80928\_koukoku.pdf](<https://www.union.hiroshima-water.lg.jp/file/business/itakuekimu/h-hiroshima/r80928_koukoku.pdf>) | 東広島事務所広島県東広島市 | 2026-09-28 | 2026-10-15 | 漏水分布図(PDF形式)3 漏水調査票 1式4 作業日報 1式5 作業写真帳 1式撮影頻度については一覧表のとおりとする | [仕様書\[PDF/7,700KB\]](<https://www.union.hiroshima-water.lg.jp/file/business/itakuekimu/h-hiroshima/r80928_shiyousho.pdf>) |
-| 岡山県 | [無人航空機（ドローン）の購入](<https://www.maff.go.jp/chushi/nyusatsu/buppin_ekimu/attach/pdf/index-186.pdf>) | 農林水産省中国四国農政局 | 2026-09-28 | 2026-11-05 | カメラ(可視カメラ)(ア)有効画素数静止画時:約2,000万画素(イ)動画撮影画質4K / 30pでの撮影が可能なこと | [仕様書(PDF : 105KB)](<https://www.maff.go.jp/chushi/nyusatsu/buppin_ekimu/attach/pdf/index-187.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

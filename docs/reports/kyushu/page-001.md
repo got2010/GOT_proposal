@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-24T11:09+09:00（収集時点）
+最終更新：2026-12-25T11:03+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県
 
-**244件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**245件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -20,6 +20,7 @@
 | 宮崎県 | [令和8年度広報用航空写真撮影業務委託に係る一般競争入札について](<https://www.pref.miyazaki.lg.jp/kohosenryaku/kense/chotatsu/20260916094125.html>) | 宮崎県 | 2026-09-16 | 原文を確認 | 令和8年度広報用航空写真撮影業務委託に係る一般競争入札について | [入札説明書（PDF：105KB）](<https://www.pref.miyazaki.lg.jp/documents/112559/112559_20260916104237-1.pdf>) / [仕様書（PDF：39KB）](<https://www.pref.miyazaki.lg.jp/documents/112559/112559_20260916104305-1.pdf>) |
 | 鹿児島県 | [「令和8年度鹿児島県国民保護共同実動・図上訓練の撮影・録画・配信業務」に係る一般競争入札について](<https://www.pref.kagoshima.jp/aj01/documents/130491_20260915111211-1.pdf>) | 鹿児島県 | 2026-09-15 | 原文を確認 | 「令和8年度鹿児島県国民保護共同実動・図上訓練の撮影・録画・配信業務」に係る一般競争入札について | [仕様書（PDF：106KB）](<https://www.pref.kagoshima.jp/aj01/documents/130491_20260915111312-1.pdf>) |
 | 佐賀県 | [令和8年度 嬉野市行政番組制作業務に係る公募型プロポーザルの実施について](<https://www.city.ureshino.lg.jp/var/rev0/0049/4695/12612295343.pdf>) | 佐賀県嬉野市 | 2026-09-01 | 原文を確認 | 令和8年度 嬉野市行政番組制作業務に係る公募型プロポーザルの実施について | [令和8年度 嬉野市行政番組制作業務 仕様書](<https://www.city.ureshino.lg.jp/var/rev0/0049/4696/12612292658.pdf>) / [仕様書別表1](<https://www.city.ureshino.lg.jp/var/rev0/0049/4697/12612294028.pdf>) / [令和8年度 嬉野市行政番組制作業務プロポーザル実施要領](<https://www.city.ureshino.lg.jp/var/rev0/0049/4698/12612292121.pdf>) / [（様式2）仕様書等に関する質問表](<https://www.city.ureshino.lg.jp/var/rev0/0049/4701/12612292320.doc>) |
+| 熊本県 | [【公募型プロポーザル】令和9年度（2027年度）「熊本地震の日」周知啓発等業務委託について](<https://www.city.kumamoto.jp/kiji00374386/3_74386_up_og47ghev.pdf>) | 熊本県熊本市 | 2026-12-24 | 原文を確認 | 4)震災復興パネルの作成(5)参加者アンケートの実施及び効果検証(6)写真撮影、報告書の作成6 委託詳細 ※提案にあたっては、「基本仕様書別紙」も参照のこと | [基本仕様書（PDF：683.6キロバイト）](<https://www.city.kumamoto.jp/kiji00374386/3_74386_up_3whgsdec.pdf>) / [基本仕様書（別紙）（PDF：641.4キロバイト）](<https://www.city.kumamoto.jp/kiji00374386/3_74386_up_krxkhyuv.pdf>) / [実施要領（PDF：4.22メガバイト）](<https://www.city.kumamoto.jp/kiji00374386/3_74386_up_kke87end.pdf>) |
 | 福岡県 | [子宮頸がん検診等業務委託](<https://www.city.iizuka.lg.jp/uploaded/attachment/19706.pdf>) | 福岡県飯塚市 | 2026-12-23 | 2027-01-26 | ☐ 両側乳房について、内外斜位方向撮影を行うこと | [【別紙】子宮頸がん検診等業務委託仕様書 （PDFファイル：372KB）](<https://www.city.iizuka.lg.jp/uploaded/attachment/19275.pdf>) / [【別紙1-1】子宮頸がん検診特記仕様書 （PDFファイル：186KB）](<https://www.city.iizuka.lg.jp/uploaded/attachment/19274.pdf>) / [【別紙1-2】乳がん検診特記仕様書 （PDFファイル：194KB）](<https://www.city.iizuka.lg.jp/uploaded/attachment/19273.pdf>) |
 | 福岡県 | [35865.zip](<https://www.city.chikushino.fukuoka.jp/uploaded/attachment/35865.zip>) | 福岡県筑紫野市 | 2026-12-21 | 原文を確認 | 引渡書工竣工引渡備品工具び工具箱予備材料そ資料材料器具類鍵び鍵箱竣工工写真撮影個竣工写真指示撮影個そ都度そ都度竣工時竣工時試後日内そ都度そ都度報そ都度そ都度そ都度工完了日前竣工後日内撮影枚数部契約後日内契約後日内指示面範指示部数板付用地補強及び基礎避雷及び接地工高架水槽換気扇等付枠共電源工各種銘板設備機器表示板尿浄化槽… | [図面(5の1) \[PDFファイル／20.28MB\]](<https://www.city.chikushino.fukuoka.jp/uploaded/attachment/35867.pdf>) / [図面(5の2) \[PDFファイル／2.2MB\]](<https://www.city.chikushino.fukuoka.jp/uploaded/attachment/35868.pdf>) / [図面(5の3) \[PDFファイル／6MB\]](<https://www.city.chikushino.fukuoka.jp/uploaded/attachment/35869.pdf>) / [図面(5の4) \[PDFファイル／3.94MB\]](<https://www.city.chikushino.fukuoka.jp/uploaded/attachment/35870.pdf>) / [図面(5の5) \[PDFファイル／3.78MB\]](<https://www.city.chikushino.fukuoka.jp/uploaded/attachment/35871.pdf>) |
 | 鹿児島県 | [令和9年4月11日執行鹿児島県議会議員選挙啓発業務委託に係る企画コンペティションの実施について](<https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261218111646-1.pdf>) | 鹿児島県 | 2026-12-18 | 2027-01-28 | (3)報告書とは別に、本業務で制作した動画を、動画共有サービスで再生可能なサイズ及びファイル形式でメールにて納品すること | [企画コンペティション実施要領（PDF：237KB）](<https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261217121204-1.pdf>) / [企画提案仕様書（PDF：182KB）](<https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261217121229-1.pdf>) / [【参考】ポスター配布計画（第51回衆院選）（PDF：141KB）](<https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261216103446-1.pdf>) / [【参考】啓発物資一覧（県出先機関）（PDF：92KB）](<https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261217121431-1.pdf>) / [【参考】啓発物資一覧（市町村分）（PDF：106KB）](<https://www.pref.kagoshima.jp/ab08/senkyo/documents/132365_20261216103535-1.pdf>) |
@@ -115,6 +116,5 @@
 | 熊本県 | [【入札関係】山後遺跡第7次調査区（2区）埋蔵文化財発掘調査業務委託に係る一般競争入札について](<https://www.city.kumamoto.jp/kiji00373093/3_73093_519011_up_63act5ku.pdf>) | 熊本県熊本市 | 2026-10-05 | 原文を確認 | 5 乙は、作業区分ごとに作業前、作業中、作業後の状況写真を撮影すること | [共通仕様書（PDF：263キロバイト）](<https://www.city.kumamoto.jp/kiji00373093/3_73093_519012_up_310qyvup.pdf>) / [特記仕様書（PDF：497.7キロバイト）](<https://www.city.kumamoto.jp/kiji00373093/3_73093_519013_up_kadlg575.pdf>) / [別紙3 実測図作成面積（PDF：168.3キロバイト）](<https://www.city.kumamoto.jp/kiji00373093/3_73093_519016_up_ogxlqs4x.pdf>) |
 | 福岡県 | [就職情報サイト掲載業務及び合同企業説明会等業務委託契約に係る入札について](<https://www.police.pref.fukuoka.jp/data/open/cnt/3/23899/1/koukoku.pdf>) | 国家公安委員会（警察庁）福岡県警察 | 2026-10-05 | 2026-10-22 | して指定した物件三 一号又は二号に掲げるものを基に、乙が作成(複製及び写真撮影を含む | [就職情報サイト掲載業務及び合同企業説明会等業務委託契約に係る入札説明書 （6,880kbyte）](<https://www.police.pref.fukuoka.jp/data/open/cnt/3/23899/1/setsumeisyo.pdf>) |
 | 長崎県 | [江迎労働基準監督署LED電灯更新工事](<https://jsite.mhlw.go.jp/nagasaki-roudoukyoku/content/contents/kokoku-26100203.pdf>) | 厚生労働省長崎労働局 | 2026-10-02 | 2026-10-19 | 施工状況写真を撮影すること | — |
-| 鹿児島県 | [赤水漁港照明器具LED化業務委託に係る制限付き一般競争入札(公告)](<https://www.city.kagoshima.lg.jp/keizai/nourinsuisan/seisanryutu/documents/01koukokubun.pdf>) | 鹿児島県鹿児島市 | 2026-10-02 | 2026-10-16 | (3) LED照明器具の設置の記録1 写真撮影工程に沿って、以下の内容について写真撮影を行うこと | [仕様書（PDF：199KB）](<https://www.city.kagoshima.lg.jp/keizai/nourinsuisan/seisanryutu/documents/02siyousho.pdf>) / [製品仕様書一覧表（PDF：207KB）](<https://www.city.kagoshima.lg.jp/keizai/nourinsuisan/seisanryutu/documents/04seihinsiyoushoitiranhyou.pdf>) / [赤水漁港配当図（PDF：742KB）](<https://www.city.kagoshima.lg.jp/keizai/nourinsuisan/seisanryutu/documents/05heimennzu.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-24T11:09+09:00（収集時点）
+最終更新：2026-12-25T11:03+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：鳥取県 島根県 岡山県 広島県 山口県
 
-**278件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**283件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 3 / 3
 
@@ -16,6 +16,11 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 広島県 | [2号7-108-173郷地区2工区排水路修繕工事(PDFファイル:89.6KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-173kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-01 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-173(PDFファイル:1.1MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-173tosho.pdf>) |
+| 広島県 | [2号7-108-172寺家南11号線道路維持修繕工事(PDFファイル:90.5KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-172kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-01 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-172(PDFファイル:4.2MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-172tosho.pdf>) |
+| 広島県 | [2号7-108-171交通安全施設整備工事（カラー舗装等）(PDFファイル:92.5KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-171kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-02 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-171(PDFファイル:5.9MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-171tosho.pdf>) |
+| 広島県 | [2号7-108-170溝口川ほか河川浚渫工事(PDFファイル:89.7KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-170kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-02 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-170(PDFファイル:3.5MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-170tosho3.pdf>) |
+| 広島県 | [2号7-108-169迫田川浚渫工事(PDFファイル:90KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-169kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-01 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-169(PDFファイル:865.1KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-169tosho.pdf>) |
 | 広島県 | [2号7-108-168戸石川河川浚渫工事(PDFファイル:89.2KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-168kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-02 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-168(PDFファイル:985.3KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-168tosho.pdf>) |
 | 広島県 | [2号7-108-167青木川河川浚渫工事(PDFファイル:89.1KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-167kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-01 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-167(PDFファイル:3.1MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-167tosho.pdf>) |
 | 広島県 | [2号7-108-166京塚川河川浚渫工事(PDFファイル:89.4KB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-166kokoku.pdf>) | 広島県東広島市 | 2026-08-13 | 2026-09-01 | 2. 工事写真 工事写真の撮影に当っては、広島県制定「写真管理基準(令和7年8月)」によるものとし、納 品に当っては、電子媒体又は紙媒体、情報共有システム登録のいずれかとする | [7-108-166(PDFファイル:2.5MB)](<https://www.city.higashihiroshima.lg.jp/material/files/group/7/7-108-166tosho.pdf>) |

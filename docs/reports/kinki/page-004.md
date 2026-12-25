@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-24T11:09+09:00（収集時点）
+最終更新：2026-12-25T11:03+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
 
-**310件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**311件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 4 / 4
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 奈良県 | [https://www.city.ikoma.lg.jp/0000041924.html](<https://www.city.ikoma.lg.jp/cmsfiles/contents/0000041/41924/001.koukoku.pdf>) | 奈良県生駒市 | 2026-07-15 | 原文を確認 | る事項(1)契約件名 生駒市統合型地理情報システムデータ更新に伴う航空写真撮影及び地形図更新業務(2)場 所 生駒市全域及び周辺地域(3)契約期間 契約の日から令和9年3月31日まで(4)履行期間 契約の日から令和9年3月31日まで(5)業 種 A(印刷・図書・現像類)オ(航空写真)(6)業務概要 別紙仕様書による(7… | [契約主要事項説明書 (PDF形式、56.83KB)](<https://www.city.ikoma.lg.jp/cmsfiles/contents/0000041/41924/002syuyouzikou.pdf>) / [仕様書 (PDF形式、249.59KB)](<https://www.city.ikoma.lg.jp/cmsfiles/contents/0000041/41924/003.siyousyo.pdf>) / [事後審査型条件付一般競争入札参加資格確認申請書 (ワード形式、46.50KB)](<https://www.city.ikoma.lg.jp/cmsfiles/contents/0000041/41924/007.sankasikaku.doc>) |
 | 兵庫県 | [K01 ちくさ高原スキー場キュービクル式高圧受電設備更新工事](<https://www.city.shiso.lg.jp/material/files/group/29/260630_K01_1_chikusasukiijoukouatsujudensetsubikoushin_koukokusho.pdf>) | 兵庫県宍粟市 | 2026-07-15 | 2026-08-03 | 完成時及び材料検収のほか、監督員が必要と認め指示した箇所についてカラー写真を撮影して提出すること | [仕様書等](<https://www.city.shiso.lg.jp/material/files/group/29/260630_K01_4_chikusasukiijoukouatsujudensetsubikoushin_shiyousho.pdf>) |
 | 兵庫県 | [S01 カード券面事項印字システム機器更新業務](<https://www.city.shiso.lg.jp/material/files/group/29/260630_S01_1_cardkenmenjikouinjisystemkikikoushin_koukokusho.pdf>) | 兵庫県宍粟市 | 2026-07-15 | 原文を確認 | 物品の納品時に写真を撮影し提出すること | [仕様書等](<https://www.city.shiso.lg.jp/material/files/group/29/260630_S01_4_cardkenmenjikouinjisystemkikikoushin_shiyousho.pdf>) |
 | 兵庫県 | [B03 多世代交流施設会議用机購入](<https://www.city.shiso.lg.jp/material/files/group/29/260630_B03_1_tasedaikouryuushisetsukaigiyoutsukue_koukokusho.pdf>) | 兵庫県宍粟市 | 2026-07-15 | 原文を確認 | (5)物品の納品時に写真を撮影し提出すること | [仕様書等](<https://www.city.shiso.lg.jp/material/files/group/29/260630_B03_4_tasedaikouryuushisetsukaigiyoutsukue_shiyousho1.pdf>) |

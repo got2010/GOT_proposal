@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-24T11:09+09:00（収集時点）
+最終更新：2026-12-25T11:03+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：青森県 岩手県 宮城県 秋田県 山形県 福島県
 
-**343件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**344件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 4
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 秋田県 | [令和９年度県議会テレビ広報番組放送業務委託に係る条件付き一般競争入札を行います【秋田県議会事務局】](<https://www.pref.akita.lg.jp/uploads/public/archive_0000101452_00/01_%E5%85%AC%E5%91%8A%E6%96%87%EF%BC%88%E3%83%86%E3%83%AC%E3%83%93%E5%BA%83%E5%A0%B1%EF%BC%89%20%281%29.pdf>) | 秋田県 | 2026-12-22 | 2027-01-21 | 令和9年度県議会テレビ広報番組放送業務委託に係る条件付き一般競争入札を行います【秋田県議会事務局】 | [２ 仕様書 \[58KB\]](<https://www.pref.akita.lg.jp/uploads/public/archive_0000101452_00/02_%E4%BB%95%E6%A7%98%E6%9B%B8.pdf>) / [３ 入札説明書 \[139KB\]](<https://www.pref.akita.lg.jp/uploads/public/archive_0000101452_00/03_%E5%85%A5%E6%9C%AD%E8%AA%AC%E6%98%8E%E6%9B%B8%EF%BC%88%E3%83%86%E3%83%AC%E3%83%93%E5%BA%83%E5%A0%B1%EF%BC%89%20%281%29.pdf>) |
 | 宮城県 | [令和８～１１年度 富谷市議会録画中継インターネット映像配信業務及び会議録検索システム業務](<https://www.tomiya-city.miyagi.jp/uploads/pdf/0ce44a7fa8fef994f4581f84bcc3984854fa8a94.pdf>) | 宮城県富谷市 | 2026-11-18 | 原文を確認 | 令和8~11年度 富谷市議会録画中継インターネット映像配信業務及び会議録検索システム業務 | [仕様書](<https://www.tomiya-city.miyagi.jp/uploads/pdf/2afcb48b8bd1ddf9be0c9131b1e8f2769ca645d8.pdf>) |
 | 宮城県 | [令和８～１１年度 富谷市議会録画中継インターネット映像配信業務及び会議録検索システム業務](<https://www.tomiya-city.miyagi.jp/uploads/pdf/074bbdb193291c67bfbcffbbbc89a63291d15ff5.pdf>) | 宮城県富谷市 | 2026-11-18 | 原文を確認 | 令和8~11年度 富谷市議会録画中継インターネット映像配信業務及び会議録検索システム業務 | [仕様書](<https://www.tomiya-city.miyagi.jp/uploads/pdf/2afcb48b8bd1ddf9be0c9131b1e8f2769ca645d8.pdf>) |
 | 山形県 | [令和８年度 道路事業空中写真撮影業務（山形）](<https://www.thr.mlit.go.jp/yamagata/bid/koubostep/pdf/p_1787535768.pdf>) | 国土交通省東北地方整備局山形河川国道事務所 | 2026-08-27 | 2026-10-05 | 令和8年度 道路事業空中写真撮影業務(山形) | — |
@@ -115,6 +116,5 @@
 | 青森県 | [(RE-12614)高強度極低温溶接ワイヤーの試作【掲載期間：2026-10-26～2026-11-16】](<https://www.qst.go.jp/uploaded/attachment/53668.pdf>) | 国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門六ヶ所核融合研究所 | 2026-10-26 | 原文を確認 | (4)QSTが立会時に現場の写真撮影の必要性を認めた場合は、受注者の許可の下に、QSTが写真撮影できることとする | [仕様書 \[PDFファイル／843KB\]](<https://www.qst.go.jp/uploaded/attachment/53669.pdf>) |
 | 福島県 | [奥久慈地区車両系建設機械チャーター等単価契約(第2回)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/tanagura/20261026_butueki_1.html>) | 林野庁関東森林管理局棚倉森林管理署 | 2026-10-26 | 2026-11-19 | 93031計合計 時間※時間の管理方法は、作業日ごとにアワーメーターの写真を撮影管理すること | [入札公告(PDF : 123KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/tanagura/attach/pdf/20261026_butueki_1-1.pdf>) / [入札説明書資料(PDF : 594KB)](<https://www.rinya.maff.go.jp/kanto/apply/publicsale/tanagura/attach/pdf/20261026_butueki_1-2.pdf>) |
 | 山形県 | [【東北農林専門職大学附属農林大学校】ICT教育用ノートパソコン賃貸借及び保守契約（令和8年11月12日入札）](<https://www.pref.yamagata.jp/documents/54839/koukoku.pdf>) | 山形県 | 2026-10-21 | 2026-11-09 | ける ICT 教育やスマート農林業教育を充実させるため、機動性が高く、動画作成等に必要となるスペックを有する、ICT教育用ノートパソコンを導入するもの | [入札説明書（応札機器仕様書等を含む）（PDF：212KB）](<https://www.pref.yamagata.jp/documents/54839/nyuusatusetumeisyohoka.pdf>) / [仕様書（PDF：131KB）](<https://www.pref.yamagata.jp/documents/54839/siyousyo.pdf>) |
-| 宮城県 | [令７−依・学環・交 第二中学校長寿命化改良工事（3期・機械設備）](<https://www.city.shiogama.miyagi.jp/uploaded/life/59230_152208_misc.pdf>) | 宮城県塩竃市 | 2026-10-21 | 2026-10-25 | 屋外露出,多湿箇所 ・ ステンレス鋼板( )1部CD2枚1部・営繕工事写真撮影要領(国土交通省大臣官房庁営繕部監修 平成31年版)・建設工事執行規則(昭和39年3月宮城県規則第9号)・宮城県建設工事元請・下請関係適正化要綱(最新版)・宮城県建築工事写真撮影要領(宮城県土木部制定 平成12年版)及び工事写真撮影ガイドブッ… | [設計書一式 \[その他のファイル／2.21MB\]](<https://www.city.shiogama.miyagi.jp/uploaded/life/59230_152210_misc.zip>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

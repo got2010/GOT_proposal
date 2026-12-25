@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-24T11:09+09:00（収集時点）
+最終更新：2026-12-25T11:03+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県
 
-**244件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**245件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 3
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 鹿児島県 | [赤水漁港照明器具LED化業務委託に係る制限付き一般競争入札(公告)](<https://www.city.kagoshima.lg.jp/keizai/nourinsuisan/seisanryutu/documents/01koukokubun.pdf>) | 鹿児島県鹿児島市 | 2026-10-02 | 2026-10-16 | (3) LED照明器具の設置の記録1 写真撮影工程に沿って、以下の内容について写真撮影を行うこと | [仕様書（PDF：199KB）](<https://www.city.kagoshima.lg.jp/keizai/nourinsuisan/seisanryutu/documents/02siyousho.pdf>) / [製品仕様書一覧表（PDF：207KB）](<https://www.city.kagoshima.lg.jp/keizai/nourinsuisan/seisanryutu/documents/04seihinsiyoushoitiranhyou.pdf>) / [赤水漁港配当図（PDF：742KB）](<https://www.city.kagoshima.lg.jp/keizai/nourinsuisan/seisanryutu/documents/05heimennzu.pdf>) |
 | 佐賀県 | [ふるさと「とす」応援寄附金事業業務に係る公募型プロポーザルを実施します](<https://www.city.tosu.lg.jp/uploaded/attachment/41834.pdf>) | 佐賀県鳥栖市 | 2026-10-01 | 2026-11-20 | 3 謝礼品の掲載に際しては、必要な写真撮影、写真加工、謝礼品の紹介文の作成等について、謝礼品提供事業者と協力・工夫し、寄附者に対し効果的にPRできるよう内容を充実させること | [2.ふるさと「とす」応援寄附金事業業務委託 仕様書 \[PDFファイル／432KB\]](<https://www.city.tosu.lg.jp/uploaded/attachment/41835.pdf>) |
 | 宮崎県 | [延岡市北川湿原ガイドブック制作業務委託公募型プロポーザル参加事業者の募集について](<https://www.city.nobeoka.miyazaki.jp/uploaded/attachment/29191.pdf>) | 宮崎県延岡市 | 2026-10-01 | 2026-11-13 | 制作とは、企画立案、現地取材、写真撮影、デザイン、コピーライト、編集、校正のほか、印刷、製本、PDF版の作成等作業を含むものとする | [企画提案仕様書 \[PDFファイル／205KB\]](<https://www.city.nobeoka.miyazaki.jp/uploaded/attachment/29192.pdf>) |
 | 福岡県 | [入札公告「田熊雨水ポンプ場整備工事（機械・電気）」](<https://www.city.munakata.lg.jp/kiji00310458/3_10458_17883_up_n55bji12.zip>) | 福岡県宗像市 | 2026-10-01 | 2026-11-25 | ・ 使用する道路や側溝、その他工事の影響を受ける恐れがあるものは写真撮影等により事前調査を実施すること | — |
@@ -115,6 +116,5 @@
 | 福岡県 | [【令和8年9月24日申込締切】令和9年度から令和11年度 北九州市職員研修運営等業務（公募型プロポーザル）](<https://www.city.kitakyushu.lg.jp/files/001222091.pdf>) | 福岡県北九州市 | 2026-08-07 | 2026-10-19 | 実施従来は集合研修のみであったが、新型コロナウィルス感染症を契機とし、動画配信等のオンライン研修の実施を始めた | [2 委託業務仕様書（PDF形式：368KB）](<https://www.city.kitakyushu.lg.jp/files/001222092.pdf>) |
 | 福岡県 | [北九州工業高専管理棟等照明設備改修工事 公示資料](<https://www.kct.ac.jp/burger_editor/burger_editor/dl/903__bnl1c2F0c3Vrb2tva3Vfa2l0YWt5dWtvc2Vua2Fucml0b3V0b3VzeW91bWVpc2V0dWJp.pdf>) | 独立行政法人国立高等専門学校機構北九州工業高等専門学校 | 2026-08-06 | 2026-09-10 | なお,本項に規定していない事項は「工事写真撮影要領(文部科学省大臣官房文教施設企画・防災部参事官)」に準ずる | — |
 | 福岡県 | [「賑わい交流拠点施設運営戦略策定業務」に係る公募型プロポーザルの実施について](<https://www.town.hisayama.fukuoka.jp/material/files/group/1/proposal-jisshiyoryo2.pdf>) | 福岡県久山町 | 2026-08-06 | 2026-08-31 | (5)写真の著作権等について受託事業者は写真の撮影を再委託する場合は,次の事項を条件とすること | [別紙1 仕様書 (PDFファイル: 915.5KB)](<https://www.town.hisayama.fukuoka.jp/material/files/group/1/proposal-shiyosyo.pdf>) |
-| 福岡県 | [7月27日訂正あり【令和8年8月3日申込締切】市有建築物のZEB化推進業務委託（公募型プロポーザル）](<https://www.city.kitakyushu.lg.jp/files/001222021.pdf>) | 福岡県北九州市 | 2026-08-05 | 2026-08-07 | 覚的表現については、文章を補完するために最小限の範囲とし、本件のために作成したCGや詳細図面等を用いることは認めない | [【別紙2】 特記仕様書（PDF形式：307KB）](<https://www.city.kitakyushu.lg.jp/files/001221287.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)
