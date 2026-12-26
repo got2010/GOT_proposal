@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-25T11:03+09:00（収集時点）
+最終更新：2026-12-26T10:59+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：徳島県 香川県 愛媛県 高知県
 
-**190件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**192件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 2
 
@@ -16,6 +16,8 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 高知県 | [(建第08073号)香南市内市道舗装修繕工事【9月16日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_kendai08073-1.pdf>) | 高知県香南市 | 2026-09-11 | 2026-10-13 | 及び所在地が計画と一致す運搬車のナンバーが写るよう運搬車後面のデジタル写真撮影をする | [金抜き設計書 (PDFファイル: 372.6KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_ken08073.pdf>) / [位置図 (PDFファイル: 4.2MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_ken08073.pdf>) |
+| 高知県 | [(建第08089号)岸本川橋長寿命化修繕工事【9月16日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_kendai08089-1.pdf>) | 高知県香南市 | 2026-09-11 | 2026-10-13 | 数を用いて体積を算出して設計数量を バーが写るよう運搬車後面のデジタル写真撮影をする | [金抜き設計書 (PDFファイル: 377.6KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_ken08089.pdf>) / [公表単価一覧表 (PDFファイル: 45.6KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kouhyoutanka_ken08089.pdf>) / [数量計算書 (PDFファイル: 1.2MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/suryou_ken08089.pdf>) / [位置図 (PDFファイル: 473.0KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_ken08089.pdf>) / [実施図面 (PDFファイル: 1.3MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/zumen_ken08089.pdf>) |
 | 高知県 | [(建第08088号)出口橋長寿命化修繕工事【9月16日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_ken08088.pdf>) | 高知県香南市 | 2026-09-11 | 2026-10-13 | 数を用いて体積を算出して設計数量を バーが写るよう運搬車後面のデジタル写真撮影をする | [金抜き設計書 (PDFファイル: 422.2KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_ken08088.pdf>) / [公表単価一覧表 (PDFファイル: 57.4KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kouhyoutanka_ken08088.pdf>) / [数量計算書 (PDFファイル: 1.8MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/suryou_ken08088.pdf>) / [位置図 (PDFファイル: 474.0KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_ken08088.pdf>) / [図面 (PDFファイル: 1.9MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/zumen_ken08088.pdf>) |
 | 高知県 | [(こ第08061号)香我美おれんじ保育所・香我美幼稚園改修工事（電気設備）【9月16日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_kodai08061.pdf>) | 高知県香南市 | 2026-09-11 | 2026-10-09 | 写真の撮り方は、「国土交通省大臣官房官庁営繕部監修 営繕工事写真撮影要領(平成28年版による 工事写真撮影ガイドブック 電気設備工事編 平成30年版」による | [金抜き設計書 (PDFファイル: 293.9KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_kodai08061gou.pdf>) / [位置図 (PDFファイル: 552.2KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_kodai08061gou.pdf>) / [実施図 (PDFファイル: 4.8MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/jisshizu-kodai08061gou.pdf>) |
 | 高知県 | [(こ第08060号)香我美おれんじ保育所・香我美幼稚園改修工事(建築主体)【9月16日公告】](<https://www.city.kochi-konan.lg.jp/material/files/group/35/nyusatsukoukoku_kodai08060.pdf>) | 高知県香南市 | 2026-09-11 | 2026-10-23 | ・III ・IV)積雪区分 建設省告示第1455号 別表( )※ 工事写真撮影ガイドブック 建築工事編及び解体工事編 国土交通大臣官房官庁営繕部監修区分令和4年度版標準仕様書(建築工事編)(令和4年版)」(以下、「改修標準仕様書」という)により、改修標準仕様書(令和4年版)」(以下、「標準仕様書」という)による | [金抜き設計書 (PDFファイル: 445.3KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/kinnuki_kodai08060.pdf>) / [位置図 (PDFファイル: 551.8KB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/ichizu_kodai08060.pdf>) / [実施図 (PDFファイル: 2.7MB)](<https://www.city.kochi-konan.lg.jp/material/files/group/35/jisshizu-kodai08060.pdf>) |

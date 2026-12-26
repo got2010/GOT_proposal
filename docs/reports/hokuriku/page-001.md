@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-25T11:03+09:00（収集時点）
+最終更新：2026-12-26T10:59+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：富山県 石川県 福井県
 
-**65件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**66件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 1
 
@@ -23,6 +23,7 @@
 | 福井県 | [「ポジティブ教育推進事業」動画作成業務委託に係る業者選定プロポーザルについて](<https://www.pref.fukui.lg.jp/doc/gimu/positive-douga_d/fil/betten.pdf>) | 福井県 | 2026-08-20 | 2026-09-18 | 「ポジティブ教育推進事業」動画作成業務委託に係る業者選定プロポーザルについて | [02\_【公告】「ポジティブ教育推進事業」動画作成配信業務に係る 公募型プロポーザル（公募時公開資料）（ＰＤＦ形式 282キロバイト）](<https://www.pref.fukui.lg.jp/doc/gimu/positive-douga_d/fil/koukoku.pdf>) / [01\_【実施要領】「ポジティブ教育推進事業」動画作成配信業務に係る 公募型プロポーザル（公募時公開資料）（ＰＤＦ形式 292キロバイト）](<https://www.pref.fukui.lg.jp/doc/gimu/positive-douga_d/fil/jisshiyouryou.pdf>) / [03 【仕様書】「ポジティブ教育推進事業」動画作成配信業務に係る 公募型プロポーザル委託仕様書（ＰＤＦ形式 243キロバイト）](<https://www.pref.fukui.lg.jp/doc/gimu/positive-douga_d/fil/shiyousho.pdf>) |
 | 富山県 | [富山河川国道事務所（道路）広報動画制作作業その２【オープンカウンター方式】](<https://www.hrr.mlit.go.jp/toyama/webfile/t1_31b762b2aac29eab357d8a4a21abd853.pdf>) | 国土交通省北陸地方整備局富山河川国道事務所 | 2026-08-05 | 原文を確認 | 富山河川国道事務所(道路)広報動画制作作業その2【オープンカウンター方式】 | — |
 | 福井県 | [一般競争入札公告（デジタル航空写真撮影業務委託）](<https://www.town.minamiechizen.lg.jp/tyousei/708/p011527_d/fil/koukoku.pdf>) | 福井県南越前町 | 2026-07-13 | 2026-07-27 | 一般競争入札公告(デジタル航空写真撮影業務委託) | [設計図書（圧縮ファイル（ＺＩＰ） 6,367キロバイト）](<https://www.town.minamiechizen.lg.jp/tyousei/708/p011527_d/fil/sekkeitosyo.zip>) |
+| 富山県 | [富山労働局管内における情報機器等の購入及び設置作業](<https://jsite.mhlw.go.jp/toyama-roudoukyoku/content/contents/002949074.pdf>) | 厚生労働省富山労働局 | 2026-12-25 | 2027-01-19 | プライBAG-U54BK21 - - 1 - - - - - -10 動画編集ソフト右記銘柄指定・パッケージ版【指定銘柄】PowerDirector 2027 Ultimate Suite 通常版1 - - 1 - - - - - -11 セキュリティーワイヤー・項番8ノートパソコンに取り付け可能なものであること・シリ… | — |
 | 福井県 | [松原国有林松くい虫防除事業（樹幹注入）](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/fukui/20261217-2.html>) | 林野庁近畿中国森林管理局福井森林管理署 | 2026-12-17 | 2027-01-27 | 3 実行記録写真は、造林事業請負実行管理基準に定める実行記録写真の撮影要領に基づき撮影することとするが、一連の記録写真は契約の記番毎に1箇所以上撮影するものとする | [入札公告(PDF : 328KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/fukui/attach/pdf/20261217-2-2.pdf>) / [入札説明書(PDF : 188KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/fukui/attach/pdf/20261217-2-3.pdf>) / [閲覧図書(PDF : 1,671KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/fukui/attach/pdf/20261217-2-1.pdf>) |
 | 福井県 | [【No.1096】勝山市教育会館改修工事 特定建設工事共同企業体告示 \[PDFファイル／107KB\]](<https://www.city.katsuyama.fukui.jp/uploaded/attachment/38406.pdf>) | 福井県勝山市 | 2026-12-15 | 原文を確認 | ・『営繕工事写真撮影要領(平成28年版)による工事写真撮影ガイドブック 建築工事編及び解 体工事編 平成30年版』 国土交通省大臣官房官庁営繕部監修情報共有システム(CALS/EC) ※利用しない(ただし、受注者より利用したい旨の申し入れがあった場合は、発注者はこれを承諾する | [No.1096 図面（1/3） \[PDFファイル／37.59MB\]](<https://www.city.katsuyama.fukui.jp/uploaded/attachment/38367.pdf>) / [No.1096 図面（2/3） \[PDFファイル／17.19MB\]](<https://www.city.katsuyama.fukui.jp/uploaded/attachment/38371.pdf>) / [No.1096 図面（3/3） \[PDFファイル／24.25MB\]](<https://www.city.katsuyama.fukui.jp/uploaded/attachment/38372.pdf>) |
 | 石川県 | [小松労働基準監督署 空調設備増設工事](<https://jsite.mhlw.go.jp//ishikawa-roudoukyoku/content/contents/002924028.pdf>) | 厚生労働省石川労働局 | 2026-12-09 | 原文を確認 | 工が適切に行われたことを証明するため、施工前・施工途中・完成時の状態を写真撮影し、工事完了報告時に当局へ1部提出すること | [仕様書［PDF形式：122KB］](<https://jsite.mhlw.go.jp//ishikawa-roudoukyoku/content/contents/002924087.pdf>) / [仕様内訳書［PDF形式：35KB］](<https://jsite.mhlw.go.jp//ishikawa-roudoukyoku/content/contents/002925108.pdf>) / [庁舎平面図［PDF形式：568KB］](<https://jsite.mhlw.go.jp//ishikawa-roudoukyoku/content/contents/002924092.pdf>) |

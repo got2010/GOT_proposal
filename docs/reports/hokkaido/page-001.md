@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-25T11:03+09:00（収集時点）
+最終更新：2026-12-26T10:59+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：北海道
 
-**104件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**106件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 2
 
@@ -23,6 +23,8 @@
 | 北海道 | [64702 落石漁港外3港航空写真撮影 (PDF:348KB)](<https://www.hkd.mlit.go.jp/ks/keiyaku/qgmend0000002uuv-att/qk1q5400000004on.pdf>) | 国土交通省北海道開発局釧路開発建設部 | 2026-10-15 | 2026-11-05 | 64702 落石漁港外3港航空写真撮影 (PDF:348KB) | — |
 | 北海道 | [サロマ湖漁港外航空写真撮影 (PDF:545KB)](<https://www.hkd.mlit.go.jp/ab/keiyaku/k232su0000000a80-att/s27mdu0000001gqh.pdf>) | 国土交通省北海道開発局網走開発建設部 | 2026-08-10 | 2026-09-02 | サロマ湖漁港外航空写真撮影 (PDF:545KB) | — |
 | 北海道 | [一般競争入札の実施（令和８年度(2026年度)農業DX人材育成プログラム動画制作・配信委託業務）](<https://www.pref.hokkaido.lg.jp/sm/kmc/265624.html>) | 北海道 | 2026-07-24 | 原文を確認 | 一般競争入札の実施(令和8年度(2026年度)農業DX人材育成プログラム動画制作・配信委託業務) | [北海道告示第11230号（入札の公告） (PDF 129KB)](<https://www.pref.hokkaido.lg.jp/fs/1/3/1/8/6/2/9/0/_/%E5%8C%97%E6%B5%B7%E9%81%93%E5%91%8A%E7%A4%BA%E7%AC%AC11230%E5%8F%B7.pdf>) / [関係書類 (ZIP 1.32MB)](<https://www.pref.hokkaido.lg.jp/fs/1/3/1/8/6/2/9/1/_/%E9%96%A2%E4%BF%82%E8%B3%87%E6%96%99%E4%B8%80%E5%BC%8F.zip>) |
+| 北海道 | [帯広の森陸上競技場改修工事 別表 （PDF 134.2 KB）](<https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/005/713/betu1225_2.pdf>) | 北海道帯広市 | 2026-12-25 | 原文を確認 | なお、写真帳には撮影年月日及び測点等を記入するものとする | [帯広の森陸上競技場改修工事 設計図書 （PDF 3.8 MB）](<https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/005/713/1225_siyousyo2.pdf>) |
+| 北海道 | [北愛国交流広場高圧電線設置工事 別表 （PDF 115.2 KB）](<https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/005/713/betu1225_1.pdf>) | 北海道帯広市 | 2026-12-25 | 原文を確認 | 工程写真は、営繕工事写真撮影要領 令和5年版(国土交通省大臣官房官庁営繕部整備課)による | [北愛国交流広場高圧電線設置工事 設計図書 （PDF 1.5 MB）](<https://www.city.obihiro.hokkaido.jp/_res/projects/default_project/_page_/001/005/713/1225_siyousyo1.pdf>) |
 | 北海道 | [令和8年度 74ろ林小班外危険木処理業務（オープンカウンター方式による見積合わせ）](<https://www.rinya.maff.go.jp/hokkaido/apply/publicsale/isikari/attach/pdf/261217_01-1.pdf>) | 林野庁北海道森林管理局 | 2026-12-17 | 原文を確認 | 作業に当たるとともに、作業終了時には、それぞれ施工前・施行中・施工後の写真を撮影し提出すること | [仕様書等(PDF : 28,067KB)](<https://www.rinya.maff.go.jp/hokkaido/apply/publicsale/isikari/attach/pdf/261217_01-2.pdf>) |
 | 北海道 | [渡島森林管理署庁舎女子トイレ新設工事（電子入札対象案件）（電子契約試行対象案件）](<https://www.rinya.maff.go.jp/hokkaido/apply/publicsale/osima/attach/pdf/261215-1.pdf>) | 林野庁北海道森林管理局 | 2026-12-15 | 2027-01-25 | ・ 受注者は当該工事の施工にあたって、各種工事区分毎に施行前と施工後の写真撮影により管理し、発注者に提出すること | [仕様書等(PDF : 2,798KB)](<https://www.rinya.maff.go.jp/hokkaido/apply/publicsale/osima/attach/pdf/261215-2.pdf>) |
 | 北海道 | [木古内・知内合同森林事務所車庫改修工事（オープンカウンター方式による見積合わせ）](<https://www.rinya.maff.go.jp/hokkaido/apply/publicsale/hiyama/attach/pdf/261214-1.pdf>) | 林野庁北海道森林管理局 | 2026-12-14 | 原文を確認 | ) 工事施工写真の提出工事の施工状況について、施工前、施工中、施工後の写真を撮影し提出すること | [仕様書等(PDF : 3,795KB)](<https://www.rinya.maff.go.jp/hokkaido/apply/publicsale/hiyama/attach/pdf/261214-2.pdf>) |
@@ -114,7 +116,5 @@
 | 北海道 | [帯広畜産大学（仮称）チーズ工房新営電気設備工事](<https://www.obihiro.ac.jp/wp/wp-content/uploads/2026/07/20260730_koukoku-e.pdf>) | 国立大学法人帯広畜産大学 | 2026-07-30 | 2026-09-09 | なお,本項に規定していない事項は「工事写真撮影要領(文部科学省大臣官房文教施設企画・防災部参事官)」に準ずる | [説明書・仕様書(PDF)](<https://www.obihiro.ac.jp/wp/wp-content/uploads/2026/07/20260730_setumei-e.pdf>) |
 | 北海道 | [留萌北部森林管理署車庫軽量シャッター交換工事（オープンカウンター方式による見積合わせ）](<https://www.rinya.maff.go.jp/hokkaido/apply/publicsale/rumoihokubu/attach/pdf/260729-1.pdf>) | 林野庁北海道森林管理局 | 2026-07-29 | 原文を確認 | ) 工事施工写真の提出工事の施工状況について、施工前、施工中、施工後の写真を撮影し提出すること | [仕様書等1(PDF : 1,982KB)](<https://www.rinya.maff.go.jp/hokkaido/apply/publicsale/rumoihokubu/attach/pdf/260729-2.pdf>) |
 | 北海道 | [通信施設補修工事（PDF54KB)](<https://www.police.pref.hokkaido.lg.jp/joutuu/johotusin/nyusatu-kokuji/1-nyuusatu-koukoku/0817-asahikawa-tuusin.pdf>) | 国家公安委員会（警察庁）北海道警察情報通信部 | 2026-07-28 | 2026-08-17 | (特定資料並びに特定物件の複製及び写真撮影)第5条 乙は、主たる契約に定められている場合を除き、特定資料を複製し、又 は特定物件の見取図、試験成績表等の製作若しくは写真撮影をしようとすると きは、あらかじめ、甲の許可を受けるものとする | — |
-| 北海道 | [令和8年7月24日告示\_上台町地区配水管更新工事（第1工区）](<https://www.town.hokkaido-mori.lg.jp/material/files/group/4/20260724_1011_0101.pdf>) | 北海道森町 | 2026-07-24 | 原文を確認 | ・写真撮影により確認出来るようにする | [02\_告示別表 (PDFファイル: 272.6KB)](<https://www.town.hokkaido-mori.lg.jp/material/files/group/4/20260724_1011_0102.pdf>) / [03\_設計書 (PDFファイル: 554.4KB)](<https://www.town.hokkaido-mori.lg.jp/material/files/group/4/20260723_1011_0003.pdf>) / [04\_仕様書 (PDFファイル: 1.3MB)](<https://www.town.hokkaido-mori.lg.jp/material/files/group/4/20260723_1011_0004.pdf>) / [05\_図面 (PDFファイル: 1.1MB)](<https://www.town.hokkaido-mori.lg.jp/material/files/group/4/20260723_1011_0005.pdf>) / [06\_位置図 (PDFファイル: 140.2KB)](<https://www.town.hokkaido-mori.lg.jp/material/files/group/4/20260723_1011_0006.pdf>) |
-| 北海道 | [入札公告](<https://www.city.yubari.lg.jp/uploaded/life/10376_23999_misc.pdf>) | 北海道夕張市 | 2026-07-23 | 原文を確認 | ・写真撮影箇所は、原則清掃箇所(ガラス清掃については清掃対象の面)につき1箇所以上とするが、狭所箇所又は面等諸事情がある場合は、協議により提出を省略することを認める | [入札説明書 \[PDFファイル／92KB\]](<https://www.city.yubari.lg.jp/uploaded/life/10376_23989_misc.pdf>) / [夕張市拠点複合施設りすた床及びガラス定期清掃業務委託仕様書 \[PDFファイル／91KB\]](<https://www.city.yubari.lg.jp/uploaded/life/10376_23990_misc.pdf>) / [平面図 \[PDFファイル／620KB\]](<https://www.city.yubari.lg.jp/uploaded/life/10376_23995_misc.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-25T11:03+09:00（収集時点）
+最終更新：2026-12-26T10:59+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
 
-**311件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**313件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 4
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 奈良県 | [大和高田市議会インターネット映像配信業務委託(PDFファイル:193.4KB)](<https://www.city.yamatotakada.nara.jp/material/files/group/14/R08_152_koukoku.pdf>) | 奈良県大和高田市 | 2026-12-25 | 2027-01-27 | 大和高田市議会インターネット映像配信業務委託(PDFファイル:193.4KB) | — |
 | 京都府 | [令和8年度動画編集用コンピュータ及び周辺機器賃貸借（京都市元町小学校他 計236校及び学校事務支援室）](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/465487.htm>) | 京都府京都市 | 2026-12-10 | 2026-12-23 | 令和8年度動画編集用コンピュータ及び周辺機器賃貸借(京都市元町小学校他 計236校及び学校事務支援室) | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./465487_12_12070939.pdf>) |
 | 奈良県 | [分庁舎自動証明写真撮影機設置運営業務](<https://www.city.kashihara.nara.jp/material/files/group/20/5083001217.pdf>) | 奈良県橿原市 | 2026-11-27 | 2026-12-10 | 分庁舎自動証明写真撮影機設置運営業務 | — |
 | 京都府 | [令和8年度動画編集用コンピュータ及び周辺機器賃貸借（京都市元町小学校他 計236校及び学校事務支援室）](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/460748.htm>) | 京都府京都市 | 2026-11-19 | 原文を確認 | 令和8年度動画編集用コンピュータ及び周辺機器賃貸借(京都市元町小学校他 計236校及び学校事務支援室) | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./460748_12_11171703.pdf>) |
@@ -29,6 +30,7 @@
 | 兵庫県 | [宝塚市広報番組制作業務委託に係る公募型プロポーザル](<https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/057/657/boshuyoko.pdf>) | 兵庫県宝塚市 | 2026-08-05 | 原文を確認 | 宝塚市広報番組制作業務委託に係る公募型プロポーザル | [業務仕様書 （PDF 345.9 KB）](<https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/057/657/2_gyomusiyosho.pdf>) / [資料2\_秘密保持等に関する特記仕様書 （PDF 196.0 KB）](<https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/057/657/2_himituhojitounikansurutoltukisiyousho.pdf>) |
 | 京都府 | [令和8年度きょうとプレコン推進事業（幼児期から中学生等を対象とした教育プログラムに係るデザイン・動画作成事業）](<https://www.pref.kyoto.jp/kosodate/news/2026/purecon-sougouhyoka.html>) | 京都府 | 2026-08-03 | 2027-03-31 | 令和8年度きょうとプレコン推進事業(幼児期から中学生等を対象とした教育プログラムに係るデザイン・動画作成事業) | [総合評価競争入札公告（PDF：264KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/01_koukoku.pdf>) / [入札説明書（PDF：228KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/02_nyuusatusetumeisyo_1.pdf>) / [(別紙1)業務委託仕様書（PDF：267KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/03_siyousyo.pdf>) / [(別紙2)企画提案書作成要領（PDF：137KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/03_sakuseiyouryou.pdf>) / [落札者決定基準（PDF：52KB）](<https://www.pref.kyoto.jp/kosodate/news/2026/documents/15_ketteikizyunn.pdf>) |
 | 京都府 | [令和８年度京都市美術館所蔵品撮影業務](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/432372.htm>) | 京都府京都市 | 2026-07-27 | 原文を確認 | 令和8年度京都市美術館所蔵品撮影業務 | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./432372_12_07241115.pdf>) |
+| 兵庫県 | [K01 千種中学校屋内運動場床改修工事](<https://www.city.shiso.lg.jp/material/files/group/29/261225_K01_1_chikusachuuokunaiundoujouyukakaishuu_koukokusho.pdf>) | 兵庫県宍粟市 | 2026-12-25 | 2027-01-18 | 輌の荷積み状態の写真(全てのマニフェストA票に対してその積載状況が判る写真が必要)を撮影し、分類整理されたマニフェストに添付する | [設計書等](<https://www.city.shiso.lg.jp/material/files/group/29/261225_K01_4_chikusachuuokunaiundoujouyukakaishuu_sekkeisho.pdf>) |
 | 大阪府 | [08-香里ヶ丘みずき街外１団地環境整備土木その他工事監督業務 （令和8年12月24日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44668_3.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-12-24 | 2027-03-10 | の明示できる図表、既往成果等を用いることは支障ないが、本件のために特に作成したCG、詳細図面等を用いることは認めない | [仕様書\[1011KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44668_4.pdf>) |
 | 大阪府 | [08-酉島リバーサイドヒルなぎさ街団地環境整備造園その他工事監督業務 （令和8年12月23日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44666_3.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-12-23 | 2027-03-09 | の明示できる図表、既往成果等を用いることは支障ないが、本件のために特に作成したCG、詳細図面等を用いることは認めない | [仕様書\[869KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44666_4.pdf>) |
 | 大阪府 | [令和９年度団地活性化方策としてのマーケット開催自走化支援及び調査業務 （令和8年12月22日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44718_2.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-12-22 | 2027-02-17 | 、マーケット開催までの相談会及びマーケット開催並びに振り返り会の様子を写真撮影するとともに 500 字程度のレポートを作成すること | [仕様書\[453KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44718_4.pdf>) |
@@ -114,7 +116,5 @@
 | 兵庫県 | [【制限付一般競争入札】明石市立王子小学校ほか5校外壁爆裂他補修修繕（11月4日発注）](<https://www.city.akashi.lg.jp/documents/40573/26oujihoka_3-011_koukoku.pdf>) | 兵庫県明石市 | 2026-11-04 | 原文を確認 | 場着手前に敷地内外(敷地内の既存建物、近接建物、道路等の構造物など)の写真撮影を行い、完成時に現状復旧が行われているか確認すること | [業務仕様書（PDF：210KB）](<https://www.city.akashi.lg.jp/documents/40573/26oujihoka_21_shiyousyo.pdf>) / [特記仕様書（PDF：213KB）](<https://www.city.akashi.lg.jp/documents/40573/26oujihoka_22_tokki.pdf>) |
 | 京都府 | [京都市中央卸売市場第一市場施設保全業務 ただし、青果１号棟低温倉庫圧縮機等整備業務](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/454478.htm>) | 京都府京都市 | 2026-11-04 | 原文を確認 | (2)機器ごとに作業手順を追って写真撮影し、冊子にして提出すること | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./454478_12_10261019.pdf>) |
 | 大阪府 | [令和８年度 大阪航空局管内普通財産巡回業務](<https://www.cab.mlit.go.jp/wcab/file/1104_1118_kyoku_reiwa8nendoosakakokukyokukannafutsuzaisanjunkaigyomu.pdf>) | 国土交通省大阪航空局 | 2026-11-04 | 2026-12-10 | (1)定期巡回イ)敷地の各方向から全景写真を撮影する | — |
-| 京都府 | [桃山山腹工事](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/kyoto/261104_momoyama.html>) | 林野庁近畿中国森林管理局京都大阪森林管理事務所 | 2026-11-04 | 2027-01-04 | 黒板情報の電子的記入 受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | [入札公告(PDF : 195KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/kyoto/attach/pdf/261104_momoyama-2.pdf>) / [入札説明書(PDF : 2,563KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/kyoto/attach/pdf/261104_momoyama-3.pdf>) / [閲覧図書(PDF : 1,536KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/kyoto/attach/pdf/261104_momoyama-4.pdf>) |
-| 和歌山県 | [令和８年度 第９号 和歌山県警察ヘリコプターテレビシステム地上設備更新整備工事【再公告】](<https://www.police.pref.wakayama.lg.jp/nyusatu/si-261102-9.pdf>) | 国家公安委員会（警察庁）和歌山県警察 | 2026-11-02 | 2026-11-17 | 警察本部に伝送し、本部庁舎から受信基地局設備の遠隔操作及び本部庁舎内で映像等の配信・視聴・記録等を行うための設備で構成されるシステムの更新整備を行うものである | — |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)
