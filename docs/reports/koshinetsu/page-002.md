@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-28T10:54+09:00（収集時点）
+最終更新：2026-12-29T13:07+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**241件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**242件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 3
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 長野県 | [8 令和8年度 国補保全松林健全化整備事業業務委託（上田第8区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86164.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／210KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86051.pdf>) / [仕様書 \[PDFファイル／326KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86052.pdf>) |
 | 長野県 | [7 令和8年度 国補保全松林健全化整備事業業務委託（丸子第2区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86163.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／211KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86047.pdf>) / [仕様書 \[PDFファイル／327KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86048.pdf>) |
 | 長野県 | [6 令和8年度 国補保全松林健全化整備事業業務委託（上田第9区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86162.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／210KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86043.pdf>) / [仕様書 \[PDFファイル／327KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86044.pdf>) |
 | 長野県 | [5 令和8年度 国補保全松林健全化整備事業業務委託（上田第7区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86161.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／211KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86039.pdf>) / [仕様書 \[PDFファイル／326KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86040.pdf>) |
@@ -115,6 +116,5 @@
 | 山梨県 | [旧山梨市情報通信センター解体工事](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11728.pdf>) | 山梨県山梨市 | 2026-08-06 | 2026-08-20 | 工事報告書には月間工程表、工事写真(定点撮影を含む)を添付する | [第一般45号 設計書 \[その他のファイル／3.62MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11712.zip>) |
 | 山梨県 | [山梨市有害鳥獣処理施設建設1期工事](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11727.pdf>) | 山梨県山梨市 | 2026-08-06 | 2026-08-20 | おいて指定機械であることを識別するラべルが確認できるように、建設機械を写真撮影し、監督員に提出するものとする | [第一般44号 設計書 \[その他のファイル／11.42MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11711.zip>) |
 | 山梨県 | [市営小原団地A棟外壁改修工事](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11725.pdf>) | 山梨県山梨市 | 2026-08-06 | 2026-08-20 | 築工事標準仕様書(建築工事編)(令和7年版)」(以下「標仕」・営繕工事写真撮影要領(国土交通省大臣官房官庁営繕部整備課監修 令和5年版)内部足場 種別 ※脚立、足場板等 \[表3.7.1\]\[3.7.2\]\[3.8.2、3\]\[表3.8.3、4\]・工事の着手に先立ち、工事の総合的な計画をまとめた総合施工計画書を作成し、監督職員… | [第一般43号 設計書 \[その他のファイル／3.47MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11710.zip>) |
-| 山梨県 | [山梨市民会館発電機設備更新工事](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11724.pdf>) | 山梨県山梨市 | 2026-08-06 | 2026-08-20 | 工事報告書には月間工程表、工事写真(定点撮影を含む)を添付する | [第一般42号 設計書 \[その他のファイル／2.45MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/11709.zip>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-28T10:54+09:00（収集時点）
+最終更新：2026-12-29T13:07+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
 
-**313件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**315件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 2 / 4
 
@@ -16,6 +16,8 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 京都府 | [京都市中央卸売市場第一市場施設保全業務 ただし、青果１号棟低温倉庫圧縮機等整備業務](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/454478.htm>) | 京都府京都市 | 2026-11-04 | 原文を確認 | (2)機器ごとに作業手順を追って写真撮影し、冊子にして提出すること | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./454478_12_10261019.pdf>) |
+| 大阪府 | [令和８年度 大阪航空局管内普通財産巡回業務](<https://www.cab.mlit.go.jp/wcab/file/1104_1118_kyoku_reiwa8nendoosakakokukyokukannafutsuzaisanjunkaigyomu.pdf>) | 国土交通省大阪航空局 | 2026-11-04 | 2026-12-10 | (1)定期巡回イ)敷地の各方向から全景写真を撮影する | — |
 | 京都府 | [桃山山腹工事](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/kyoto/261104_momoyama.html>) | 林野庁近畿中国森林管理局京都大阪森林管理事務所 | 2026-11-04 | 2027-01-04 | 黒板情報の電子的記入 受注者は、同条1.の使用機器を用いてデジタル工事写真を撮影する場合は、被写体と小黒板情報を電子画像として同時に記録してもよい | [入札公告(PDF : 195KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/kyoto/attach/pdf/261104_momoyama-2.pdf>) / [入札説明書(PDF : 2,563KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/kyoto/attach/pdf/261104_momoyama-3.pdf>) / [閲覧図書(PDF : 1,536KB)](<https://www.rinya.maff.go.jp/kinki/apply/publicsale/kyoto/attach/pdf/261104_momoyama-4.pdf>) |
 | 和歌山県 | [令和８年度 第９号 和歌山県警察ヘリコプターテレビシステム地上設備更新整備工事【再公告】](<https://www.police.pref.wakayama.lg.jp/nyusatu/si-261102-9.pdf>) | 国家公安委員会（警察庁）和歌山県警察 | 2026-11-02 | 2026-11-17 | 警察本部に伝送し、本部庁舎から受信基地局設備の遠隔操作及び本部庁舎内で映像等の配信・視聴・記録等を行うための設備で構成されるシステムの更新整備を行うものである | — |
 | 京都府 | [風致保全緑地維持管理業務（その４）](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/455407.htm>) | 京都府京都市 | 2026-11-02 | 原文を確認 | 報告の際には、該当木にテープ等の目印を設置のうえ写真を撮影し、後日、該当木が把握できるようにしておくこと | [仕様書](<https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/./455407_12_10291132.pdf>) |
@@ -114,7 +116,5 @@
 | 大阪府 | [UR賃貸住宅団地内一般清掃等業務（東豊中第二団地）（千里住まいセンター） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44152_2.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-09-17 | 2026-12-02 | 18 様式4-711020本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[1717KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44152_3.pdf>) / [仕様書\[1603KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44152_4.pdf>) |
 | 大阪府 | [UR賃貸住宅団地内一般清掃等業務（大宮町団地他1団地）（大阪住まいセンター） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44143_2.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-09-17 | 2026-12-02 | 18 様式4-711020本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[1673KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44143_3.pdf>) / [仕様書\[1830KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44143_4.pdf>) |
 | 大阪府 | [UR賃貸住宅団地内一般清掃等業務（都島リバーシティ団地）（大阪住まいセンター） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44144_2.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-09-17 | 2026-12-02 | 18 様式4-711020本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[1675KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44144_3.pdf>) / [仕様書\[1708KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44144_4.pdf>) |
-| 大阪府 | [UR賃貸住宅団地内一般清掃等業務（西長堀団地他1団地）（大阪住まいセンター） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44145_2.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-09-17 | 2026-12-02 | 18 様式4-711020本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[1678KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44145_3.pdf>) / [仕様書\[1796KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44145_4.pdf>) |
-| 大阪府 | [UR賃貸住宅団地内一般清掃等業務（桃谷団地他3団地）（大阪住まいセンター） （令和8年9月17日）](<https://www.ur-net.go.jp/orders/west/pdf/order_44146_2.pdf>) | 独立行政法人都市再生機構西日本支社 | 2026-09-17 | 2026-12-02 | 18 様式4-711020本提案を行う場合は、巡回時の写真撮影並びに巡回時の清掃作業実施状況の確認及び業務従事者に対する指示・伝達内容に関する実施報告書の作成を行っていただきます | [入札説明書等\[1674KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44146_3.pdf>) / [仕様書\[2071KB\]](<https://www.ur-net.go.jp/orders/west/pdf/order_44146_4.pdf>) |
 
 [この地域の目次](README.md) ｜ [前の100件](page-001.md) ｜ [次の100件](page-003.md)

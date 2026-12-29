@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-28T10:54+09:00（収集時点）
+最終更新：2026-12-29T13:07+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：新潟県 山梨県 長野県
 
-**241件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**242件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 3
 
@@ -16,6 +16,7 @@
 
 | 都道府県 | 案件名・原文 | 発注元 | 公告日 | 締切の目安 | 判定根拠 | 資料 |
 |---|---|---|---|---|---|---|
+| 新潟県 | [セキュリティ強化ネットワーク改修業務にかかる機器(PDF:1,310KB)](<https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku83.pdf>) | 新潟県新潟市 | 2026-12-28 | 2027-01-19 | (2) ラック搭載前後および設置場所がわかる写真を撮影し提出すること | [セキュリティ強化ネットワーク改修業務にかかる機器(PDF:1,310KB)](<https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-nyuusatusetumei83.pdf>) |
 | 長野県 | [5 塩川小学校 教員住宅解体工事](<https://www.city.ueda.nagano.jp/uploaded/attachment/88150.pdf>) | 長野県上田市 | 2026-12-22 | 2027-01-21 | を行い、工事日誌へ記載するほか、点検内容等を別書面に記録し、実施状況の写真を撮影すること | [設計書 \[PDFファイル／126KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/88153.pdf>) / [設計図 \[PDFファイル／720KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/88155.pdf>) |
 | 長野県 | [（8.12.22公告）令和8年度 千曲市弓道場屋根・外壁塗装改修工事(PDFファイル:326.7KB)](<https://www.city.chikuma.lg.jp/material/files/group/11/090119-01.pdf>) | 長野県千曲市 | 2026-12-22 | 原文を確認 | 1千曲市杭瀬下二丁目1番地・写真のサイズ及び整備 a 工事中に撮影する写真は工程順に撮影箇所等を記入して整理する | [図面等(PDFファイル:4MB)](<https://www.city.chikuma.lg.jp/material/files/group/11/090119-03.pdf>) |
 | 山梨県 | [小原西地内配水管布設替(その2)工事(明許)](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12754.pdf>) | 山梨県山梨市 | 2026-12-18 | 2026-12-25 | おいて指定機械であることを識別するラベルが確認できるように、建設機械を写真撮影し、工事写真綴りに添付すること | [第一般７６号 設計書 \[その他のファイル／4.85MB\]](<https://www.city.yamanashi.yamanashi.jp/uploaded/attachment/12747.zip>) |
@@ -115,6 +116,5 @@
 | 長野県 | [3 令和8年度 国補保全松林健全化整備事業業務委託（上田第5区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86159.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／213KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86031.pdf>) / [仕様書 \[PDFファイル／326KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86032.pdf>) |
 | 長野県 | [2 令和8年度 国補保全松林健全化整備事業業務委託（武石第2区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86158.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／211KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86027.pdf>) / [仕様書 \[PDFファイル／327KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86028.pdf>) |
 | 長野県 | [9 令和8年度 国補保全松林健全化整備事業業務委託（上田第10区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86165.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／211KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86055.pdf>) / [仕様書 \[PDFファイル／327KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86056.pdf>) |
-| 長野県 | [8 令和8年度 国補保全松林健全化整備事業業務委託（上田第8区）](<https://www.city.ueda.nagano.jp/uploaded/attachment/86164.pdf>) | 長野県上田市 | 2026-10-06 | 2026-10-22 | 5 空の容器は、容器に番号を付して、流し掛け状況を番号が分かるように写真を撮影するものとする | [設計書 \[PDFファイル／210KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86051.pdf>) / [仕様書 \[PDFファイル／326KB\]](<https://www.city.ueda.nagano.jp/uploaded/attachment/86052.pdf>) |
 
 [この地域の目次](README.md) ｜ [次の100件](page-002.md)

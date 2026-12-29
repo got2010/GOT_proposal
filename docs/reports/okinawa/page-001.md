@@ -2,13 +2,13 @@
 
 [地域選択へ戻る](../README.md)
 
-最終更新：2026-12-28T10:54+09:00（収集時点）
+最終更新：2026-12-29T13:07+09:00（収集時点）
 
 締切は公告文からの推定です。受付状況・条件は必ず原文で確認してください。過去の案件も含みます。
 
 対象：沖縄県
 
-**89件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
+**90件** ／ 映像業務の関連度順、同じ関連度では公告日が新しい順。
 
 ## 一覧 1 / 1
 
@@ -18,6 +18,7 @@
 |---|---|---|---|---|---|---|
 | 沖縄県 | [ハローワーク周知動画制作業務](<https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101>) | 厚生労働省 | 2026-12-25 | 原文を確認 | ハローワーク周知動画制作業務 | — |
 | 沖縄県 | [浄水場見学者用動画作成業務委託の一般競争入札](<https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/041/625/r8_18_01.pdf>) | 沖縄県 | 2026-10-09 | 2026-10-21 | 浄水場見学者用動画作成業務委託の一般競争入札 | [入札説明書 （PDF 138.8KB）](<https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/041/625/r8_18_03.pdf>) |
+| 沖縄県 | [令和9年度「広報おきなわ」作成等業務委託に係る公募型プロポーザルの実施について](<https://www.city.okinawa.okinawa.jp/documents/25072/02_puropo-zarujissiyouryou.pdf>) | 沖縄県沖縄市 | 2026-12-28 | 2027-01-29 | 協議の上で決定し、実制作にあたっては受託者が主体となって企画提案・現場取材・撮影・執筆・デザイン等の一切を行うこと | [概要仕様書（PDF：286KB）](<https://www.city.okinawa.okinawa.jp/documents/25072/01_gaiyousiyousyo.pdf>) |
 | 沖縄県 | [令和8年度 沖縄型森林環境保全事業【伐倒焼却】に係る条件付き一般競争入札について](<https://www.town.kumejima.okinawa.jp/docs/2026112700018/file_contents/00koukoku.pdf>) | 沖縄県久米島町 | 2026-12-21 | 原文を確認 | 第4 写真管理1 写真撮影は、伐倒前の被害状況及び伐倒後の状況(全景)並びに作業中及び完了後の写真を、必要に応じて撮影する | [02（案）特記仕様書\[PDF：379KB\]](<https://www.town.kumejima.okinawa.jp/docs/2026112700018/file_contents/02_1.pdf>) / [令和8年度特別伐倒箇所（一円・ナガタケ松並木）\[PDF：2.03MB\]](<https://www.town.kumejima.okinawa.jp/docs/2026112700018/file_contents/04_1.pdf>) |
 | 沖縄県 | [充電保管庫電源ステーション交換修繕業務に係る制限付き一般競争入札に関する公告](<https://www.city.urasoe.lg.jp/doc/2026120100039/file_contents/kokou273.pdf>) | 沖縄県浦添市 | 2026-12-09 | 原文を確認 | (3) 写真撮影は必要最小限とし、児童生徒が特定される撮影は避ける(不可避の場合は学校の指示に従う) | [仕様書\[PDF：324KB\]](<https://www.city.urasoe.lg.jp/doc/2026120100039/file_contents/shiyousyo.pdf>) |
 | 沖縄県 | [残波岬灯台機器改良改修工事](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji74/kouji74teisei.pdf>) | 海上保安庁第十一管区海上保安本部 | 2026-12-08 | 2026-12-23 | (b) 工事完成後に視認できない箇所については、工事の進捗につれて写真撮影を行う | [公告及び入札説明書（訂正）](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji74/kouji74koukoku_teisei.pdf>) / [公告及び入札説明書](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji74/kouji74koukoku.pdf>) / [仕様書](<https://www.kaiho.mlit.go.jp/11kanku/nyusatu/007-reiwa8nenndo/kouji/kouji74/kouji74siyousyo.pdf>) |
